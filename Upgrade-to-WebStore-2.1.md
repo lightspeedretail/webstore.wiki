@@ -1,4 +1,4 @@
-# Upgrade to WebStore 2.1
+# Upgrade to WebStore 2.1 Guide
 
 ## Introduction
 

@@ -86,4 +86,4 @@ Since session maintenance of variables can be quite hectic, Web Store 2.0 uses a
 
 ## Debugging
 
-WS can be debugged with PHP debuggers like Zend. However, for quick debugging and step logging, please use function _xls_log(object or string or array as paramaeter). _xls_log will accept a single variable of any type. And it will print it in Apache’s error log or wherever PHP’s error logging is done. It will also insert this in the database for viewing by Admin Panel system logs.
+For quick debugging and step logging, please use function _xls_log(object or string or array as paramaeter). _xls_log will accept a single variable of any type. And it will print it in Apache’s error log or wherever PHP’s error logging is done. It will also insert this in the database for viewing by Admin Panel system logs. 

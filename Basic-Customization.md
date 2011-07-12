@@ -14,50 +14,6 @@ The template set that you wish to use is set under the Web Admin panel (Tools->W
 
 <b>BEST PRACTICE:</b> To make customizations, we high recommend making a copy of one of the template folders and making your customizations there, leaving the originals untouched. This way you can not only switch easily if you need, but you also leave the original as a point-of-reference in case you need to see an unmodified version.
 
-
-## Basic Web Store 2.1.x Customization Transition
-
-For users who have used Web Store 1.3 templates with minimal customization (i.e. addition of header and subheader graphics in the Web Store setup panel), minimal customization will be required for the transition to Web Store 2.0. Once Web Store 2.0 is installed, and the web host is configured, upload your Product information to the store the same way you have done in 1.3.
-
-1. Select the Products you wish to sell on the Web Store by check- ing the Sell on Web Store option in the Web tab of the Product card. If transitioning from 1.3 to 2.0, these Products should already have this checkbox selected.
-2. If you have not already done so, configure your Web Categories and Web Keywords. If they are already configured, no modification is necessary to maintain the same structure in the new Web Store.
-3. Finish configuring the Web Store 2.0 Admin panel as outlined in the Web Store 2.0 PDF document on the training page of xsilva.com.
-4. Click the Update Store button of the Web Store setup panel under the Tools menu. Alternately, you can configure the upload/ update of the Web Store to happen on a schedule in the Setup tab of the Web Store setup panel.
-5. When the Web Store has been updated, confirm that your categories and product information has been maintained. Contact Xsilva Support with any questions.
-
-
-For a complete explanation of Web Store 2.0 installation, please see the Web Store 2.0 Installation Guide. If you are not hosting with Xsilva, be sure that you do not overwrite your Web Store 1.3 files on your web host.
-
-Web Store 2.0 allows the addition of a header graphic for your corporate branding in the Web Store Admin panel (**Tools > Web Store> Admin Panel > Appearance > Header Image**). While the resolution of the graphic is suggested to be no larger than 760x115 pixels, you can add images of other dimensions by modifying your template CSS file. To add a header image, outline the path on the web host which contains the image you wish to add.
-
-## Advanced Web Store 1.3 Customization Transition
-
-Advanced customization for Web Store 1.3 can be divided into two categories - design and functionality extension.
-Regarding functionality extension, many features that may have been added as customization options to Web Store 1.3 may be features that have been included with the feature set of Web Store 2.0. Review the feature set of Web Store 2.0 to verify if the feature(s) you have customized to 1.3 are now standard in 2.0. However, because the architecture of Web Store is completely different between ver- sions, the addition of existing functionality to 1.3 may have to be rewritten for 2.0, and, in some cases, may not be possible to add to 2.0.
-
-Some design elements that have been customized in 1.3 may be able to be transitioned to 2.0, depending on the complexity of your customization.
-
-Although you may need to make further adjustments, the basic ele- ments of the CSS file of your Web Store 1.3 can be transitioned to the CSS file of your Web Store 2.0 using the following steps (If you have renamed defaults.css, please replace “defaults” in these steps with your filename):
-
-1. Log in to your Web Store 1.3 installation via FTP.
-2. Backup “templates/<nameoftemplate>/default.css” to your
-desktop.
-3. Backup “templates/<nameoftemplate>/css/images directory” to your desktop, and backup “templates/<nameoftemplate>/ images directory” to your desktop.
-4. Log in to your Web Store 2.0 installation via FTP. 
-5. Inside the “templates” directory, duplicate either the “deluxe”
-directory or the “basic” directory. 
-6. Rename the duplicated directory to a custom name of your
-choice in the format of **yourdirectoryname** (no spaces) 
-7. Upload “default.css” from your desktop to “yourdirectoryname/
-css/”.
-8. Upload the contents of the “images” directory from your desk- top to “yourdirectoryname/css/images/”
-If prompted, replace any files requested. 
-9. Open “yourdirectoryname/index.tpl.php”, and after line 76 add: `<link rel="stylesheet” type="text/css" href="<?= templateNamed('css') ; ?>/default.css" />`
-10. Save file.
-11. Enter the path of your header image from Web Store 1.3 via the
-Web Store 2 Admin Panel.
-12. Select your custom template in the Web Store 2 Admin panel at **Configuration > Appearance > Template**.
-
 ## Naming Convention
 
 The naming convention of the CSS file is also outlined below, in a short guide to the IDs and Classes that control the layout of Web Store 2.0.
@@ -97,7 +53,7 @@ Web Store 2.0 ships with a number of templates. You can change the almost anythi
 
 A few notes on changing templates:
 
-All css classes are defined in the templates/[your template]/css/westore.css file. Feel free to modify any css definitions here. - Use firefox’s firebug or Safari’s developer menu to find out what elements are being styled using what css class.
+All css classes are defined in the templates/[your template]/css/westore.css file. Feel free to modify any css definitions here. - Use Firefox’s firebug or Safari’s developer menu to find out what elements are being styled using what css class.
 index.tpl.php is the main server of all html content. It has a mainPnl element which pulls contents from other template files.
 
 * All template file names should match their counterpart file names in xlsws_includes folder.

@@ -1,4 +1,4 @@
-# Upgrade to Web Store 2.1 Guide - Templates
+# Upgrade to Web Store 2.1 Templates
 
 # Introduction
 
@@ -70,6 +70,7 @@ This document will detail the upgrade directions to upgrade your theme/look and 
 	<td><a href="index.php?xlspg=order_track&getuid=<?php _xt($order->Linkid); ?>"><?php _xt($order->IdStr);?></a></td>
 	</tr>			
 	<?php endforeach; ?>
+	</table>
 
 ### product_detail_additional_images.tpl.php
 
@@ -89,12 +90,12 @@ This document will detail the upgrade directions to upgrade your theme/look and 
 	if (QApplication::IsBrowser(QBrowserType::Firefox)) 
 	$this->misc_components['search_img']->SetCustomStyle('margin-left','-5px');
 
-<b>Add the following line after <?= $this->misc_components['search_img']->Render(); ?>, just before </span></b>
+<b>Add the following line after <?= $this->misc_components['search_img']->Render(); ?>, just before span
 
 	<?= $this->misc_components['advanced_search']->Render(); ?>
 
 
-### Web Store.css
+### webstore.css
 
 <b>Add the following CSS class</b>
 

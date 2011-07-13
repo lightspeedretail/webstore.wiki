@@ -63,6 +63,6 @@ We have added three new template files which must appear with your other templat
 If you have a custom folder with your templates, you should copy these files from the deluxe template folder of the installer. 
 
 ## Upgrading Template
-If you have modified the theme of your Web Store, you will need to additionally upgrade your templates using the [[Web Store 2.1 Template Upgrade Guide|https://github.com/lightspeedretail/Web Store/wiki/Web-Store-2.1-Template-Upgrade-Guide]]
+If you have modified the theme of your Web Store, you will need to additionally upgrade your templates using the [[Web Store 2.1 Template Upgrade Guide|/lightspeedretail/webstore/wiki/Template-Upgrade]]
 
 	

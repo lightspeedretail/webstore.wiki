@@ -1,4 +1,4 @@
-# Upgrade to Web Store 2.1 Templates
+# Upgrade to Web Store 2.1 Guide - Templates
 
 # Introduction
 
@@ -94,7 +94,7 @@ This document will detail the upgrade directions to upgrade your theme/look and 
 	<?= $this->misc_components['advanced_search']->Render(); ?>
 
 
-### webstore.css
+### Web Store.css
 
 <b>Add the following CSS class</b>
 

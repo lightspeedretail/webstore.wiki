@@ -40,9 +40,8 @@ You will need to extract key information from your configuration.inc.php file an
 
 Open this file and make the following modifications:
 
-	 Change define ('SERVER_INSTANCE', 'dev'); to define ('SERVER_INSTANCE', 'prod');
-	 
-	 Replace all INSERT instructions such as /*INSERT_DOCROOT*/ with the information from your original configuration.inc.php file.
+* Change define ('SERVER_INSTANCE', 'dev'); to define ('SERVER_INSTANCE', 'prod');
+* Replace all INSERT instructions such as /*INSERT_DOCROOT*/ with the information from your original configuration.inc.php file.
 	 
 You can copy/paste these lines from your original configuration file as well, just make sure that the database encoding for utf8 remains since that is a new line.
 

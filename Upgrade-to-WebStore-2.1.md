@@ -1,17 +1,17 @@
-# Upgrade to Web Store 2.1 Guide
+# Upgrade to WebStore 2.1 Guide
 
 ## Introduction
 
-This document will detail the upgrade directions from Web Store 2.0.x to 2.1. This upgrade is a significant upgrade. Nearly every file has been changed in 2.1 because of the removal of the Zend Optimizer requirement. Because of the significant amount of changes in 2.1, the recommended upgrade path is to temporarily remove your current installation, install a clean copy of 2.1.0 and then copy back your custom files and templates. The steps below outline this procedure.
+This document will detail the upgrade directions from WebStore 2.0.x to 2.1. This upgrade is a significant upgrade. Nearly every file has been changed in 2.1 because of the removal of the Zend Optimizer requirement. Because of the significant amount of changes in 2.1, the steps below outline the recommended procedure to perform an upgrade from a 2.0.9 installation to version 2.1.
 
-## Significant changes and new features
+## Significant changes and features
 
-* <b>Open Source Web Store!</b> Beginning with Web Store 2.1, core files are no longer encrypted with Zend and you no longer need Zend installed on your web server for Web Store. Any file in Web Store can be viewed and edited (however, not every file <i>should</i> be edited. Please review our [[Best Coding Practices]] for additional information.)
-* Promo Codes: Also known as Coupon Codes, you can distribute codes which apply discounts to orders on Web Store. Codes have an effective start and stop date, and can discount by percentage or dollar values, and include restrictions such as thresholds (i.e. only good over $50) or applied to certain product codes.
+* <b>Open Source WebStore!</b> Beginning with WebStore 2.1, core files are no longer encrypted with Zend and you no longer need Zend installed on your web server for WebStore. Any file in WebStore can be viewed and edited (however, not every file <i>should</i> be edited. Please review our [[Best Coding Practices]] for additional information.)
+* Promo Codes: Also known as Coupon Codes, you can distribute codes which apply discounts to orders on WebStore. Codes have an effective start and stop date, and can discount by percentage or dollar values, and include restrictions such as thresholds (i.e. only good over $50) or applied to certain product codes.
 * Tier-based shipping: Provide shipping prices based on cart value brackets ($0-49.99, $5.00 shipping, 50-149.99 $12.00 shipping, etc)
 * Free shipping: Easily set free shipping with optional threshold
 * Advanced Search: Narrow down your search to a price range or within a specific category
-* Configurable Session Management: Set Web Store/PHP sessions to use File System or Database
+* Configurable Session Management: Set WebStore/PHP sessions to use File System or Database
 * Optimized Code and in-code documentation: Many features have been optimized for speed and efficiently, resulting in a faster purchasing experience. Additionally, functions and templates have added comments and descriptions to make customizing easier
 
 
@@ -27,21 +27,26 @@ This document will detail the upgrade directions from Web Store 2.0.x to 2.1. Th
 
 3. Download and open the Web Store 2.1 Installer. First, delete all files from your current Web Store root directory either via FTP or SSH (delete only the files in the folder, not the folder itself). Copy all the files in the "Files to upload" folder in the installer to your Web Store root directory on your web server via FTP.
 
-4. Once the upload is complete, take the configuration.inc.php file from step 1 and upload it to the includes folder in your Web Store root directory. Note you will need to modify it per the section below.
+4. You would need to manually build a new configuration.inc.php and upload it to the includes folder in your Web Store root directory. Follow the directions below to do this. You cannot copy your existing configuration.inc.php since there are too many modifications.
 
 5. <b>If you have modified your current templates, or created your own theme</b> copy over your template from the templates folder from the backup taken in step 1, otherwise, you may skip this step.
 
 6. <b>If you have modified or added files in the assets folder</b> copy over only the files you have modified from the assets folder in the backup you took in step 1, otherwise, you may skip this step.
 
 
-
 ## Changing your configuration.inc.php file
 
-A few items have been moved to other files and need to be deleted from your existing configuration.inc.php file. Look for the following lines and <b>delete</b> them from this file (they may not be together):
+You will need to extract key information from your configuration.inc.php file and build a new file to use on Web Store 2.1. In the source code, locate the following file: /includes/xlsws/dist/configuration.inc.php
 
-	define ('__DEVTOOLS_CLI__', __DOCROOT__ . __SUBDIRECTORY__ . '/../_devtools_cli');
-	define('ERROR_PAGE_PATH', __PHP_ASSETS__ . '/_core/error_page.php');
+Open this file and make the following modifications:
 
+	 Change define ('SERVER_INSTANCE', 'dev'); to define ('SERVER_INSTANCE', 'prod');
+	 
+	 Replace all INSERT instructions such as /*INSERT_DOCROOT*/ with the information from your original configuration.inc.php file.
+	 
+You can copy/paste these lines from your original configuration file as well, just make sure that the database encoding for utf8 remains since that is a new line.
+
+Upload this new configuration.inc.php to your /includes folder
 
 ## Run Upgrade Database
 
@@ -63,6 +68,6 @@ We have added three new template files which must appear with your other templat
 If you have a custom folder with your templates, you should copy these files from the deluxe template folder of the installer. 
 
 ## Upgrading Template
-If you have modified the theme of your Web Store, you will need to additionally upgrade your templates using the [[Web Store 2.1 Template Upgrade Guide|https://github.com/lightspeedretail/webstore/wiki/Template-Upgrade]]
+If you have modified the theme of your Web Store, you will need to additionally upgrade your templates using the [[Web Store 2.1 Template Upgrade Guide|https://github.com/lightspeedretail/webstore/wiki/Web-Store-2.1-Template-Upgrade-Guide]]
 
 	

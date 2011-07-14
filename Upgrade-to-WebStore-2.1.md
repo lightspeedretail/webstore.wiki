@@ -38,7 +38,7 @@ This document will detail the upgrade directions from WebStore 2.0.x to 2.1. Thi
 
 You will need to extract key information from your configuration.inc.php file and build a new file to use on Web Store 2.1. In the source code, locate the following file: /includes/xlsws/dist/configuration.inc.php
 
-Open this file and make the following modifications:
+Make a copy of this file where you can edit it and then make the following modifications:
 
 * Change define ('SERVER_INSTANCE', 'dev'); to define ('SERVER_INSTANCE', 'prod');
 * Replace all INSERT instructions such as /*INSERT_DOCROOT*/ with the information from your original configuration.inc.php file.

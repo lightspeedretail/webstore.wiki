@@ -25,7 +25,7 @@ This document will detail the upgrade directions from Web Store 2.0.x to 2.1. Th
 
 2. Take a backup of your Mysql database. You can use an SQL utility like phpMyAdmin from your web server's administrative panel, or alternatively login via ssh to take a backup directly if this is available to you.
 
-3. Download and open the Web Store 2.1 Installer. First, delete all files* from your current Web Store root directory either via FTP or SSH (delete only the files in the folder, not the folder itself). Copy all the files in the "Files to upload" folder in the installer to your Web Store root directory on your web server via FTP. * -- If you have a custom php.ini, php5.ini or custom .htaccess file in your root, leave these files in your Web Store folder.
+3. Download and open the Web Store 2.1 Installer. First, delete all files <b>except for the files noted below</b> from your current Web Store root directory either via FTP or SSH (delete only the files in the folder, not the folder itself). Copy all the files in the "Files to upload" folder in the installer to your Web Store root directory on your web server via FTP. <b>Exceptions:</b> If you have a custom php.ini, php5.ini or custom .htaccess file in your root, leave these files in your Web Store folder. Also you can leave your /photos folder alone since this will contain your header image and possible product photos.
 
 4. You would need to manually build a new configuration.inc.php and upload it to the includes folder in your Web Store root directory. Follow the directions below to do this. You cannot copy your existing configuration.inc.php since there are too many modifications.
 

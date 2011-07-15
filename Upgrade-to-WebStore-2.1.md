@@ -1,17 +1,17 @@
-# Upgrade to WebStore 2.1 Guide
+# Upgrade to Web Store 2.1 Guide
 
 ## Introduction
 
-This document will detail the upgrade directions from WebStore 2.0.x to 2.1. This upgrade is a significant upgrade. Nearly every file has been changed in 2.1 because of the removal of the Zend Optimizer requirement. Because of the significant amount of changes in 2.1, the steps below outline the recommended procedure to perform an upgrade from a 2.0.9 installation to version 2.1.
+This document will detail the upgrade directions from Web Store 2.0.x to 2.1. This upgrade is a significant upgrade. Nearly every file has been changed in 2.1 because of the removal of the Zend Optimizer requirement. Because of the significant amount of changes in 2.1, the recommended upgrade path is to temporarily remove your current installation, install a clean copy of 2.1.0 and then copy back your custom files and templates. The steps below outline this procedure.
 
-## Significant changes and features
+## Significant changes and new features
 
-* <b>Open Source WebStore!</b> Beginning with WebStore 2.1, core files are no longer encrypted with Zend and you no longer need Zend installed on your web server for WebStore. Any file in WebStore can be viewed and edited (however, not every file <i>should</i> be edited. Please review our [[Best Coding Practices]] for additional information.)
-* Promo Codes: Also known as Coupon Codes, you can distribute codes which apply discounts to orders on WebStore. Codes have an effective start and stop date, and can discount by percentage or dollar values, and include restrictions such as thresholds (i.e. only good over $50) or applied to certain product codes.
+* <b>Open Source Web Store!</b> Beginning with Web Store 2.1, core files are no longer encrypted with Zend and you no longer need Zend installed on your web server for Web Store. Any file in Web Store can be viewed and edited (however, not every file <i>should</i> be edited. Please review our [[Best Coding Practices]] for additional information.)
+* Promo Codes: Also known as Coupon Codes, you can distribute codes which apply discounts to orders on Web Store. Codes have an effective start and stop date, and can discount by percentage or dollar values, and include restrictions such as thresholds (i.e. only good over $50) or applied to certain product codes.
 * Tier-based shipping: Provide shipping prices based on cart value brackets ($0-49.99, $5.00 shipping, 50-149.99 $12.00 shipping, etc)
 * Free shipping: Easily set free shipping with optional threshold
 * Advanced Search: Narrow down your search to a price range or within a specific category
-* Configurable Session Management: Set WebStore/PHP sessions to use File System or Database
+* Configurable Session Management: Set Web Store/PHP sessions to use File System or Database
 * Optimized Code and in-code documentation: Many features have been optimized for speed and efficiently, resulting in a faster purchasing experience. Additionally, functions and templates have added comments and descriptions to make customizing easier
 
 
@@ -25,7 +25,7 @@ This document will detail the upgrade directions from WebStore 2.0.x to 2.1. Thi
 
 2. Take a backup of your Mysql database. You can use an SQL utility like phpMyAdmin from your web server's administrative panel, or alternatively login via ssh to take a backup directly if this is available to you.
 
-3. Download and open the Web Store 2.1 Installer. First, delete all files from your current Web Store root directory either via FTP or SSH (delete only the files in the folder, not the folder itself). Copy all the files in the "Files to upload" folder in the installer to your Web Store root directory on your web server via FTP.
+3. Download and open the Web Store 2.1 Installer. First, delete all files* from your current Web Store root directory either via FTP or SSH (delete only the files in the folder, not the folder itself). Copy all the files in the "Files to upload" folder in the installer to your Web Store root directory on your web server via FTP. * -- If you have a custom php.ini, php5.ini or custom .htaccess file in your root, leave these files in your Web Store folder.
 
 4. You would need to manually build a new configuration.inc.php and upload it to the includes folder in your Web Store root directory. Follow the directions below to do this. You cannot copy your existing configuration.inc.php since there are too many modifications.
 

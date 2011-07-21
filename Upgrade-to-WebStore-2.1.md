@@ -25,10 +25,15 @@ This document will detail the upgrade directions from Web Store 2.0.x to 2.1. Th
 <b>Prior to following the steps below, it is recommended that you point any links to your Web Store from external websites (such as your main website) to a page that mentions to your shoppers that the Web Store is under maintenance.</b>
 
 1. Take a full backup of your Web Store's source code. We recommend downloading your website via FTP to a local drive. Ensure that your FTP client is set to download in strict raw binary mode. Failure to ensure this will result in a corrupted backup of your Web Store source files. The critical files are your /includes/configuration.inc.php file as well as your /assets folder if you have made any customizations, and your /templates folder for whatever template set you have customized. Also note if you have had web designers modify your website, you may wish to contact them for assistance for this upgrade.
+
 2. Take a backup of your Mysql database. You can use an SQL utility like phpMyAdmin from your web server's administrative panel, or alternatively login via ssh to take a backup directly if this is available to you.
+
 3. Download and open the Web Store 2.1 Installer. First, delete all files from your current Web Store root directory either via FTP or SSH (delete only the files in the folder, not the folder itself). Copy all the files in the "Files to upload" folder in the installer to your Web Store root directory on your web server via FTP.
+
 4. You would need to manually build a new configuration.inc.php and upload it to the includes folder in your Web Store root directory. Follow the directions below to do this. You cannot copy your existing configuration.inc.php since there are too many modifications.
+
 5. <b>If you have modified your current templates, or created your own theme</b> copy over your template from the templates folder from the backup taken in step 1, otherwise, you may skip this step.
+
 6. <b>If you have modified or added files in the assets folder</b> copy over only the files you have modified from the assets folder in the backup you took in step 1, otherwise, you may skip this step.
 
 

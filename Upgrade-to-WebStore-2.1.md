@@ -4,7 +4,7 @@
 
 This document will detail the upgrade directions from Web Store 2.0.x to 2.1. This upgrade is a significant upgrade. Nearly every file has been changed in 2.1 because of the removal of the Zend Optimizer requirement. Because of the significant amount of changes in 2.1, the recommended upgrade path is to temporarily remove your current installation, install a clean copy of 2.1.0 and then copy back your custom files and templates. The steps below outline this procedure.
 
-### NOTE: Web Store 2.1x is only supported on LightSpeed 3.5.x. Several issues pertaining to Web Store were made in 3.5 and work only in conjunction with changes to Web Store. Please contact LightSpeed if you have questions about your eligibility to upgrade.
+### NOTE: Web Store 2.1x is only supported on LightSpeed 3.5.x. Several changes pertaining to Web Store were made in 3.5 and work only in conjunction with the new 2.1 software. Please contact LightSpeed if you have questions about your eligibility to upgrade.
 
 ## Significant changes and new features
 

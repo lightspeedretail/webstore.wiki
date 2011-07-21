@@ -4,7 +4,10 @@
 
 This document will detail the upgrade directions from Web Store 2.0.x to 2.1. This upgrade is a significant upgrade. Nearly every file has been changed in 2.1 because of the removal of the Zend Optimizer requirement. Because of the significant amount of changes in 2.1, the recommended upgrade path is to temporarily remove your current installation, install a clean copy of 2.1.0 and then copy back your custom files and templates. The steps below outline this procedure.
 
+### NOTE: Web Store 2.1x is only supported on LightSpeed 3.5.x. Several issues pertaining to Web Store were made in 3.5 and work only in conjunction with changes to Web Store. Please contact LightSpeed if you have questions about your eligibility to upgrade.
+
 ## Significant changes and new features
+
 
 * <b>Open Source Web Store!</b> Beginning with Web Store 2.1, core files are no longer encrypted with Zend and you no longer need Zend installed on your web server for Web Store. Any file in Web Store can be viewed and edited (however, not every file <i>should</i> be edited. Please review our [[Best Coding Practices]] for additional information.)
 * Promo Codes: Also known as Coupon Codes, you can distribute codes which apply discounts to orders on Web Store. Codes have an effective start and stop date, and can discount by percentage or dollar values, and include restrictions such as thresholds (i.e. only good over $50) or applied to certain product codes.
@@ -25,7 +28,7 @@ This document will detail the upgrade directions from Web Store 2.0.x to 2.1. Th
 
 2. Take a backup of your Mysql database. You can use an SQL utility like phpMyAdmin from your web server's administrative panel, or alternatively login via ssh to take a backup directly if this is available to you.
 
-3. Download and open the Web Store 2.1 Installer. First, delete all files <b>except for the files noted below</b> from your current Web Store root directory either via FTP or SSH (delete only the files in the folder, not the folder itself). Copy all the files in the "Files to upload" folder in the installer to your Web Store root directory on your web server via FTP. <b>Exceptions:</b> If you have a custom php.ini, php5.ini or custom .htaccess file in your root, leave these files in your Web Store folder. Also you can leave your /photos folder alone since this will contain your header image and possible product photos.
+3. Download and open the Web Store 2.1 Installer. First, delete all files from your current Web Store root directory either via FTP or SSH (delete only the files in the folder, not the folder itself). Copy all the files in the "Files to upload" folder in the installer to your Web Store root directory on your web server via FTP.
 
 4. You would need to manually build a new configuration.inc.php and upload it to the includes folder in your Web Store root directory. Follow the directions below to do this. You cannot copy your existing configuration.inc.php since there are too many modifications.
 

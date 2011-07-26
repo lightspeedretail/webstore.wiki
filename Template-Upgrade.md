@@ -4,6 +4,10 @@
 
 This document will detail the upgrade directions to upgrade your theme/look and feel if you have modified or created your own set. The document will be split between mandatory template changes, verses optional template changes that are only relevant to the pre-defined themes that we have available. Mandatory changes are required in order for Web Store 2.1 to function properly.
 
+## Helpful Hint
+
+If you are receiving white screens, AJAX errors or other upgrade issues, run an Upgrade Check on your site to see what upgrade items may have been missed. Use your store URL with /install.php?check   (i.e. http://store.example.com/install.php?check or http://www.example.com/store/install.php?check depending on your setup)
+
 ## Mandatory Changes
 
 

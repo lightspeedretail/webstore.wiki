@@ -26,7 +26,8 @@ If you are receiving white screens, AJAX errors or other upgrade issues, run an 
 <b>Change the line</b>
 
 	<p class="price"><?= _xls_currency($_ITEM->Sell) ?>
-	<?= ($_ITEM->SellDiscount > 0)?sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):"";  ?></p>
+	<?= ($_ITEM->SellDiscount > 0)?sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):"";  ?>
+	</p>
 
 <b>To</b>
 

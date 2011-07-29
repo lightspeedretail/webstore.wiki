@@ -33,7 +33,7 @@ If you are receiving white screens, AJAX errors or other upgrade issues, run an 
 
 	<p class="price">
 	<?= ($_ITEM->Discounted)?_xls_currency($_ITEM->SellDiscount) . sprintf("<br/><strike>%s</strike>" ,  _xls_currency($_ITEM->SellBase)):_xls_currency($_ITEM->Sell);  ?>
-</p>
+	</p>
 
 ### checkout.tpl.php
 

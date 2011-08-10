@@ -49,6 +49,9 @@ Upload this new configuration.inc.php to your /includes folder
 
 Your website will not load (white screen) until you perform the <b>Upgrade Web Store Database</b> command in the Web Admin panel. New fields were added for additional functionality, and the Upgrade command will modify your database with these new fields. You may perform an upgrade of this by going under Tools -> Web Store -> Admin Panel -> System -> Tasks. Ensure that your site loads at this point. 
 
+## Run an Upgrade Check
+
+Run a check of your upgrade status by going to your store URL and adding /install.php?check to the end (for example, http://www.example.com/store/install.php?check). This will print a chart of system checks including required PHP libraries as well as folders that need writable access and 2.1 upgrade changes. You can refer back to this URL multiple times as you go through the upgrade process to ensure key steps have been completed.
 
 ## Restoring functional customizations
 

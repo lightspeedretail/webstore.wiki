@@ -1,12 +1,13 @@
+//todo: this needs to be cleaned up a bit
+
 You can display slashed prices in your product detail page and the product grid with a few template changes. This feature requires you to use the Web Price field in your product card with your discounted or sale price, and will show the regular Sell Price as the "normal" price with a slash.
 
 To use them in some sort of a "prices slashed" labeling, you can remove a commented field which exists in your /templates/(templatename)/product_detail.tpl.php template. 
 
 Note around lines 79-83 you have the following code:
-`
-			<!--  
-				<div class="price_reg"><?php _p("Regular Price"); ?> : <strike><?= _xls_currency($this->prod->Sell) ; ?></strike></div>
-				-->`
+    <!--  
+    <div class="price_reg"><?php _p("Regular Price"); ?> : <strike><?= _xls_currency($this->prod->Sell) ; ?></strike></div>
+    -->
 	
 If you remove the <!-- and --> comment lines, it will display the regular price with a slash above your web sell price. You can change the labeling for your needs as well.
 
@@ -14,11 +15,11 @@ If you remove the <!-- and --> comment lines, it will display the regular price 
 If you wanted to change the grid when you're browsing, that file is product_list_item.tpl.php which is the template for the individual "cell" in the grid.
 
 The code:
-`<?= _xls_currency($_ITEM->Price); ?>`
+    <?= _xls_currency($_ITEM->Price); ?>
 
 on line 35 can be changed to:
 
-`<strike><?= _xls_currency($_ITEM->Sell); ?></strike> <?= _xls_currency($_ITEM->SellWeb); ?>`
+    <strike><?= _xls_currency($_ITEM->Sell); ?></strike> <?= _xls_currency($_ITEM->SellWeb); ?>
 
 
 You can also use coloring with in the HTML/CSS similar to this: store.dunbarcycles.com or http://www.defconproshop.com/index.php?search=onsale
@@ -28,11 +29,8 @@ To calculate a percentage off, you can do this:
 
 this is an example of the entire line 35 in product_list_item.tpl.php
 
-`<div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?php if ($_ITEM->SellWeb<$_ITEM->Sell) echo (-100*(1-($_ITEM->Sell/$_ITEM->SellWeb)))."% off "; ?><?= _xls_currency($_ITEM->SellWeb); ?></a></div>`
-
+    <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?php if ($_ITEM->SellWeb<$_ITEM->Sell) echo (-100*(1-($_ITEM->Sell/$_ITEM->SellWeb)))."% off "; ?><?= _xls_currency($_ITEM->SellWeb); ?></a></div>
 
 Which would display a percentage discount calculated next to the price.
-
-
 
 

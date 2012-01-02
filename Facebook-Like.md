@@ -1,5 +1,3 @@
-# Tips and Tricks to Customizing WebStore 2.1
-
 # Facebook Like
 
 Adding a Facebook Like button is simple with WebStore 2.1. To place in your button, edit the file product_detail.tpl.php and place in the following code where you want the button to appear (such as the blank line between the lblDescription->Render() and arrAutoAddProducts commands)

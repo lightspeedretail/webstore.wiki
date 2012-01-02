@@ -11,6 +11,6 @@
 
 ### Specific Task Documentation
 * [[Adding Facebook Like button to product detail page|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]
+* [[Changing the template tabs|https://github.com/lightspeedretail/webstore/wiki/Editing-Tabs]]
 * [[Creating a custom Web Store home page|https://github.com/lightspeedretail/webstore/wiki/Overriding-Web-Store-home-page-with-a-custom-index]]
-* [[Editing the tabs|https://github.com/lightspeedretail/webstore/wiki/Editing-Tabs]]
 * [[Showing slashes through discounted prices|https://github.com/lightspeedretail/webstore/wiki/Showing-Slashed-prices-to-show-discount]]

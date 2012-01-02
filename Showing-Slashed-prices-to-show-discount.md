@@ -5,9 +5,9 @@ You can display slashed prices in your product detail page and the product grid 
 To use them in some sort of a "prices slashed" labeling, you can remove a commented field which exists in your /templates/(templatename)/product_detail.tpl.php template. 
 
 Note around lines 79-83 you have the following code:
-    <!--  
+    `<!--  
     <div class="price_reg"><?php _p("Regular Price"); ?> : <strike><?= _xls_currency($this->prod->Sell) ; ?></strike></div>
-    -->
+    -->`
 	
 If you remove the <!-- and --> comment lines, it will display the regular price with a slash above your web sell price. You can change the labeling for your needs as well.
 

@@ -8,4 +8,6 @@
 ### General Customization Guidelines
 * [[Basic Customization|https://github.com/lightspeedretail/webstore/wiki/Basic-Customization]]
 * [[Advanced Customization|https://github.com/lightspeedretail/webstore/wiki/Advanced-Customization]]
-* [[Tips and Tricks|https://github.com/lightspeedretail/webstore/wiki/Tips-and-Tricks]]
+
+### Specific Task Documentation
+* [[Adding Facebook Like button|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]

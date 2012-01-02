@@ -1,4 +1,4 @@
-By default, when a shopper visits your online store, Web Store will show the product grid with the first page of products. These are normally the first few products alphabetically (or in whatever order you've chosen under Tools->eCommerce->Admin Panel->Configuration->Appearance->Products). 
+By default, when a shopper visits your online store, Web Store will show the product grid with the first page of products. These are normally the first few products alphabetically (or in whatever order you've chosen under Tools->eCommerce->Admin Panel->Configuration->Appearance->Products->Product Sorting). 
 
 Web Store will allow you to override this and show a replacement page. The header and footer will remain (for example, the header image, tabs and bottom copyright bar), but the internal "viewport" will be overridden with your custom information.
 

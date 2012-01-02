@@ -15,7 +15,7 @@ If you remove the <!-- and --> comment lines, it will display the regular price 
 If you wanted to change the grid when you're browsing, that file is product_list_item.tpl.php which is the template for the individual "cell" in the grid.
 
 The code:
-    <?= _xls_currency($_ITEM->Price); ?>
+    `<?= _xls_currency($_ITEM->Price); ?>`
 
 on line 35 can be changed to:
 

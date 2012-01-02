@@ -11,4 +11,4 @@
 
 ### Specific Task Documentation
 * [[Adding Facebook Like button|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]
-* [[Overriding Web Store home page|https://github.com/lightspeedretail/webstore/wiki/Overriding-Web-Store-home-page-with-a-custom-index]]
+* [[Creating a Web Store home page|https://github.com/lightspeedretail/webstore/wiki/Overriding-Web-Store-home-page-with-a-custom-index]]

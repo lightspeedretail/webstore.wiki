@@ -10,5 +10,6 @@
 * [[Advanced Customization|https://github.com/lightspeedretail/webstore/wiki/Advanced-Customization]]
 
 ### Specific Task Documentation
-* [[Adding Facebook Like button|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]
+* [[Adding Facebook Like button to product detail page|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]
 * [[Creating a custom Web Store home page|https://github.com/lightspeedretail/webstore/wiki/Overriding-Web-Store-home-page-with-a-custom-index]]
+* [[Showing slashes through discounted prices|https://github.com/lightspeedretail/webstore/wiki/Showing-Slashed-prices-to-show-discount]]

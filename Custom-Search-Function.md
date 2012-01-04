@@ -23,7 +23,7 @@ To get going, paste in the following starter text into your new file:
 
 This text creates the framework of a custom override. The include_once() file references the original file we will be extending. We are creating a new class name called my_search that will contain any functions you are customizing.
 
-Open the original xlsws_includes/searchresults.php file and copy the functions you are modifying, pasting them in your custom file inside the class (where it says //override functions here).
+Open the original /xlsws_includes/searchresults.php file and copy the functions you are modifying, pasting them in your custom file inside the class (where it says //override functions here).
 
 A common function to copy and modify is the GetCriteriaCondition() function which is used to parse the search string and build the SQL Query using LIKE statements against various fields. The default function looks for the search string within the fields Code, Name, DescriptionShort, Description and the Web Keywords. (Note that "code" refers to Product Code, "Name" is the product card description, "Description" is the Web Long Description and DescriptionShort is the Web Short Description.)
 

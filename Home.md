@@ -9,8 +9,11 @@
 * [[Basic Customization|https://github.com/lightspeedretail/webstore/wiki/Basic-Customization]]
 * [[Advanced Customization|https://github.com/lightspeedretail/webstore/wiki/Advanced-Customization]]
 
-### Specific Task Documentation
+### Specific Template Tasks Documentation
 * [[Adding Facebook Like button to product detail page|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]
 * [[Changing the template tabs|https://github.com/lightspeedretail/webstore/wiki/Editing-Tabs]]
 * [[Creating a custom Web Store home page|https://github.com/lightspeedretail/webstore/wiki/Overriding-Web-Store-home-page-with-a-custom-index]]
 * [[Showing slashes through discounted prices|https://github.com/lightspeedretail/webstore/wiki/Showing-Slashed-prices-to-show-discount]]
+
+### Specific Programming Tasks Documentation
+* [[Customizing the Search Function|Custom-Search-Function]]

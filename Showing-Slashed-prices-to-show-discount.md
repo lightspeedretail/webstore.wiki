@@ -12,14 +12,14 @@ Note around lines 79-83 you have the following code:
 If you remove the <!-- and --> comment lines, it will display the regular price with a slash above your web sell price. You can change the labeling for your needs as well.
 
 
-If you wanted to change the grid when you're browsing, that file is product_list_item.tpl.php which is the template for the individual "cell" in the grid.
+If you wanted to change the grid when you're browsing, that file is <b>product_list_item.tpl.php</b> which is the template for the individual "cell" in the grid.
 
 The code:
-    `<?= _xls_currency($_ITEM->Price); ?>`
+     <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?= _xls_currency($_ITEM->Price); ?></a></div>
 
-on line 35 can be changed to:
+on line 36 can be replaced with:
 
-    <strike><?= _xls_currency($_ITEM->Sell); ?></strike> <?= _xls_currency($_ITEM->SellWeb); ?>
+    <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?php if ($_ITEM->SellWeb<$_ITEM->Sell) echo '<strike>'._xls_currency($_ITEM->Sell).'</strike> '._xls_currency($_ITEM->SellWeb); else echo _xls_currency($_ITEM->Price); ?></a></div>
 
 
 You can also use coloring with in the HTML/CSS similar to this: store.dunbarcycles.com or http://www.defconproshop.com/index.php?search=onsale
@@ -27,7 +27,7 @@ You can also use coloring with in the HTML/CSS similar to this: store.dunbarcycl
 
 To calculate a percentage off, you can do this:
 
-this is an example of the entire line 35 in product_list_item.tpl.php
+this is an example of the entire line 35 in <b>product_list_item.tpl.php</b>
 
     <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?php if ($_ITEM->SellWeb<$_ITEM->Sell) echo (-100*(1-($_ITEM->Sell/$_ITEM->SellWeb)))."% off "; ?><?= _xls_currency($_ITEM->SellWeb); ?></a></div>
 

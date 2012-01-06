@@ -4,26 +4,30 @@ You can display slashed prices in your product detail page and the product grid 
 
 To use them in some sort of a "prices slashed" labeling, you can remove a commented field which exists in your /templates/(templatename)/product_detail.tpl.php template. 
 
+### Showing slashes in pricing details
+
 Note around lines 79-83 you have the following code:
-    `<!--  
+
+    <!--  
     <div class="price_reg"><?php _p("Regular Price"); ?> : <strike><?= _xls_currency($this->prod->Sell) ; ?></strike></div>
-    -->`
+    -->
 	
 If you remove the <!-- and --> comment lines, it will display the regular price with a slash above your web sell price. You can change the labeling for your needs as well.
 
-
+### Showing slashes in product grid cells
 If you wanted to change the grid when you're browsing, that file is <b>product_list_item.tpl.php</b> which is the template for the individual "cell" in the grid.
 
 The code:
-     <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?= _xls_currency($_ITEM->Price); ?></a></div>
+
+    <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?= _xls_currency($_ITEM->Price); ?></a></div>
 
 on line 36 can be replaced with:
 
     <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?php if ($_ITEM->SellWeb<$_ITEM->Sell) echo '<strike>'._xls_currency($_ITEM->Sell).'</strike> '._xls_currency($_ITEM->SellWeb); else echo _xls_currency($_ITEM->Price); ?></a></div>
 
+You can also use coloring with in the HTML/CSS similar to this: http://store.dunbarcycles.com or http://www.defconproshop.com/index.php?search=onsale
 
-You can also use coloring with in the HTML/CSS similar to this: store.dunbarcycles.com or http://www.defconproshop.com/index.php?search=onsale
-
+### Showing a percentage off in the product grid
 
 To calculate a percentage off, you can do this:
 

@@ -21,3 +21,17 @@ These are your tabs. You can change any of these by changing the word inside the
 
 (Note older templates may use _p() instead of _xt() for string printing)
 
+## Changing a tab to do a search instead of a custom page
+
+
+To get one of the tabs to show products in a grid format, you can change it so that it uses the search mechanism instead of a custom page. The trade-off is that you won't be able to add additional information above the product listings like you can in a Custom Page. To get the "grid" of products using a certain keyword, start by running a searching yourself that shows you the products. 
+
+For example, if you have added the keyword "specialdeals" to certain Product Cards, then simply search for this word in your searchbox. After it brings up the products, look at your URL, which will probably be something like:
+
+`http://www.webstore.site/index.php?search=specialdeals`
+
+Copy the url beginning with /index and change your A HREF in your tabs to use this URL (per the above instructions). The resulting line will look something like:
+
+    <li id="newProducts"><a href="/index.php?search= specialdeals"><?php _xt('Special Deals'); ?></a></li>
+
+Note that we've left the "id" alone in the particular tab we're using. Just change the HREF portion and the xt() portion to make your this tab work properly.

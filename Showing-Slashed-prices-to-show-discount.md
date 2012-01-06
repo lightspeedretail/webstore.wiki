@@ -33,7 +33,7 @@ To calculate a percentage off, you can do this:
 
 this is an example of the entire line 35 in <b>product_list_item.tpl.php</b>
 
-    <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?php if ($_ITEM->SellWeb<$_ITEM->Sell) echo (-100*(1-($_ITEM->Sell/$_ITEM->SellWeb)))."% off "; ?><?= _xls_currency($_ITEM->SellWeb); ?></a></div>
+    <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?= _xls_currency($_ITEM->SellWeb); ?><?php if ($_ITEM->SellWeb<$_ITEM->Sell) echo " (".round((-100*(1-($_ITEM->Sell/$_ITEM->SellWeb))),0)."% off)"; ?></a></div>
 
 Which would display a percentage discount calculated next to the price.
 

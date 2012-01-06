@@ -1,5 +1,3 @@
-//todo: this needs to be cleaned up a bit
-
 You can display slashed prices in your product detail page and the product grid with a few template changes. This feature requires you to use the Web Price field in your product card with your discounted or sale price, and will show the regular Sell Price as the "normal" price with a slash.
 
 To use them in some sort of a "prices slashed" labeling, you can remove a commented field which exists in your /templates/(templatename)/product_detail.tpl.php template. 

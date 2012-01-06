@@ -2,6 +2,8 @@ You can display "slashed prices" in your product detail page and the product gri
 
 To make any of these changes, you will need to edit your template files. Under the <b>/templates</b> folder, you will have a subfolder corresponding with the template set you're currently using (specified at Tools->eCommerce->Admin Panel->Configuration->Appearance->Store Template). Under your chosen folder, you will find the files you need to modify.
 
+<i>Please note the line numbers provided below may vary slightly in different templates, or may be inaccurate if your templates have been extensively modified. In this case, look at the code itself to match up with our directions.</i>
+
 ### Showing slashes in pricing details
 ![figure 1](http://www.lightspeedretail.com/modx/assets/images/help/Github/slashed1.jpg)
 
@@ -35,7 +37,7 @@ You can also use coloring with in the HTML/CSS similar to this: http://store.dun
 
 To calculate a percentage off, you can do this:
 
-this is an example of the entire line 35 in <b>product_list_item.tpl.php</b>
+this is an example of the entire line 36 in <b>product_list_item.tpl.php</b>
 
     <div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?= _xls_currency($_ITEM->SellWeb); ?><?php if ($_ITEM->SellWeb<$_ITEM->Sell) echo " (".round((-100*(1-($_ITEM->Sell/$_ITEM->SellWeb))),0)."% off)"; ?></a></div>
 

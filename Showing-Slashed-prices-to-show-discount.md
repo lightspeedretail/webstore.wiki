@@ -1,8 +1,11 @@
-You can display slashed prices in your product detail page and the product grid with a few template changes. This feature requires you to use the Web Price field in your product card with your discounted or sale price, and will show the regular Sell Price as the "normal" price with a slash.
+You can display "slashed prices" in your product detail page and the product grid with a few template changes. This feature requires you to use the Web Price field in your product card with your discounted or sale price, and will show the regular Sell Price as the "normal" price with a slash.
 
-To use them in some sort of a "prices slashed" labeling, you can remove a commented field which exists in your /templates/(templatename)/product_detail.tpl.php template. 
+To make any of these changes, you will need to edit your template files. Under the <b>/templates</b> folder, you will have a subfolder corresponding with the template set you're currently using (specified at Tools->eCommerce->Admin Panel->Configuration->Appearance->Store Template). Under your chosen folder, you will find the files you need to modify.
 
 ### Showing slashes in pricing details
+![figure 1](http://www.lightspeedretail.com/modx/assets/images/help/Github/slashed1.jpg)
+
+To use slashes in pricing detials, edit the file <b>product_detail.tpl.php</b> which is the template for the individual "cell" in the grid.
 
 Note around lines 79-83 you have the following code:
 
@@ -13,6 +16,8 @@ Note around lines 79-83 you have the following code:
 If you remove the <!-- and --> comment lines, it will display the regular price with a slash above your web sell price. You can change the labeling for your needs as well.
 
 ### Showing slashes in product grid cells
+![figure 2](http://www.lightspeedretail.com/modx/assets/images/help/Github/slashed2.jpg)
+
 If you wanted to change the grid when you're browsing, that file is <b>product_list_item.tpl.php</b> which is the template for the individual "cell" in the grid.
 
 The code:
@@ -26,6 +31,7 @@ on line 36 can be replaced with:
 You can also use coloring with in the HTML/CSS similar to this: http://store.dunbarcycles.com or http://www.defconproshop.com/index.php?search=onsale
 
 ### Showing a percentage off in the product grid
+![figure 3](http://www.lightspeedretail.com/modx/assets/images/help/Github/slashed3.jpg)
 
 To calculate a percentage off, you can do this:
 

@@ -35,4 +35,4 @@ Edit the file <b>/custom_includes/prepend.inc.php</b> and add the code:
      exit;
      }
 
-This will cause Web Store to redirect to a custom page upon a first visit. Note that your custom page must then contain links to Web Store that have GET information on the URL (such as a category or product link such as `http://www.webstore.site/index.php?c=28`), since any other URL will redirect back to your custom page in a circular fashion.
+This will cause Web Store to redirect to a custom page upon a first visit. Note that your custom page must then contain links to Web Store that have GET information on the URL (for example, a category or product link such as `http://www.webstore.site/index.php?c=28`), since any other URL will redirect back to your custom page in a circular fashion.

@@ -1,7 +1,9 @@
 Changing the tab labels can be done by making a small change to the template that you're using by editing the HTML. 
-All templates are under a /templates folder, and then under there is the template sets, one of which will be the one you're using for your site ("deluxe" is the most common, but check under Tools->eCommerce->Admin Panel->Configuration->Appearance->Store Template). 
+All templates are under a /templates folder, and then under there is the template sets, one of which will be the one you're using for your site ("deluxe" is the most common, but check under Tools->eCommerce->Admin Panel->Configuration->Appearance->Store Template if you are not sure which one you are using).
 
-Below that folder is a file called **index.tpl.php**
+To begin, you will need to connect to your site with FTP (SFTP if you are a hosted client. Contact support@lightspeedretail.com for your SFTP connection information if you do not have this.) When you are viewing your files, find a folder called **/templates** and then your template set folder you're currently using. Within this folder you will find a file called **index.tpl.php** that you will be editing.
+
+(Some FTP programs such as Transmit will let you right-click on the file and edit directly. Or you may have to download the file locally, make your changes, then reupload to the site.)
 
 There is a set of lines (starting around line 152) that read:
 
@@ -32,6 +34,6 @@ For example, if you have added the keyword "specialdeals" to certain Product Car
 
 Copy the url beginning with /index and change your A HREF in your tabs to use this URL (per the above instructions). The resulting line will look something like:
 
-    <li id="newProducts"><a href="/index.php?search= specialdeals"><?php _xt('Special Deals'); ?></a></li>
+    <li id="newProducts"><a href="/index.php?search=specialdeals"><?php _xt('Special Deals'); ?></a></li>
 
 Note that we've left the "id" alone in the particular tab we're using. Just change the HREF portion and the xt() portion to make your this tab work properly.

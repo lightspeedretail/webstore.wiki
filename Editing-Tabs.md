@@ -3,7 +3,7 @@ All templates are under a /templates folder, and then under there is the templat
 
 To begin, you will need to connect to your site with FTP (SFTP if you are a hosted client. Contact support@lightspeedretail.com for your SFTP connection information if you do not have this.) When you are viewing your files, find a folder called **/templates** and then your template set folder you're currently using. Within this folder you will find a file called **index.tpl.php** that you will be editing.
 
-![index](http://www.lightspeedretail.com/modx/assets/images/help/Gidhub/fileindex.jpg)
+<center>![index](http://www.lightspeedretail.com/modx/assets/images/help/Gidhub/fileindex.jpg)</center>
 
 (Some FTP programs such as Transmit will let you right-click on the file and edit directly. Or you may have to download the file locally, make your changes, then reupload to the site.)
 

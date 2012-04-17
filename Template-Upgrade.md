@@ -1,127 +1,157 @@
-# Upgrade to Web Store 2.1 Templates
+# Template Upgrade Guide
 
 # Introduction
 
 This document will detail the upgrade directions to upgrade your theme/look and feel if you have modified or created your own set. The document will be split between mandatory template changes, verses optional template changes that are only relevant to the pre-defined themes that we have available. Mandatory changes are required in order for Web Store 2.1 to function properly.
 
+This document covers all template changes from 2.0.7 all the way to the most recent version. This document is useful for those upgrading from 2.0.9 directly to the most recent Web Store version.
+
 ## Helpful Hint
 
 If you are receiving white screens, AJAX errors or other upgrade issues, run an Upgrade Check on your site to see what upgrade items may have been missed. Use your store URL with /install.php?check   (i.e. http://store.example.com/install.php?check or http://www.example.com/store/install.php?check depending on your setup)
 
-## Mandatory Changes
+## THE FOLLOWING CHANGES ARE FROM 2.0.7 TO 2.0.8
+
+* No template changes were made
 
 
-### cart.tpl.php
+# THE FOLLOWING CHANGES ARE FROM 2.0.8 TO 2.0.9
 
-<b>Change the line</b>
+# email_header.tpl.php
 
-     <div style="position: relative; top: -53px;">
+Add the following to the top of the file, where HTML code begins:
+<html>
+	<head>
 
-<b>To</b>
-
-     <div class="receipt_checkout_continue rounded-bottom">
-
-### cart_item.tpl.php
-
-<b>Change the line</b>
-
-	<p class="price"><?= _xls_currency($_ITEM->Sell) ?>
-	<?= ($_ITEM->SellDiscount > 0)?sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):"";  ?>
-	</p>
-
-<b>To</b>
-
-	<p class="price">
-	<?= ($_ITEM->Discounted)?_xls_currency($_ITEM->SellDiscount) . sprintf("<br/><strike>%s</strike>" ,  _xls_currency($_ITEM->SellBase)):_xls_currency($_ITEM->Sell);  ?>
-	</p>
-
-### checkout.tpl.php
-
-<b>Add the following line right above <?php $this->pnlShipping->Render(); ?></b>
-
-	<?php if(isset($this->pnlPromoCode) && ($this->pnlPromoCode->Visible)): ?>
-	<?php $this->pnlPromoCode->Render() ?>
-	<?php endif; ?>
-
-### email_header.tpl.php
-
-<b>Add the following line to the very bottom of this file</b>
-
-	<td style="padding:15px;" width="780px">
-
-### generic_cart_item.tpl.php
-
-<b>Change the line</b>
-
-	<p class="price"><?= _xls_currency($_ITEM->Sell) ?><?= ($_ITEM->SellDiscount > 0)?sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):"";  ?></p>
-
-<b>To</b>
-
-	<p class="price"><?= ($_ITEM->Discounted)?_xls_currency($_ITEM->SellDiscount) . sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):_xls_currency($_ITEM->Sell);  ?></p>
-
-### myaccount.tpl.php
-
-<b>Change</b>
-
-	<?php foreach($this->orders as $order): ?>
-	<a href="index.php?xlspg=order_track&getuid=<?= $order->Linkid ?>"><?=  $order->IdStr  ?></a><br/>
-	<?php endforeach; ?>
-
-<b>To</b>
-
-	<table width='100%'>
-	<?php foreach($this->orders as $order): ?>
-	<tr>
-	<td><a href="index.php?xlspg=order_track&getuid=<?php _xt($order->Linkid); ?>"><?php _xt($order->IdStr);?></a></td>
-	</tr>			
-	<?php endforeach; ?>
-	</table>
-
-### product_detail_additional_images.tpl.php
-
-<b>Change</b>
-
-	<a href="#" <?php $_CONTROL->Form->pxyEnlarge->RenderAsEvents($img->Rowid) ?>><img src="<?= Images::GetUrl($img->Rowid , Images::SMALL); ?>" alt="" class="" style="height: 40px; width: 40px;"/></a>
-
-<b>To</b>
-
-	<a href="#" <?php $_CONTROL->Form->pxyEnlarge->RenderAsEvents($img->Rowid) ?>><img src="<?= Images::GetUrl($img->Rowid , Images::SMALL); ?>" alt="" class="" style="<?php echo "height: "._xls_get_conf("MINI_IMAGE_WIDTH")."px; width: "._xls_get_conf("MINI_IMAGE_HEIGHT")."px;" ?>"/></a>
-
-### searchbox.tpl.php
-
-<b>Add the following to the top of the file between the <?php and ?> areas
-
-	$this->misc_components['advanced_search']->SetCustomStyle('margin-left','-3px'); 
-	if (QApplication::IsBrowser(QBrowserType::Firefox)) 
-	$this->misc_components['search_img']->SetCustomStyle('margin-left','-5px');
-
-<b>Add the following line after <?= $this->misc_components['search_img']->Render(); ?>, just before span
-
-	<?= $this->misc_components['advanced_search']->Render(); ?>
+Add the following after the </style> tag:
+</head>
+		
+<body>	
+<div>
 
 
-### webstore.css
+#THE FILES BELOW ARE REQUIRED ONLY FOR GIFT REGISTRY UPGRADES:
 
-<b>Add the following CSS class</b>
+# gift_search_detail_item.tpl.php
 
-	.receipt_checkout_continue {
-		position: relative; 
-		top: -53px;
-	}
-	
-	
-<b>Change</b>
+change lines:
 
-	.products_sliber_theme_bg
+<a href="<?= $_ITEM->Prod->Link ?>"><img src="<?= $_ITEM->Prod->SmallImage ?>" class="gregistry_img" /></a>
+<p class="product"><a href="<?= $_ITEM->Prod->Link ?>"><?= _xls_truncate($_ITEM->Prod->Name , 50) ?></a>
 
-<b>to</b>
-	
-	.products_slider_theme_bg
+TO:
+
+<a href="index.php?product=<?= $_ITEM->Prod->Code ?>&ajax=true" class="iframe"><img src="<?= $_ITEM->Prod->SmallImage ?>" class="gregistry_img" /></a>
+<p class="product"><a href="index.php?product=<?= $_ITEM->Prod->Code ?>&ajax=true" class="iframe"><?= _xls_truncate($_ITEM->Prod->Name , 50) ?></a>
+
+#  index.tpl.php
+
+Add the following lines after your include for jquery.min.js in the <head> section:
+<script type="text/javascript" src="assets/js/fancybox/jquery.fancybox-1.3.4.js"></script>	
+<script type="text/javascript" src="assets/js/fancybox/jquery.easing-1.4.pack.js"></script>	
+<link rel="stylesheet" href="assets/js/fancybox/jquery.fancybox-1.3.4.css" type="text/css" media="screen" />
 
 
-### /templates/(yourtemplatename)/css
+#  assets/js/webstore.js (Note the /assets folder, not your /templates folder)
 
-Make sure you've added the adv_search.png from the installer to the "images" subfolder under your templates/css folder
+Add the following line within the $(document).ready function:
+$("a.iframe").fancybox();
+
+
+
+# THE FOLLOWING CHANGES ARE FROM 2.1.0 TO 2.1.3
+
+
+# cart.tpl.php
+
+change
+ <div style="position: relative; top: -53px;">
+to
+ <div class="receipt_checkout_continue rounded-bottom">
+ 
+ 
+# myaccount.tpl.php
+
+change
+    <p class="right" style="margin: -2px 15px 0 0;><a href="index.php?customer_register"><img src="<?= templateNamed('css/images/btn_edit.png') ?>" onclick="document.location.href='index.php?customer_register'" alt="<?php _xt('Edit') ?>"/></a></p>
+
+to
+    <p class="right" style="margin: -2px 15px 0 0;"><a href="index.php?customer_register"><img src="<?= templateNamed('css/images/btn_edit.png') ?>" onclick="document.location.href='index.php?customer_register'" alt="<?php _xt('Edit') ?>"/></a></p>
+
+     
+# index.tpl.php
+
+change
+    <meta name="Generator" content="Xilva Lightspeed Webstore <?= _xls_version(); ?>" />
+
+to
+    <meta name="Generator" content="LightSpeed Webstore <?= _xls_version(); ?>" />
+
+    
+# product_detail.tpl.php
+
+change
+        <p><?php $this->lblDescription->Render() ; ?></p>
+
+to
+        <div class="description"><?php $this->lblDescription->Render() ; ?></div>   
+ 
+# search_advanced.tpl.php
+
+change
+        sold #eee
+
+to
+        solid #eee    
+
+
+# css/webstore.css
+
+Add
+
+    .product_details .description {
+        border:1px solid #555;
+        margin:20px 0;       
+        padding:15px;       
+        }
+
+
+THE FOLLOWING CHANGES ARE FROM 2.1.3 TO 2.1.5
+
+All changes in this version are to use the Translator properly for any foreign language translation.
+If this is not necessary for your store, you may choose to skip these changes as they are not
+critical for English-only stores.
+
+# /templates/(your template)/search_advanced.tpl.php
+
+Change:	<h1>Advanced Search</h1>
+to:	<h1><?php _xt('Advanced Search') ?></h1>
+
+# /templates/(yourtemplate)/promocode.tpl.php
+
+Change:	<dd><?php $this->txtPromoCode->Render() ?>&nbsp;<?php $this->btnPromoVerify->Render('Text=Apply Promo Code') ?></dd>
+To:	<dd><?php $this->txtPromoCode->Render() ?>&nbsp;<?php $this->btnPromoVerify->Render('Text='._sp("Apply Promo Code")) ?></dd>
+
+# /templates/(yourtemplate)/customer_register.tpl.php
+
+Change:	<dt><label for="Email"><span class="red">*</span> Email</label></dt>
+To:	<dt><label for="Email"><span class="red">*</span> <?php _xt("Email"); ?></label></dt>
+
+Change:	<dt><label for="Confirm Email"><span class="red">*</span> Confirm Email</label></dt>
+To:	<dt><label for="Confirm Email"><span class="red">*</span> <?php _xt("Confirm Email"); ?></label></dt>
+
+Change:	<dt><label for="Password"><span class="red">*</span> Password</label></dt>
+To:	<dt><label for="Password"><span class="red">*</span> <?php _xt("Password"); ?></label></dt>
+
+Change:	<dt><label for="cPassword"><span class="red">*</span> Confirm Password</label></dt>
+To:	<dt><label for="cPassword"><span class="red">*</span> <?php _xt("Confirm Password"); ?></label></dt>
+
+# /templates/(yourtemplate)/checkout_verify.tpl.php
+
+Change:	class="opt"><?php printf(_sp("I hereby agree to the <a href=\"%s\" target=\"_new\">Terms and Conditions</a> of shopping with %s") , _xls_site_dir() . "/index.php?cpage=tc" , _xls_get_conf('STORE_NAME' , $_SERVER['HTTP_HOST']) ); ?>
+
+To:	class="opt"><?php printf(_sp("I hereby agree to the")." <a href=\"%s\" target=\"_new\">"._sp("Terms and Conditions")."</a> "._sp("of shopping with")." %s" , _xls_site_dir() . "/index.php?cpage=tc" , _xls_get_conf('STORE_NAME' , $_SERVER['HTTP_HOST']) ); ?>
+
 
 ## Optional Changes
 

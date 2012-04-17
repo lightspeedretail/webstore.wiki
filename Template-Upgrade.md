@@ -1,5 +1,7 @@
 # Template Upgrade Guide
 
+### Note this document is being reformatted -- 4/17
+
 # Introduction
 
 This document will detail the upgrade directions to upgrade your theme/look and feel if you have modified or created your own set. The document will be split between mandatory template changes, verses optional template changes that are only relevant to the pre-defined themes that we have available. Mandatory changes are required in order for Web Store 2.1 to function properly.

@@ -1,8 +1,6 @@
 # Template Upgrade Guide
 
-### Note this document is being reformatted -- 4/17
-
-# Introduction
+## Introduction
 
 This document will detail the upgrade directions to upgrade your theme/look and feel if you have modified or created your own set. The document will be split between mandatory template changes, verses optional template changes that are only relevant to the pre-defined themes that we have available. Mandatory changes are required in order for Web Store 2.1 to function properly.
 
@@ -17,7 +15,7 @@ If you are receiving white screens, AJAX errors or other upgrade issues, run an 
 No template changes were made
 
 
-## THE FOLLOWING CHANGES ARE FROM 2.0.8 TO 2.0.9
+### THE FOLLOWING CHANGES ARE FROM 2.0.8 TO 2.0.9
 
 ### email_header.tpl.php
 
@@ -32,7 +30,7 @@ Add the following after the </style> tag:
 	<body>	
 	<div>
 
-#THE FILES BELOW ARE REQUIRED ONLY FOR GIFT REGISTRY UPGRADES:
+## THE FILES BELOW ARE REQUIRED ONLY FOR GIFT REGISTRY UPGRADES:
 
 ### gift_search_detail_item.tpl.php
 
@@ -41,7 +39,7 @@ Add the following after the </style> tag:
 	<a href="<?= $_ITEM->Prod->Link ?>"><img src="<?= $_ITEM->Prod->SmallImage ?>" class="gregistry_img" /></a>
 	<p class="product"><a href="<?= $_ITEM->Prod->Link ?>"><?= _xls_truncate($_ITEM->Prod->Name , 50) ?></a>
 
-TO:
+<b>To</b>
 
 	<a href="index.php?product=<?= $_ITEM->Prod->Code ?>&ajax=true" class="iframe"><img src="<?= $_ITEM->Prod->SmallImage ?>" class="gregistry_img" /></a>
 	<p class="product"><a href="index.php?product=<?= $_ITEM->Prod->Code ?>&ajax=true" class="iframe"><?= _xls_truncate($_ITEM->Prod->Name , 50) ?></a>
@@ -63,7 +61,7 @@ Add the following line within the $(document).ready function:
 
 
 
-# THE FOLLOWING CHANGES ARE FROM 2.1.0 TO 2.1.3
+## THE FOLLOWING CHANGES ARE FROM 2.1.0 TO 2.1.3
 
 
 ### cart.tpl.php

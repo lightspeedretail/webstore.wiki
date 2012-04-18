@@ -24,7 +24,7 @@ Add the following to the top of the file, where HTML code begins:
 	<html>
 	<head>
 
-Add the following after the &lt;/style&rt; tag:
+Add the following after the &lt;/style&gt; tag:
 
 	</head>
 	<body>	

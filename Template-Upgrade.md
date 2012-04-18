@@ -46,7 +46,7 @@ Add the following after the &lt;/style&gt; tag:
 
 ### index.tpl.php
 
-Add the following lines after your include for jquery.min.js in the <head> section:
+Add the following lines after your include for jquery.min.js in the &lt;head&gt; section:
 
 	<script type="text/javascript" src="assets/js/fancybox/jquery.fancybox-1.3.4.js"></script>	
 	<script type="text/javascript" src="assets/js/fancybox/jquery.easing-1.4.pack.js"></script>	

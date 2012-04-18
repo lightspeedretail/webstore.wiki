@@ -197,6 +197,9 @@ critical for English-only stores.
 
 	class="opt"><?php printf(_sp("I hereby agree to the")." <a href=\"%s\" target=\"_new\">"._sp("Terms and Conditions")."</a> "._sp("of shopping with")." %s" , _xls_site_dir() . "/index.php?cpage=tc" , _xls_get_conf('STORE_NAME' , $_SERVER['HTTP_HOST']) ); ?>
 
+## THE FOLLOWING CHANGES ARE FROM 2.1.5 TO 2.1.7
+
+No template changes were made.
 
 ## Optional Changes
 

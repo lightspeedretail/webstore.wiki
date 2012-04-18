@@ -2,9 +2,7 @@
 
 ## Introduction
 
-This document will detail the upgrade directions to upgrade your theme/look and feel if you have modified or created your own set. The document will be split between mandatory template changes, verses optional template changes that are only relevant to the pre-defined themes that we have available. Mandatory changes are required in order for Web Store 2.1 to function properly.
-
-This document covers all template changes from 2.0.7 all the way to the most recent version. This document is useful for those upgrading from 2.0.9 directly to the most recent Web Store version.
+This document will detail the upgrade directions to upgrade your theme/look and feel if you have modified or created your own set. This document covers all template changes from 2.0.7 all the way to the most recent version. This document is useful for those upgrading from earlier versions to the most recent Web Store version. If you already have a version in between, just scroll down to your appropriate starting point.
 
 ## Helpful Hint
 
@@ -29,8 +27,6 @@ Add the following after the &lt;/style&gt; tag:
 	</head>
 	<body>	
 	<div>
-
-## THE FILES BELOW ARE REQUIRED ONLY FOR GIFT REGISTRY UPGRADES:
 
 ### gift_search_detail_item.tpl.php
 
@@ -204,4 +200,4 @@ critical for English-only stores.
 
 ## Optional Changes
 
-If you are translating terms or verbiage on Web Store, whether it be to a different phrase or another language, all template files need to be modified. The modification would be the same for all templates, simply replace all occurrences of the _p function with the _xt function. If you are logged in via ssh to your web server, you can use tools built into the operating system to find and replace any occurrences of _p( with _xt( . If you are using a text editing utility like Textwrangler, BBEdit, Coda or Dreamweaver, you would need to open all files within your current template folder, and do a find and replace on all files with the same terms.
+If you are translating Web Store to a localized language using .PO files, all template files need to be modified with the new _xt() function (for Xsilva Translate). The modification would be the same for all templates, simply replace all occurrences of the _p function with the _xt function. If you are logged in via ssh to your web server, you can use tools built into the operating system to find and replace any occurrences of _p( with _xt( . If you are using a text editing utility like Textwrangler, BBEdit, Coda or Dreamweaver, you would need to open all files within your current template folder, and do a find and replace on all files with the same terms.

@@ -55,6 +55,120 @@ Add the following line within the $(document).ready function:
 
 	$("a.iframe").fancybox();
 
+## THE FOLLOWING CHANGES ARE FROM 2.0.9 TO 2.1.0
+
+### cart.tpl.php
+
+<b>Change the line</b>
+
+     <div style="position: relative; top: -53px;">
+
+<b>To</b>
+
+     <div class="receipt_checkout_continue rounded-bottom">
+
+### cart_item.tpl.php
+
+<b>Change the line</b>
+
+	<p class="price"><?= _xls_currency($_ITEM->Sell) ?>
+	<?= ($_ITEM->SellDiscount > 0)?sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):"";  ?>
+	</p>
+
+<b>To</b>
+
+	<p class="price">
+	<?= ($_ITEM->Discounted)?_xls_currency($_ITEM->SellDiscount) . sprintf("<br/><strike>%s</strike>" ,  _xls_currency($_ITEM->SellBase)):_xls_currency($_ITEM->Sell);  ?>
+	</p>
+
+### checkout.tpl.php
+
+<b>Add the following line right above <?php $this->pnlShipping->Render(); ?></b>
+
+	<?php if(isset($this->pnlPromoCode) && ($this->pnlPromoCode->Visible)): ?>
+	<?php $this->pnlPromoCode->Render() ?>
+	<?php endif; ?>
+
+### email_header.tpl.php
+
+<b>Add the following line to the very bottom of this file</b>
+
+	<td style="padding:15px;" width="780px">
+
+### generic_cart_item.tpl.php
+
+<b>Change the line</b>
+
+	<p class="price"><?= _xls_currency($_ITEM->Sell) ?><?= ($_ITEM->SellDiscount > 0)?sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):"";  ?></p>
+
+<b>To</b>
+
+	<p class="price"><?= ($_ITEM->Discounted)?_xls_currency($_ITEM->SellDiscount) . sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):_xls_currency($_ITEM->Sell);  ?></p>
+
+### myaccount.tpl.php
+
+<b>Change</b>
+
+	<?php foreach($this->orders as $order): ?>
+	<a href="index.php?xlspg=order_track&getuid=<?= $order->Linkid ?>"><?=  $order->IdStr  ?></a><br/>
+	<?php endforeach; ?>
+
+<b>To</b>
+
+	<table width='100%'>
+	<?php foreach($this->orders as $order): ?>
+	<tr>
+	<td><a href="index.php?xlspg=order_track&getuid=<?php _xt($order->Linkid); ?>"><?php _xt($order->IdStr);?></a></td>
+	</tr>			
+	<?php endforeach; ?>
+	</table>
+
+### product_detail_additional_images.tpl.php
+
+<b>Change</b>
+
+	<a href="#" <?php $_CONTROL->Form->pxyEnlarge->RenderAsEvents($img->Rowid) ?>><img src="<?= Images::GetUrl($img->Rowid , Images::SMALL); ?>" alt="" class="" style="height: 40px; width: 40px;"/></a>
+
+<b>To</b>
+
+	<a href="#" <?php $_CONTROL->Form->pxyEnlarge->RenderAsEvents($img->Rowid) ?>><img src="<?= Images::GetUrl($img->Rowid , Images::SMALL); ?>" alt="" class="" style="<?php echo "height: "._xls_get_conf("MINI_IMAGE_WIDTH")."px; width: "._xls_get_conf("MINI_IMAGE_HEIGHT")."px;" ?>"/></a>
+
+### searchbox.tpl.php
+
+<b>Add the following to the top of the file between the <?php and ?> areas
+
+	$this->misc_components['advanced_search']->SetCustomStyle('margin-left','-3px'); 
+	if (QApplication::IsBrowser(QBrowserType::Firefox)) 
+	$this->misc_components['search_img']->SetCustomStyle('margin-left','-5px');
+
+<b>Add the following line after <?= $this->misc_components['search_img']->Render(); ?>, just before span
+
+	<?= $this->misc_components['advanced_search']->Render(); ?>
+
+
+### webstore.css
+
+<b>Add the following CSS class</b>
+
+	.receipt_checkout_continue {
+		position: relative; 
+		top: -53px;
+	}
+	
+	
+<b>Change</b>
+
+	.products_sliber_theme_bg
+
+<b>to</b>
+	
+	.products_slider_theme_bg
+
+
+### /templates/(yourtemplatename)/css
+
+Make sure you've added the adv_search.png from the installer to the "images" subfolder under your templates/css folder
+
 
 
 ## THE FOLLOWING CHANGES ARE FROM 2.1.0 TO 2.1.3

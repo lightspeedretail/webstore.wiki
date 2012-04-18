@@ -146,7 +146,7 @@ Add the following line within the $(document).ready function:
 	<?= $this->misc_components['advanced_search']->Render(); ?>
 
 
-### webstore.css
+### /templates/(your template)/css/webstore.css
 
 <b>Add the following CSS class</b>
 
@@ -173,22 +173,10 @@ Make sure you've added the adv_search.png from the installer to the "images" sub
 
 ## THE FOLLOWING CHANGES ARE FROM 2.1.0 TO 2.1.3
 
-
-### cart.tpl.php
-
-<b>Change the line</b>
-	
-	<div style="position: relative; top: -53px;">
-
-<b>To</b>
-
-	<div class="receipt_checkout_continue rounded-bottom">
- 
  
 ### myaccount.tpl.php
 
 <b>Change the line</b>
-
 
     <p class="right" style="margin: -2px 15px 0 0;><a href="index.php?customer_register"><img src="<?= templateNamed('css/images/btn_edit.png') ?>" onclick="document.location.href='index.php?customer_register'" alt="<?php _xt('Edit') ?>"/></a></p>
 
@@ -229,7 +217,7 @@ Make sure you've added the adv_search.png from the installer to the "images" sub
 	solid #eee    
 
 
-### css/webstore.css
+### /templates/(your template)/css/webstore.css
 
 <b>Add</b>
 

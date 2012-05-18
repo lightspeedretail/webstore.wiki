@@ -66,7 +66,7 @@ Files in xlsws_includes folder will include other modules like sidebars, shippin
 
 ## Reserved Namespace
 
-Xsilva reserves the right to modify or change any function, class, file or directory names prefixed with xls, _xls , xlsws. Please refrain from utilizing these names.
+Xsilva reserves the right to modify or change any function, class, file or directory names prefixed with xls, _xls , xlsws. Please refrain from using these names.
 
 
 ## Global Variables

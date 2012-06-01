@@ -5,7 +5,7 @@ To make any of these changes, you will need to edit your template files. Under t
 <i>Please note the line numbers provided below may vary slightly in different templates, or may be inaccurate if your templates have been extensively modified. In this case, look at the code itself to match up with our directions.</i>
 
 ### Showing slashes in pricing details
-![figure 1](http://www.lightspeedretail.com/modx/assets/images/help/Github/slashed1.jpg)
+![figure 1](http://www.lightspeedretail.com/assets/images/help/Github/slashed1.jpg)
 
 To use slashes in pricing detials, edit the file <b>product_detail.tpl.php</b> which is the template for the individual "cell" in the grid.
 
@@ -18,7 +18,7 @@ Note around lines 79-83 you have the following code:
 If you remove the <!-- and --> comment lines, it will display the regular price with a slash above your web sell price. You can change the labeling for your needs as well.
 
 ### Showing slashes in product grid cells
-![figure 2](http://www.lightspeedretail.com/modx/assets/images/help/Github/slashed2.jpg)
+![figure 2](http://www.lightspeedretail.com/assets/images/help/Github/slashed2.jpg)
 
 If you wanted to change the grid when you're browsing, that file is <b>product_list_item.tpl.php</b> which is the template for the individual "cell" in the grid.
 
@@ -33,7 +33,7 @@ on line 36 can be replaced with:
 You can also use coloring with in the HTML/CSS similar to this: http://store.dunbarcycles.com or http://www.defconproshop.com/index.php?search=onsale
 
 ### Showing a percentage off in the product grid
-![figure 3](http://www.lightspeedretail.com/modx/assets/images/help/Github/slashed3.jpg)
+![figure 3](http://www.lightspeedretail.com/assets/images/help/Github/slashed3.jpg)
 
 To calculate a percentage off, you can do this:
 

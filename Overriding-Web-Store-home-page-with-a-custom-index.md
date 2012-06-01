@@ -21,8 +21,8 @@ The fact you've used the keyword "index" means that the Web Store will use this 
 Normally the text entry box can be used for regular text, and the Web Store will format the text in proper HTML formatting. However you may also edit the HTML directly, which may be helpful for correcting mistakes or performing tasks which are a bit beyond the editor's capability.
 
 To change to HTML mode, click on the small triangle above the editor box, then click the Source button as illustrated below:
-![Figure 1](http://www.lightspeedretail.com/modx/assets/images/help/Github/fcksource1.jpg)
-![Figure 2](http://www.lightspeedretail.com/modx/assets/images/help/Github/fcksource2.jpg)
+![Figure 1](http://www.lightspeedretail.com/assets/images/help/Github/fcksource1.jpg)
+![Figure 2](http://www.lightspeedretail.com/assets/images/help/Github/fcksource2.jpg)
 
 ## Redirecting away from Web Store for a custom home page
 

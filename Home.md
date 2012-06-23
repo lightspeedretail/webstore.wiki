@@ -17,4 +17,4 @@
 
 ### Specific Programming Tasks Documentation
 * [[Customizing the Search Function|Custom-Search-Function]]
-* [[Putting condition checks in shipping modules|Shipping-modules:-programming-in-condition-checks]]
+* [[Programming in condition checks in Shipping and Payment modules|Programming in condition checks in Shipping and Payment modules]]

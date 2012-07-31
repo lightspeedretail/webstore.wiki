@@ -16,4 +16,5 @@
 * [[Showing slashes through discounted prices|https://github.com/lightspeedretail/webstore/wiki/Showing-Slashed-prices-to-show-discount]]
 
 ### Specific Programming Tasks Documentation
+*[[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 * [[Customizing the Search Function|Custom-Search-Function]]

@@ -32,7 +32,7 @@ We will create a blank file in our /custom_includes folder for our controller. A
       class xlsws_specialadd extends xlsws_index {
 
 
-	protected function Form_PreRender() {
+        protected function Form_PreRender() {
 
 		//We get any variables we expect on the command line
 		//  http://www.example.com?xlspg=specialadd&product=ABC123&qty=1
@@ -51,17 +51,51 @@ We will create a blank file in our /custom_includes folder for our controller. A
 
 		//Redirect to the cart page
 		_rd("index.php?xlspg=cart");
-	}
-     }
+        }
+      }
 
-     xlsws_specialadd::Run('xlsws_specialadd', templateNamed('index.tpl.php'));
+      xlsws_specialadd::Run('xlsws_specialadd', templateNamed('index.tpl.php'));
 
 
-This is our controller. As stated, Web Store controllers should be prefixed with xlsws_ and our controller name, so we have written xlsws_specialadd to match our xlspg= variable on the command line.
+This is our controller. As stated, Web Store controllers should be prefixed with xlsws_ and our controller name, so we have written <b>xlsws_specialadd</b> to match our xlspg= variable on the command line. We also need to name this file </b>specialadd.php</b> so it matches as well, and placed it in /custom_includes.
 
-We are using the Form_PreRender() function because this is the first function called by Web Store when a controller is loaded. Because we are adding an item to cart and then redirecting, we don't need anything to display on the screen, we can simply go to the cart page and let Web Store show it's default page.
+We are using the <b>Form_PreRender()</b> function because this is the first function called by Web Store when a controller is loaded. Because we are adding an item to cart and then redirecting, we don't need anything to display on the screen, we can simply go to the cart page and let Web Store show its default page.
 
 ## Parse the URL
 
-We can use qCodo's functions to get items passed on the command line. For example, the command $strProduct = QApplication::QueryString('product'); will get the <b>product</b> variable from the URL http://www.example.com?xlspg=specialadd&product=ABC123&qty=1.
+We can use qCodo's functions to get items passed on the command line. For example, the command
 
+     $strProduct = QApplication::QueryString('product'); 
+
+will get the <b>product</b> variable from the URL http://www.example.com?xlspg=specialadd&product=ABC123&qty=1.
+
+Next, we use Web Store functions to load the cart. If a cart has not already been created (meaning the person has not visited Web Store and this is a new customer), the cart will be automatically created.
+
+     $objCart = Cart::GetCart();
+
+Next, using the passed command line variables, we load the Product from the database.
+
+     $objProduct = Product::LoadByCode($strProduct);
+
+If the object is valid, meaning the Product was located in the database, we add it to the cart with the quantity.
+
+     if($objProduct)
+          $objCart->AddToCart($objProduct , $intQty);
+
+Finally, after perform this action, we simply redirect to the cart controller which displays the cart to the user.
+
+     _rd("index.php?xlspg=cart");
+
+The actual command to make the controller run is the very last line.
+
+          xlsws_specialadd::Run('xlsws_specialadd', templateNamed('index.tpl.php'));
+
+This runs our controller against the default template (even though we aren't using the template for display, it's simply required here). Without this line, the controller would be loaded but nothing would actually happen.
+
+## What this example doesn't do
+
+This is a very stripped down example. It does not check for available inventory, for example, so even if the item is out of stock, it would be added to cart anyway. However, this can provide a starting point if you wish to do something custom. Additional functionality could easily be added. In the case of our email campaign, if the URL contained a tracking code to track response rate or clickthrough rate, you could easily add this to the controller to update a custom statistics table created for this purpose.
+
+## For additional information
+
+You can reference the class files under /includes/data_classes to see model functionality. For full qCodo functionality, you can visit http://www.qcodo.com for API guides.

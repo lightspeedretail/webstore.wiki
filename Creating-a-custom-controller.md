@@ -82,7 +82,7 @@ If the object is valid, meaning the Product was located in the database, we add 
      if($objProduct)
           $objCart->AddToCart($objProduct , $intQty);
 
-Finally, after perform this action, we simply redirect to the cart controller which displays the cart to the user.
+Finally, after performing this action, we simply redirect to the cart controller which displays the cart to the user.
 
      _rd("index.php?xlspg=cart");
 

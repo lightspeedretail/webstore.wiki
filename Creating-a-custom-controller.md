@@ -57,7 +57,7 @@ We will create a blank file in our /custom_includes folder for our controller. A
       xlsws_specialadd::Run('xlsws_specialadd', templateNamed('index.tpl.php'));
 
 
-This is our entire controller. As stated, Web Store controllers should be prefixed with xlsws_ and our controller name, so we have written <b>xlsws_specialadd</b> to match our xlspg= variable on the command line. We also need to name this file </b>specialadd.php</b> so it matches as well, and placed it in /custom_includes. (The missing ?> ending for the PHP file is intentional, per modern PHP recommendations.)
+This is our entire controller. As stated, Web Store controllers should be prefixed with xlsws_ and our controller name, so we have written <b>xlsws_specialadd</b> to match our xlspg= variable on the command line. We also need to name this file </b>specialadd.php</b> so it matches as well, and placed it in /custom_includes. (The missing ?> ending for the PHP file is intentional, per PHP recommendations.)
 
 We are using the <b>Form_PreRender()</b> function because this is the first function called by Web Store when a controller is loaded. Because we are adding an item to cart and then redirecting, we don't need anything to display on the screen, we can simply go to the cart page and let Web Store show its default page.
 

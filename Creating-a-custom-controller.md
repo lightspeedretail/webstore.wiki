@@ -67,7 +67,7 @@ We can use qCodo's functions to get items passed on the command line. For exampl
 
      $strProduct = QApplication::QueryString('product'); 
 
-will get the <b>product</b> variable from the URL http://www.example.com?xlspg=specialadd&product=ABC123&qty=1
+will get the <b>product</b> variable from the URL http://www.example.com?xlspg=specialadd&product=ABC123&qty=1. This is safer than accessing the $_GET variables directly since the data has already been sanitized to prevent against XSS Scripting hacks and other issues.
 
 Next, we use Web Store functions to load the cart. If a cart has not already been created (meaning the person has not visited Web Store and this is a new customer), the cart will be automatically created.
 

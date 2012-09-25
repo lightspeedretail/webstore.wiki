@@ -555,7 +555,7 @@ to
 
     	<?php $this->lblGoogleAnalytics->Render(); ?>
 
-Remove
+Remove (will be replaced later in file)
 
 	<?php $this->RenderEnd(); ?>
 
@@ -584,67 +584,508 @@ to
 
 ##login_box.tpl.php
 
+Change
+
+	<h1>Login <a href="index.php?xlspg=customer_register" style="font-size: 14px;"><?php _xt('Create an Account') ?></a></h1>
+
+to
+
+	<h1>Login <a href="customer-register/pg" style="font-size: 14px;"><?php _xt('Create an Account') ?></a></h1>
+
 
 ##menu.tpl.php
+
+Change
+
+	echo "<img src=\"" . templateNamed('css')  . "/images/arrow-right.gif\" class=\"arrow\" alt=\"Submenu\" /></a><ul>\n";
+
+to
+
+	echo "<img src=\"" . templateNamed('css')  . "/images/arrow-right.gif\" class=\"arrow\" /></a><ul>\n";
+
+
+Change
+
+	?>
+
+    		<div id="nav_products">
+
+to
+
+	function print_families(){
+
+    	$strLabel=_xls_get_conf('ENABLE_FAMILIES_MENU_LABEL' , 'By Manufacturer');
+    	echo '<li><a href="#">'.$strLabel;
+    	echo '<img src="'.templateNamed('css').'/images/arrow-right.gif" class="arrow" style="margin: 1px 0 0 10px;" alt="'.$strLabel.'" /></a>';
+    	echo '<ul>';
+    	$families= Family::LoadAll(QQ::Clause(QQ::OrderBy(QQN::Family()->Family)));
+    	foreach($families as $family) {
+    		echo '<li><a href="'.$family->RequestUrl.'/f/">'.$family->Family.'</a></li>';
+    	}
+    	echo '</ul></li>';
+
+    }
+    ?>
+
+    		<div id="nav_products">
+
+
+Change
+
+	<li><a href="javascript:{}"><?php _xt('Products'); ?></a>
+    					<ul>
+
+to
+
+	<li><a href="javascript:{}"><?php _xt('Products'); ?></a>
+					<ul>
+						<?php if(_xls_get_conf('ENABLE_FAMILIES', 0)==2)
+							print_families();
+						?>
+
+
+Change
+
+	<?php if(_xls_get_conf('ENABLE_FAMILIES', 1)): ?>
+    							<li>
+    								<a href="#"><?php _xt('By Manufacturer'); ?><img src="<?php echo templateNamed('css'); ?>/images/arrow-right.gif" class="arrow" style="margin: 1px 0 0 10px;" alt="Submenu" /></a>
+    								<ul>
+    									<?php $families = Family::LoadAll();?>
+    									<?php foreach($families as $family): ?>
+    										<li><a href="index.php?family=<?= urlencode($family->Family) ?>"><?= $family->Family ?></a></li>
+    									<?php endforeach; ?>
+    								</ul>
+    							</li>
+    						<?php endif; ?>
+
+to
+
+	<?php if(_xls_get_conf('ENABLE_FAMILIES', 0)==1)
+    							print_families();
+    						?>
 
 
 ##minicart.tpl.php
 
+Change
+
+	<div style="height: 113px; width: 128px; margin: 50px auto 0 auto; padding: 45px 20px 0 12px; text-align: center; color: #666;"><?php _xt("Drag Selections Here"); ?></div>
+
+to
+
+	<div style="height: 113px; width: 128px; margin: 50px auto 0 auto; padding: 45px 20px 0 12px; text-align: center; color: #666;"><?php _xt($this->strEmptyCartMessage); ?></div>
+
+Change
+
+	<a href="index.php?xlspg=cart" class="review rounded"><?php _xt("Edit Cart"); ?></a>
+    <a href="index.php?xlspg=checkout" class="gocheckout rounded"><?php _xt("Check Out"); ?></a>
+
+to
+
+	<a href="cart/pg" class="review rounded"><?php _xt("Edit Cart"); ?></a>
+	<a href="<? echo _xls_site_url("checkout/pg");?>" class="gocheckout rounded"><?php _xt("Check Out"); ?></a>
+
 
 ##minigift.tpl.php
+
+Change
+
+	<p style="margin-left:20px;"><A HREF="index.php?xlspg=gift_registry"><?php _xt("Gift Management"); ?></A></p>
+
+to
+
+	<p style="margin-left:20px;"><A HREF="<?php echo _xls_site_url("gift-registry/pg"); ?>"><?php _xt("Gift Management"); ?></A></p>
+
+Change
+
+	<p style="margin-left:20px;"><A HREF="index.php?xlspg=gift_list"><?php _xt("Gift List"); ?></A></p>
+
+to
+
+	<p style="margin-left:20px;"><A HREF="<?php echo _xls_site_url("gift-list/pg"); ?>"><?php _xt("Gift List"); ?></A></p>
+
+
+Change
+
+	<p style="margin-left:20px;"><A HREF="index.php?xlspg=gift_search"><?php _xt("Search"); ?></A></p>
+
+to
+
+	<p style="margin-left:20px;"><a ref="<?php echo _xls_site_url("gift-search/pg"); ?>"><?php _xt("Search"); ?></A></p>
+
 
 
 ##myaccount.tpl.php
 
+Change
+
+	<p class="right" style="margin: -2px 15px 0 0;"><a href="index.php?customer_register"><img src="<?= templateNamed('css/images/btn_edit.png') ?>" onclick="document.location.href='index.php?customer_register'" alt="<?php _xt('Edit') ?>"/></a></p>
+
+to
+
+	<p class="right" style="margin: -2px 15px 0 0;"><a href="customer-register/pg"><img src="<?= templateNamed('css/images/btn_edit.png') ?>" onclick="document.location.href='<?= _xls_site_url("customer-register/pg") ?>'" alt="<?php _xt('Edit') ?>"/></a></p>
+
+Change
+
+	<td><a href="index.php?xlspg=order_track&getuid=<?php _xt($order->Linkid); ?>"><?php _xt($order->IdStr);?></a></td>
+
+to
+
+	<td><a href="order_track/pg?getuid=<?php _xt($order->Linkid); ?>"><?php _xt($order->IdStr);?></a></td>
+
+Change
+
+	<a href="index.php?xlspg=gift_registry&registry_id=<?=  $registry->Rowid  ?>"><?=  $registry->RegistryName  ?></a><br/>
+
+to
+
+	<a href="<?php echo _xls_site_url("gift-registry/pg"); ?>"><?php _xt('Click here') ?></a> to create a wish list.
+
+Change
+
+	<a href="index.php?xlspg=sro_track&dosearch=&zipcode=<?= $repair->Zipcode ?>&orderid=<?= $repair->LsId ?>"><?=  $repair->LsId  ?></a><br/>
+
+to
+
+	<a href="<?= _xls_site_url("sro-track/pg") ?>?dosearch=true&emailphone=<?= $repair->CustomerEmailPhone ?>&orderid=<?= $repair->LsId ?>"><?=  $repair->LsId  ?></a><br/>
+
 
 ##offline.tpl.php
+
+Change
+
+	<h2><?php _xt("Feel free to contact us at"); ?> <strong><?= _xls_get_conf('STORE_PHONE') ?></strong> <?php _xt("or by email at"); ?>  <a href="mailto:<?= _xls_get_conf('ADMIN_EMAIL'); ?>"><?= _xls_get_conf('ADMIN_EMAIL'); ?></a></h2>
+
+
+to
+
+	<h2><?php _xt("Feel free to contact us at"); ?> <strong><?= _xls_get_conf('STORE_PHONE') ?></strong> <?php _xt("or by email at"); ?>  <a href="mailto:<?= _xls_get_conf('EMAIL_FROM'); ?>"><?= _xls_get_conf('EMAIL_FROM'); ?></a></h2>
 
 
 ##order_list.tpl.php
 
+Change
 
-##order_track.tpl.php
+	<a href="index.php?xlspg=order_track&getuid=<?php _xt($_ITEM->Linkid); ?>"><?php _xt("View"); ?></a>
+
+to
+
+	<a href="<?php echo _xls_site_url("order-track/pg"); ?>?getuid=<?php echo $_ITEM->Linkid; ?>"><?php _xt("View"); ?></a>
+
+
+Change
+
+	 _xt('<br style="clear:both;"/>', false);
+
+to
+
+	echo '<br style="clear:both;"/>';
 
 
 ##order_view.tpl.php
 
+Change
+
+	<?php _xt('Status') ?>: <?php $this->lblOrderStatus->Render() ?>
+
+to
+
+	<?php _xt('Status') ?>: <?php $this->lblOrderStatus->Render() ?><br />
+	<?php _xt('Payment Transaction #') ?>: <?php $this->lblOrderPaymentData->Render() ?>
+
+
+Change
+
+	<br style="clear:both"/>
+    <?php endif; ?>
+
+to
+
+	<br style="clear:both"/>
+    <?php $this->lblConversionCode->Render(); ?>
+    <?php endif; ?>
 
 ##product_detail.tpl.php
 
+Change
+
+	<div class="product_details border rounded" style="display: block; float: left;">
+
+to
+
+	<div class="product_details border rounded">
+
+Change
+
+	<h1><?php $this->lblTitle->Render(); ?></h1>
+	<h2><?= $this->prod->Code ?><!-- <?= $this->prod->Rowid ?>--></h2>
+
+to
+	<h1><?php $this->lblTitle->Render(); ?></h1>
+	<?php if(_xls_get_conf('SHOW_TEMPLATE_CODE' , 1)): ?>
+	 <h2><?= $this->prod->Code ?></h2>
+	<?php endif; ?>
 
 ##product_detail_additional_images.tpl.php
 
+Change
 
-##product_detail_lightbox.tpl.php
+	<a href="#" <?php $_CONTROL->Form->pxyEnlarge->RenderAsEvents($img->Rowid) ?>><img src="<?= Images::GetUrl($img->Rowid , Images::SMALL); ?>" alt="" class="" style="<?php echo "height: "._xls_get_conf("MINI_IMAGE_WIDTH")."px; width: "._xls_get_conf("MINI_IMAGE_HEIGHT")."px;" ?>"/></a>
+
+to
+
+	<a href="#" <?php $_CONTROL->Form->pxyEnlarge->RenderAsEvents($img->Rowid) ?>><img src="<?= Images::GetImageLink($img->Rowid , Images::SMALL); ?>" alt="" class="" style="<?php echo "height: "._xls_get_conf("MINI_IMAGE_WIDTH")."px; width: "._xls_get_conf("MINI_IMAGE_HEIGHT")."px;" ?>"/></a>
+
 
 
 ##product_list.tpl.php
 
+Change
+
+	<?php if(isset($this->category) && $this->category->ImageExist): ?>
+    	<div style="float:left; display:inline;">
+    	<img src="<?= $this->category->ListingImage; ?>" />
+    	</div>
+    <?php elseif(isset($this->image) && $this->image): ?>
+    	<div style="float:left; display:inline;">
+    	<img src="<?= $this->image; ?>" />
+    	</div>
+    <?php endif; ?>
+
+to
+
+	<?php if( _xls_get_conf('ENABLE_CATEGORY_IMAGE',0) && isset($this->category) && $this->category->ImageExist): ?>
+    	<div style="float:left; display:inline;">
+    	<img src="<?= $this->category->CategoryImage; ?>" />
+    	</div>
+    <?php endif; ?>
+
+Change
+
+	<?php endif; ?>
+    <br style="clear:both"/>
+
+    </div>
+    <br style="clear:both"/>
+    <div id="main_panel" class="rounded">
+
+            <?php $this->dtrProducts->Render(); ?>
+
+            <br style="clear:both"/>
+
+
+    </div>
+
+
+to (note first two lines are flipped)
+
+	<br style="clear:both"/>
+    <?php endif; ?>
+    <h1><?php echo _xls_stack_get('override_category') != '' ? _xls_stack_pop('override_category') : $this->category->Name; ?></h1>
+    </div>
+
+    <?php if ($this->dtrProducts->TotalItemCount>0) : ?>
+    	<div id="main_panel" class="rounded">
+        <?php $this->dtrProducts->Render(); ?>
+        <br style="clear:both"/>
+    	</div>
+    <?php endif; ?>
 
 ##product_list_item.tpl.php
+
+Change (this is basically the whole file)
+
+	<div class="product_cell">
+
+	<h2><a href="<?php _xt($_ITEM->Link); ?>"><?= _xls_truncate(_sp($_ITEM->Name) , 50); ?></a></h2>
+
+	<?php $_FORM->render_prod_drag_image($_ITEM) ?>
+
+	<div class="product_cell_price rounded"><a href="<?php _xt($_ITEM->Link); ?>"><?= _xls_currency($_ITEM->Price); ?></a></div>
+	<p> <!--<a href="<?php _xt($_ITEM->Link); ?>"><?php _xt($_ITEM->Code); ?></a --></p>
+
+	</div>
+
+to
+
+	<div class="product_cell">
+
+	<h2><a href="<?php echo $_ITEM->Link; ?>"><?= _xls_truncate(_sp($_ITEM->Name) , 50); ?></a></h2>
+
+	<?php $_FORM->render_prod_drag_image($_ITEM) ?>
+	<?php
+	if(_xls_get_conf('ENABLE_SLASHED_PRICES' , 0)==2 &&
+		$_ITEM->SellWeb != 0 &&
+		$_ITEM->SellWeb < $_ITEM->Sell)
+		echo '<div class="price_reg">'._sp("Regular Price").' : <strike>'.
+			_xls_currency($_ITEM->Sell).'</strike></div>';
+		else echo '<div class="price_reg">&nbsp;</div>';
+		?>
+	<div class="product_cell_price rounded"><a href="<?php echo $_ITEM->Link; ?>"><?= _xls_currency($_ITEM->Price); ?></a></div>
+	<p> <!--<a href="<?php echo $_ITEM->Link; ?>"><?php echo $_ITEM->Code; ?></a --></p>
+
+	</div>
 
 
 ##reg_billing_address.tpl.php
 
+Change
+
+	<legend><?php _xt("Billing Address") ?></legend>
+
+to
+
+	<legend><span class="red">*</span> <?php _xt("Billing Address") ?></legend>
+
+Change
+
+		<?php if(isset($this->chkSame) && ($this->chkSame->Visible)): ?>
+    	<dl>
+    	<dd style="margin-top: 20px;"><?php $this->chkSame->Render() ?></dd>
+    	</dl>
+    	</fieldset>
+    	<?php endif; ?>
+
+to
+
+		<dl>
+    	<dd style="margin-top: 20px;"><?php $this->chkSame->Render() ?></dd>
+    	</dl>
+
+    </fieldset>
 
 ##reg_shipping_address.tpl.php
 
+Change
 
+	<fieldset style="width:370px;" class="shipping">
+
+to
+
+	<fieldset class="shipping">
+
+Change
+
+	<?php  if(isset($this->txtCRShipFirstname)):   ?>
+
+    		<div class="left margin">
+    			<dl>
+    				<dt><label for="First Name"><?php _xt("First Name") ?></label></dt>
+    				<dd><?php $this->txtCRShipFirstname->RenderWithError(); ?></dd>
+    			</dl>
+    		</div>
+    <?php  endif; ?>
+
+    <?php  if(isset($this->txtCRShipLastname)):   ?>
+
+    		<div class="left margin">
+    			<dl class="left">
+    				<dt><label for="Last Name"><?php _xt("Last Name") ?></label></dt>
+    				<dd><?php $this->txtCRShipLastname->RenderWithError(); ?></dd>
+    			</dl>
+    		</div>
+    <?php  endif; ?>
+
+to
+
+	<?php  if(isset($this->blnShowShippingNames)):   ?>
+    		<div class="left margin">
+    			<dl>
+    				<dt><label for="First Name"><?php _xt("First Name") ?></label></dt>
+    				<dd><?php $this->txtCRShipFirstname->RenderWithError(); ?></dd>
+    			</dl>
+    		</div>
+
+    		<div class="left margin">
+    			<dl class="left">
+    				<dt><label for="Last Name"><?php _xt("Last Name") ?></label></dt>
+    				<dd><?php $this->txtCRShipLastname->RenderWithError(); ?></dd>
+    			</dl>
+    		</div>
+    <?php  endif; ?>
+
+
+Change
+
+	<dd><?php $this->txtCRShipZip->Render() ?></dd>
+
+to
+
+	<dd><?php $this->txtCRShipZip->RenderWithError() ?></dd>
+
+
+Remove
+
+		<?php if(isset($this->butCalcShipping) && ($this->butCalcShipping->Visible)): ?>
+    	<dl>
+    	<dd style="margin-top: 20px;"><?php $this->butCalcShipping->Render() ?></dd>
+    	</dl>
+    	</fieldset>
+    	<?php endif; ?>
 
 ##sidebar.tpl.php
+
+Change
+
+	<h1 class="rounded" style="color: #111;" onclick="$('#<?= $pnl->ControlId ?>_container').slideToggle('slow');"><?= $name; ?></h1>
+
+to
+
+	<div class="clickbar rounded" style="color: #111;" onclick="$('#<?= $pnl->ControlId ?>_container').slideToggle('slow');"><?= $name; ?></div>
 
 
 ##sidebar_wishlist.tpl.php
 
+Change
 
-##sro_list.tpl.php
+	<a href="index.php?xlspg=gift_registry"><strong><?php _xt('My Wish Lists'); ?></strong></a>
+
+to
+
+	<a href="<?= _xls_site_url("gift-registry/pg") ?>"><strong><?php _xt('My Wish Lists'); ?></strong></a>
+
+Change
+
+	<a href="index.php?xlspg=gift_search"><strong><?php _xt('Find Wish Lists'); ?></strong></a>
+
+to
+
+	<a href="<?= _xls_site_url("gift-search/pg") ?>"><strong><?php _xt('Find Wish Lists'); ?></strong></a>
 
 
 ##sro_list_item.tpl.php
 
+Change
 
-##sro_track.tpl.php
+	 Status: <span class="<?= $this->sro_status_css($_ITEM->Status); ?>"><?php _xt($_ITEM->Status); ?></span><br/>
+     <a href="#" <?php $this->pxySro->RenderAsEvents($_ITEM->Rowid); ?>><?php _xt("View"); ?><a/>
 
+to
+
+	Status: <?php _xt($_ITEM->Status); ?><br/>
+   	<a href="<?php echo _xls_site_url('sro-track/pg?dosearch=true&orderid='.$_ITEM->LsId.'&emailphone='.$_ITEM->CustomerEmailPhone); ?>"><?php _xt("View"); ?></a>
+
+
+Change
+
+	_xt('<br style="clear:both;"/>', false);
+
+to
+
+	echo '<br style="clear:both;"/>';
 
 ##sro_view.tpl.php
 
+Change
+
+	<li class="medium left"><?= $repair->Family ?></li>
+	<li class="large"><?= $repair->Description ?></li>
+	<li class="medium"><?= $repair->PurchaseDate ?></li>
+	<li class="medium"><?= $repair->SerialNumber ?></li>
+
+to
+
+	<li class="medium left"><?= $repair->Family ?>&nbsp;</li>
+	<li class="large"><?= $repair->Description ?>&nbsp;</li>
+	<li class="medium"><?= $repair->PurchaseDate ?>&nbsp;</li>
+	<li class="medium"><?= $repair->SerialNumber ?></li>

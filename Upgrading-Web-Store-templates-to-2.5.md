@@ -1,6 +1,14 @@
 
 #Upgrading Web Store 2.1.7 templates to 2.5
 
+This guide details the changes that were made from the Basic, Deluxe and Framework templates from version 2.1.7 to 2.5. This guide is useful for those who wish to upgrade their existing templates with the new version.
+
+Please note that we strongly recommend looking at the new Brooklyn template in 2.5, and consider applying your customizations to that template set as an alternative to these upgrades. The new Brooklyn template fully scales with iPad and smartphones, making shopping on those devices much easier than the older templates. Even with the changes listed below, mobile functionality is not guaranteed, and these older templates may be discontinued on future versions.
+
+If you received messages during your upgrade process that manual template files needed to be changed, use this guide to apply the necessary changes. Depending on how customized your templates are, not all of the lines listed here may still be applicable to your situation. Certain files, especially index.tpl.php, may be easier to start fresh from the 2.5.0 DMG instead of applying these changes manually. You will need to evaluate your own needs on a case by case basis.
+
+##File Guide
+
 ##cart_item.tpl.php
 
 Change
@@ -821,6 +829,7 @@ Change
 	<h2><?= $this->prod->Code ?><!-- <?= $this->prod->Rowid ?>--></h2>
 
 to
+
 	<h1><?php $this->lblTitle->Render(); ?></h1>
 	<?php if(_xls_get_conf('SHOW_TEMPLATE_CODE' , 1)): ?>
 	 <h2><?= $this->prod->Code ?></h2>

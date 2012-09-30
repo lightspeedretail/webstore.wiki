@@ -397,7 +397,7 @@ to
 
 ##index.tpl.php
 
-Many changes here due to SEO and Third-party integration. Header has been cleaned up to use controls from Web Store. Keywords are removed (no longer used). og: meta tags used by Facebook, Pinterest added. Structure of document incorrect (body tags out of sequence, etc). Dynamic menu tabs set in Admin panel require removing hard-coded tabs in this file.
+Many changes here due to SEO and Third-party integration. Header has been cleaned up to use controls from Web Store. Keywords are removed (no longer used). og: meta tags used by Facebook, Pinterest added. Structure of document incorrect (body tags out of sequence, etc). Dynamic menu tabs set in Admin panel require removing hard-coded tabs in this file. Flash Messages (alerts to customer) also added so they need to be displayed if they exist.
 
 
 Change

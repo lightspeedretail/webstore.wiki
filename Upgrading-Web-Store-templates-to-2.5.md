@@ -6,9 +6,13 @@ Please note that we strongly recommend looking at the new Brooklyn template in 2
 
 If you received messages during your upgrade process that manual template files needed to be changed, use this guide to apply the necessary changes. Depending on how customized your templates are, not all of the lines listed here may still be applicable to your situation. Certain files, especially index.tpl.php, may be easier to start fresh from the 2.5.0 DMG instead of applying these changes manually. You will need to evaluate your own needs on a case by case basis.
 
+For convenience, we have attempted to detail why the item changed to help evaluate if it is necessarily for your customized templates.
+
 ##File Guide
 
 ##cart_item.tpl.php
+
+Fixes a bug where a custom description on a Quote would be overriden by Web Store display.
 
 Change
 
@@ -21,6 +25,8 @@ to
 
 
 ##checkout.tpl.php
+
+Moves Calculate Shipping button down by Shippping dropdowns, adds new Create Account feature on checkout.
 
 Change
 
@@ -64,6 +70,8 @@ to
 
 ##checkout_reg_account_info.tpl.php
 
+Adds second Email Address field to prevent typos on email addresses.
+
 Change
 
 	<legend><?php _xt('Account Information') ?></legend>
@@ -100,6 +108,8 @@ to
 
 
 ##checkout_verify.tpl.php
+
+Wraps Captcha block in IfThen check, if captcha has been disabled in admin panel, will remove it. Also adds Please Wait spinner on Submit button for feedback to user on form submit.
 
 Change
 
@@ -156,6 +166,8 @@ to
 
 ##contact_us.tpl.php
 
+Wraps Captcha in IfThen loop to determine if captcha should be shown on Contact Us form
+
 Change
 
 		<p><?php $this->lblVerifyImage->Render(); ?> <br style="clear:both;"/></p>
@@ -180,6 +192,8 @@ to
 		<? } ?>
 
 ##crumbtrail.tpl.php
+
+Due to new URL structure, Crumbtrail was simplified and moved into the core, requiring less output in template
 
 Change
 
@@ -217,15 +231,21 @@ to
 
 ##customer_register.tpl.php
 
+	Changes to new checkout widget structure. Though older fields will still work, highly advised to switch to this structure.
+
 	Due to the quantity of changes, this file should be replaced with a new customer_register.tpl.php
 
 
 ##email_cart.tpl.php
 
+	Adds cart items to receipt.
+
 	The original file was blank, replace with new email_cart.tpl.php
 
 
 ##email_footer.tpl.php
+
+EMAIL_FROM field has been removed from Admin Panel, now uses address in Store Information setup
 
 Change
 
@@ -238,6 +258,8 @@ to
 
 ##email_gift_registry.tpl.php
 
+Change in URL structure. Old URLs will forward, so this is technically optional but recommended.
+
 Change
 
 	<?= _xls_site_dir() . "/index.php?xlspg=gift_search_detail&gift_token=" . $gift->GiftCode ?><br/><br/>
@@ -247,6 +269,8 @@ to
 	<?= _xls_site_url("gift_search_detail/pg") . "?gift_token=" . $gift->GiftCode ?><br/><br/>
 
 ##email_header.tpl.php
+
+CSS Additions for new cart items in receipt. Since HTML email requires CSS in the email itself instead of referencing URL.
 
 Change
 
@@ -351,6 +375,8 @@ to
 
 ##email_order_notification_owner.tpl.php
 
+URL structure changes.
+
 Change
 
 	<a href="<?= _xls_site_dir() . "/index.php?xlspg=order_track&getuid=" . $cart->Linkid;  ?>"><?= _xls_site_dir() . "/index.php?xlspg=order_track&getuid=" . $cart->Linkid;  ?></a><br/><br/>
@@ -370,6 +396,9 @@ to
 	<p class="title"><a href="<? echo _xls_site_url("/gift-search-detail/pg"); ?>?gift_code=<?= $_ITEM->GiftCode ?>" alt="<?php _xt('View') ?>"><?= $_ITEM->RegistryName ?></a></p>
 
 ##index.tpl.php
+
+Many changes here due to SEO and Third-party integration. Header has been cleaned up to use controls from Web Store. Keywords are removed (no longer used). og: meta tags used by Facebook, Pinterest added. Structure of document incorrect (<body> tags out of sequence, etc). Dynamic tags set in Admin panel require removing hard-coded tags in this file.
+
 
 Change
 
@@ -591,6 +620,8 @@ to
 
 ##login_box.tpl.php
 
+URL structure change only.
+
 Change
 
 	<h1>Login <a href="index.php?xlspg=customer_register" style="font-size: 14px;"><?php _xt('Create an Account') ?></a></h1>
@@ -601,6 +632,8 @@ to
 
 
 ##menu.tpl.php
+
+SEO Change to remove bad Alt tag for arrows. Added feature to place Families (brands) above or below product menu with new Admin Panel option.
 
 Change
 
@@ -674,6 +707,8 @@ to
 
 ##minicart.tpl.php
 
+Drag and drop removed in 2.5, changes display message to be dynamic. Minor changes in photo formatting.
+
 Change
 
 	<div style="height: 113px; width: 128px; margin: 50px auto 0 auto; padding: 45px 20px 0 12px; text-align: center; color: #666;"><?php _xt("Drag Selections Here"); ?></div>
@@ -694,6 +729,8 @@ to
 
 
 ##minigift.tpl.php
+
+URL changes only.
 
 Change
 
@@ -723,6 +760,8 @@ to
 
 
 ##myaccount.tpl.php
+
+URL changes
 
 Change
 
@@ -759,6 +798,8 @@ to
 
 ##offline.tpl.php
 
+Removal of EMAIL_FROM config tag, now uses ADMIN_EMAIL
+
 Change
 
 	<h2><?php _xt("Feel free to contact us at"); ?> <strong><?= _xls_get_conf('STORE_PHONE') ?></strong> <?php _xt("or by email at"); ?>  <a href="mailto:<?= _xls_get_conf('ADMIN_EMAIL'); ?>"><?= _xls_get_conf('ADMIN_EMAIL'); ?></a></h2>
@@ -770,6 +811,8 @@ to
 
 
 ##order_list.tpl.php
+
+Shouldn't be running URLs through the language translator.
 
 Change
 
@@ -790,6 +833,8 @@ to
 
 
 ##order_view.tpl.php
+
+Added additional field to show payment reference number.
 
 Change
 
@@ -813,6 +858,8 @@ to
     <?php endif; ?>
 
 ##product_detail.tpl.php
+
+Added new features to enable/disable display of certain elements in display, such as Product Code. Cleaned up HTML tags for better SEO. Now display category in product details.
 
 Change
 
@@ -901,6 +948,8 @@ to (note first two lines are flipped)
 
 ##product_list_item.tpl.php
 
+Expanded cell to accomodate slashed item, introduced Admin Panel option to turn on/off slashed prices.
+
 Change (this is basically the whole file)
 
 	<div class="product_cell">
@@ -937,6 +986,8 @@ to
 
 ##reg_billing_address.tpl.php
 
+Corrected formatting, removed redundant code. 
+
 Change
 
 	<legend><?php _xt("Billing Address") ?></legend>
@@ -963,6 +1014,8 @@ to
     </fieldset>
 
 ##reg_shipping_address.tpl.php
+
+Moved formatting to CSS file, removed Company field from Shipping since it doesn't get sent to LightSpeed and causes customer confusion. Removed Calculate Shipping button here because it's moved to the shipping widget.
 
 Change
 
@@ -1033,6 +1086,8 @@ Remove
 
 ##sidebar.tpl.php
 
+Removed H1 tags since we shouldn't be using that because of SEO. Uses new CSS element instead for formatting.
+
 Change
 
 	<h1 class="rounded" style="color: #111;" onclick="$('#<?= $pnl->ControlId ?>_container').slideToggle('slow');"><?= $name; ?></h1>
@@ -1043,6 +1098,8 @@ to
 
 
 ##sidebar_wishlist.tpl.php
+
+URL structure changes only.
 
 Change
 
@@ -1062,6 +1119,8 @@ to
 
 
 ##sro_list_item.tpl.php
+
+URL structure changes, removing running HTML through the translator.
 
 Change
 
@@ -1083,6 +1142,8 @@ to
 	echo '<br style="clear:both;"/>';
 
 ##sro_view.tpl.php
+
+Added spacing in SRO display.
 
 Change
 

@@ -397,7 +397,7 @@ to
 
 ##index.tpl.php
 
-Many changes here due to SEO and Third-party integration. Header has been cleaned up to use controls from Web Store. Keywords are removed (no longer used). og: meta tags used by Facebook, Pinterest added. Structure of document incorrect (<body> tags out of sequence, etc). Dynamic tags set in Admin panel require removing hard-coded tags in this file.
+Many changes here due to SEO and Third-party integration. Header has been cleaned up to use controls from Web Store. Keywords are removed (no longer used). og: meta tags used by Facebook, Pinterest added. Structure of document incorrect (body tags out of sequence, etc). Dynamic menu tabs set in Admin panel require removing hard-coded tabs in this file.
 
 
 Change
@@ -986,7 +986,7 @@ to
 
 ##reg_billing_address.tpl.php
 
-Corrected formatting, removed redundant code. 
+Corrected formatting, removed redundant code.
 
 Change
 
@@ -1353,5 +1353,6 @@ Nothing else in the block would change.
 	.border,.registry,.cart {margin:0 auto 15px auto; width:764px; }
 
 	#nav li { display:inline; list-style:none; width:100%; } DELETE THIS WHOLE BLOCK
+	
 	
 	

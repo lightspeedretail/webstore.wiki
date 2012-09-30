@@ -1,4 +1,3 @@
-
 #Upgrading Web Store 2.1.7 templates to 2.5
 
 This guide details the changes that were made from the Basic, Deluxe and Framework templates from version 2.1.7 to 2.5. This guide is useful for those who wish to upgrade their existing templates with the new version.
@@ -1098,3 +1097,200 @@ to
 	<li class="large"><?= $repair->Description ?>&nbsp;</li>
 	<li class="medium"><?= $repair->PurchaseDate ?>&nbsp;</li>
 	<li class="medium"><?= $repair->SerialNumber ?></li>
+
+
+
+
+##webstore.css
+
+The changes here are grouped into Additions, Changes and Deletions. Depending on your existing customizations, not all of the changes and deletions will apply. Additions should be done to support new features.
+
+
+###ADD: (These are all new blocks)
+
+	#MainPanel h1 {
+	margin:30px 0px 5px;
+	font-size: 14pt;
+	font-weight: bold;
+	}
+
+
+	#nav a:hover {
+	background:url(images/nav_bg_hover.png);
+	}
+
+	#nav .innertab{
+			display: table-cell;
+			vertical-align: middle;
+	}
+	#nav a.productmenu { min-width: 105px; width: 105px; max-width: 105px;}
+
+
+	/* Formatting for automated tabs. Note these do NOT refer to 1st, 2nd, 3rd and 4th tabs */
+	/* Instead, these are used WHEN there are 4 tabs, or 3 tabs, etc. So #tab4 is used for all */
+	/* tabs when four are turned on, since width is proportional to the count() */
+	#nav a.tab1 { width:182px; }
+	#nav a.tab2 { width:182px; }
+	#nav a.tab3 { width:142px; }
+	#nav a.tab4 { width:112px; }
+	#nav a.tab5 { width:90px; }
+	#nav a.tab6 { width:75px; }
+
+
+	#searchedge {
+	border-left:1px solid #adadad;
+	clear:both;
+	height:30px;
+	padding:6px 0px 0 8px;
+	position:absolute;
+	margin-left:563px;
+	width:1px;
+	}
+	#searchentry {
+
+	clear:both;
+	height:30px;
+	padding:6px 0px 0 8px;
+	position:absolute;
+	margin-left:564px;
+	width:199px;
+	}
+
+	.product_detail_image {
+	text-align: center;
+	}
+
+	.product_cell .price_reg {
+	padding-bottom: 6px;
+	}
+
+
+	.flash_message {
+	display:block;
+	margin-left: 15px;
+	margin-right: 15px;
+	margin-bottom: 20px;
+	padding: 15px;
+	font-size: large;
+	font-weight: bold;
+	background-color: #FCF0AD;
+	border: 1px solid #ccaaaa;
+	}
+
+	.shippingbutton {
+    margin-left: 15px;
+    margin-top: 25px;
+	}
+
+
+
+	.product_details {
+    display: block;
+    float: left;
+    margin-left: 2px;
+    margin-top: 5px;
+    width: 762px;
+    clear: both;
+	}
+
+	#sharingtools {
+	display:relative;
+	height: 28px;
+	margin-top: -26px;
+	margin-left: 155px;
+	text-align: right;
+	width: 280px;
+	z-index: 1100;
+	}
+
+
+	#customer_registration input[type='checkbox'],.border input[type='checkbox'],#checkout input[type='checkbox'],.xlsfset input[type='checkbox'] {
+	color:#444;
+	height:20px;
+	padding:2px 4px;
+	border: 0px none;
+}
+
+###ADD: (add to existing blocks)
+
+	.product_cell img,.product_cell_image { cursor: hand; cursor: pointer; }
+	.product_details .price { line-height:1.5; }
+
+###CHANGE
+
+Because these are shorthanded changes within blocks, we have notated the block and the line change, which you will need to locate within the block. (Don't erase the entire block with these changes, in other words, just locate the item that changed.)
+
+For example, below we see the line
+
+	#products a { height:22px; } to { height:24px; }
+
+This means that you want to find the full block that shows:
+
+	#products a {
+	background:url();
+	display:block;
+	float:left;
+	height:22px;
+	width:100px;
+	}
+
+and make the single line change so your end result looks like
+
+	#products a {
+	background:url();
+	display:block;
+	float:left;
+	height:24px;
+	width:100px;
+	}
+
+Nothing else in the block would change.
+
+
+
+	#header { margin:0 0 20px; } to  { margin:0 0 10px; }
+	#nav { height:45px; width:765px;} to  {height:36px; width:100%; }
+	#nav a {
+		height:57px;
+		overflow:hidden;
+		padding:18px 0 12px;
+	} to
+	#nav a {
+		text-shadow: none;
+		display: table;
+		height: 36px;
+		float: left;
+		margin: 0px;
+	}
+
+	#products a { height:22px; } to { height:24px; }
+	#nav_products { height:45px; margin:4px 0 15px;top:140px;} to  { height:36px;top:128px; left-margin:48px; }
+
+	#nav_products a { padding:15px 7px 16px 10px; } to  {margin-left:-3px; padding:15px 0 11px 10px;}
+
+	li.search_item to search_item  (removing .li)
+	li.search_item:hover, ul.autocomplete li.search_selected to search_item:hover, autocomplete search_selected (removing li. and ul.)
+
+	#main_panel {margin:-10px 0 15px;} to {margin: 0px 0 15px; }
+	.product_cell {max-height:190px; height:190px; min-height:190px; } to {max-height:193px; height:193px; }
+
+	#sidebar h1 { } becomes #sidebar .clickbar {  font-weight: bold; }  (we're renaming block and adding a line)
+
+	#customer_registration fieldset,#checkout fieldset,.xlsfset fieldset { width:717px; } to {width:317px;}
+
+	#customer_registration .margin,.border .margin,#checkout .margin,.xlsfset .margin { margin:0 15px;} to {margin:0 5px;}
+	#checkout legend { margin-top:40px;} to {margin-top:0px; }
+
+	.registry_row .invitee_email {display: block; float: left;} to  { } (removing elements)
+
+	legend { margin:-26px 0 0 -11px;} to {margin:-6px 0 0 -11px; }
+
+###DELETE: (remove the individual lines from the blocks, not the whole block)
+
+	#customer_registration legend,.border legend,.xlsfset legend { margin-left:40px; }
+
+	.border,.registry,.cart {margin:0 auto 15px auto; width:764px; }
+
+	#nav li { display:inline; list-style:none; width:100%; } DELETE THIS WHOLE BLOCK
+	
+	

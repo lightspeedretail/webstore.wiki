@@ -1,3 +1,6 @@
+###Note: This information only applies to 2.1 and below. Web Store 2.5 has slashed price display built-in.
+
+
 You can display "slashed prices" in your product detail page and the product grid with a few template changes. This feature requires you to use the Web Price field in your product card with your discounted or sale price, and will show the regular Sell Price as the "normal" price with a slash.
 
 To make any of these changes, you will need to edit your template files. Under the <b>/templates</b> folder, you will have a subfolder corresponding with the template set you're currently using (specified at Tools->eCommerce->Admin Panel->Configuration->Appearance->Store Template). Under your chosen folder, you will find the files you need to modify.

@@ -1,3 +1,6 @@
+###Note: This information only applies to 2.1 and below. Web Store 2.5 has tab editing built-in.
+
+
 Changing the tab labels can be done by making a small change to the template that you're using by editing the HTML. 
 All templates are under a /templates folder, and then under there is the template sets, one of which will be the one you're using for your site ("deluxe" is the most common, but check under Tools->eCommerce->Admin Panel->Configuration->Appearance->Store Template if you are not sure which one you are using).
 

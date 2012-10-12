@@ -245,7 +245,7 @@ to
 
 ##email_footer.tpl.php
 
-EMAIL_FROM field has been removed from Admin Panel, now uses address in Store Information setup
+ADMIN_EMAIL field has been removed from Admin Panel, now uses address in Store Information setup
 
 Change
 
@@ -798,7 +798,7 @@ to
 
 ##offline.tpl.php
 
-Removal of EMAIL_FROM config tag, now uses ADMIN_EMAIL
+Removal of ADMIN_EMAIL config tag, now uses EMAIL_FROM
 
 Change
 

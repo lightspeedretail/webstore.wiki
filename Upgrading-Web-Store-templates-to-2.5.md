@@ -1270,7 +1270,7 @@ The changes here are grouped into Additions, Changes and Deletions. Depending on
 	height:20px;
 	padding:2px 4px;
 	border: 0px none;
-}
+	}
 
 ###ADD: (add to existing blocks)
 

@@ -12,7 +12,7 @@ For convenience, we have attempted to detail why the item changed to help evalua
 
 ##cart_item.tpl.php
 
-Fixes a bug where a custom description on a Quote would be overriden by Web Store display.
+Fixes a bug where a custom description on a Quote would be overridden by Web Store display, and a display bug when using a discount
 
 Change
 
@@ -22,7 +22,14 @@ to
 
 	<?= _xls_truncate($_ITEM->Description, 63) ?>
 
+Change
 
+	<?= _xls_currency($_ITEM->Sell) ?><?= ($_ITEM->Discounted)?sprintf("<br/><strike>%s</strike>" , _xls_currency($_ITEM->SellBase) ):"";  ?>
+
+to
+
+	<?= ($_ITEM->Discounted) ? sprintf("<strike>%s</strike><br>", _xls_currency($_ITEM->SellBase))._xls_currency($_ITEM->SellDiscount)
+	: _xls_currency($_ITEM->Sell);  ?>
 
 ##checkout.tpl.php
 

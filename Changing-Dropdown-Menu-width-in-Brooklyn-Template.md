@@ -6,7 +6,7 @@ You can change the CSS to adjust the column widths to better suit your design. T
 
 1. Using your FTP settings, you need to locate the folder /templates/brooklyn/css where your CSS files are located.
 2. In this folder are webstore-light.css and webstore-dark.css which correspond to the light and dark themes for this template. There is a third file webstore-custom.css which acts as an override. This is where we will be making our changes.
-3. Open the file webstore-light.css. For the change we will make, it does not matter if you are actually using hte light or dark theme -- the lines are identical.
+3. Open the file webstore-light.css. For the change we will make, it does not matter if you are actually using the light or dark theme -- the lines are identical.
 4. Locate lines 60 and 61 which appear as follows:
 
 	\#nav_products li ul ul { margin: -33px 0 0 180px; z-index: 2000;}

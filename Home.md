@@ -1,6 +1,6 @@
 ## LightSpeed Web Store Technical Documentation
 
-### Upgrading from Web Store 2.1.x to 2.5.0
+### Upgrading from Web Store 2.1.x to 2.5.x
 * [[Upgrading the Web Store program|http://www.lightspeedretail.com/support/lightspeed-ecommerce/how-to-upgrade-web-store-2-1-7-to-web-store-2-5/]]
 * [[Upgrading the Web Store templates|https://github.com/lightspeedretail/webstore/wiki/Upgrading-Web-Store-templates-to-2.5]]
 
@@ -9,6 +9,7 @@
 * [[Advanced Customization|https://github.com/lightspeedretail/webstore/wiki/Advanced-Customization]]
 
 ### Specific Template Tasks Documentation
+* [[Changing Product Dropdown width in Brooklyn template|https://github.com/lightspeedretail/webstore/wiki/Changing-Dropdown-Menu-width-in-Brooklyn-Template]]
 * [[Adding Facebook Like button to product detail page|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]
 * [[Changing the template tabs|https://github.com/lightspeedretail/webstore/wiki/Editing-Tabs]]
 * [[Creating a custom Web Store home page|https://github.com/lightspeedretail/webstore/wiki/Overriding-Web-Store-home-page-with-a-custom-index]]

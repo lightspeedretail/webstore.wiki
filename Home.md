@@ -8,18 +8,20 @@
 * [[Basic Customization|https://github.com/lightspeedretail/webstore/wiki/Basic-Customization]]
 * [[Advanced Customization|https://github.com/lightspeedretail/webstore/wiki/Advanced-Customization]]
 
-### Specific Template Tasks Documentation
+### Specific Template Tasks for Web Store 2.5.x
 * [[Changing Product Dropdown width in Brooklyn template|https://github.com/lightspeedretail/webstore/wiki/Changing-Dropdown-Menu-width-in-Brooklyn-Template]]
-* [[Adding Facebook Like button to product detail page|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]
-* [[Changing the template tabs|https://github.com/lightspeedretail/webstore/wiki/Editing-Tabs]]
-* [[Creating a custom Web Store home page|https://github.com/lightspeedretail/webstore/wiki/Overriding-Web-Store-home-page-with-a-custom-index]]
-* [[Showing slashes through discounted prices|https://github.com/lightspeedretail/webstore/wiki/Showing-Slashed-prices-to-show-discount]]
 
 ### Specific Programming Tasks Documentation
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 * [[Customizing the Search Function|Custom-Search-Function]]
 
 ## Archived Information
+
+### Specific Template Tasks Documentation for 2.1.x
+* [[Adding Facebook Like button to product detail page|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]
+* [[Changing the template tabs|https://github.com/lightspeedretail/webstore/wiki/Editing-Tabs]]
+* [[Creating a custom Web Store home page|https://github.com/lightspeedretail/webstore/wiki/Overriding-Web-Store-home-page-with-a-custom-index]]
+* [[Showing slashes through discounted prices|https://github.com/lightspeedretail/webstore/wiki/Showing-Slashed-prices-to-show-discount]]
 
 ### Upgrading from Web Store 2.0.9 to 2.1.x
 * [[Upgrading the Web Store program|https://github.com/lightspeedretail/webstore/wiki/Upgrade-to-WebStore-2.1]]

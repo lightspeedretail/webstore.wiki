@@ -9,8 +9,8 @@ You can change the CSS to adjust the column widths to better suit your design. T
 3. Open the file webstore-light.css. For the change we will make, it does not matter if you are actually using hte light or dark theme -- the lines are identical.
 4. Locate lines 60 and 61 which appear as follows:
 
-     #nav_products li ul ul { margin: -33px 0 0 180px; z-index: 2000;}
-     #nav_products ul li ul li a { background: #2c2c2c; font-size: 1em; font-weight: 700; padding: 8px 10px; width: 160px; border-bottom: 1px dotted #cccccc; z-index: 2000;}
+	#nav_products li ul ul { margin: -33px 0 0 180px; z-index: 2000;}
+	#nav_products ul li ul li a { background: #2c2c2c; font-size: 1em; font-weight: 700; padding: 8px 10px; width: 160px; border-bottom: 1px dotted #cccccc; z-index: 2000;}
 
 Copy and paste these files into the blank webstore-custom.css file. Because of the sequence of CSS loading in Web Store, anything in custom will be loaded last and override the other CSS files.
 

@@ -1,6 +1,10 @@
 ## LightSpeed Web Store Technical Documentation
 
-### Upgrading from Web Store 2.1.x to 2.5.x
+### Upgrading from Web Store 2.5.1 to 2.5.2
+* [[Upgrading the Web Store program|http://www.lightspeedretail.com/support/?p=9616]]
+* [[Upgrading the Web Store templates|https://github.com/lightspeedretail/webstore/wiki/Upgrading-Web-Store-templates-to-2.5.2]]
+
+### Upgrading from Web Store 2.1.x to 2.5.0/2.5.1
 * [[Upgrading the Web Store program|http://www.lightspeedretail.com/support/?p=9616]]
 * [[Upgrading the Web Store templates|https://github.com/lightspeedretail/webstore/wiki/Upgrading-Web-Store-templates-to-2.5]]
 

@@ -57,7 +57,7 @@ with the code block
 	   class="pin-it-button" count-layout="none"><img border="0" src="//assets.pinterest.com/images/PinExt.png"
 	   title="Pin It"/></a></div>
 
-##css/webstore-dark.css (Brooklyn Template)
+##css/webstore-light.css or css/webstore-dark.css (Brooklyn Template)
 
 In the section
 

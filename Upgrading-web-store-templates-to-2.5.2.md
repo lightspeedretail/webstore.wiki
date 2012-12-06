@@ -38,7 +38,7 @@ to
 
 The original file was missing the new layout for the Brooklyn Template. Due to the quantity of changes, we recommend replacing the file with the new file if this has not happened automatically already.
 
-##sharing.tpl.php
+##sharing.tpl.php (Brooklyn Template)
 
 Corrects an alignment issue with the Pinterest sharing button
 

@@ -24,7 +24,7 @@ add
 
 ##sharing_header.tpl.php (all templates)
 
-Corrects an issue where Facebook needs an AppID to prevent a JavaScript error in IE. Note you will need to sign up for an AppID at (url) for your Web Store
+Corrects an issue where Facebook needs an AppID to prevent a JavaScript error in IE. Note you will need to sign up for an AppID at https://developers.facebook.com/apps for your Web Store
 
 Change
 

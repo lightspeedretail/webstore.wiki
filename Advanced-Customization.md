@@ -29,7 +29,7 @@ Below is a basic description of system files and folders. The source code itself
 <table>
 	<tr><td><b>Folder</b></td><td><b>Notes</b></td></tr>
 	<tr><td>assets</td><td>Images, CSS and Javascript used by Qcodo MVC (not WebStore specific)</td></tr>
-	<tr><td>custom_includes</td><td>Folder for your custom programming. For examples on how to use this folder, see an example product at [[https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]</td></tr>
+	<tr><td>custom_includes</td><td>Folder for your custom programming. For examples on how to use this folder, see an example project at [[https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]</td></tr>
 	<tr><td>db_backup</td><td>Backup files from performing WebStore database backup</td></tr>
 	<tr><td>favicon.ico</td><td></td></tr>
 	<tr><td>includes</td><td>WebStore and Qcodo core CRUD functionality and data classes. Also contains created configuration files</td></tr>

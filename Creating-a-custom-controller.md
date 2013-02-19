@@ -35,8 +35,8 @@ We will create a blank file in our /custom_includes folder for our controller. A
         protected function Form_PreRender() {
 
 		//We get any variables we expect on the command line
-		//  http://www.example.com/specialadd/pg?product=ABC123&qty=1
-		$strProduct = QApplication::QueryString('product');
+		//  http://www.example.com/specialadd/pg?item=ABC123&qty=1
+		$strProduct = QApplication::QueryString('item');
 		$intQty = QApplication::QueryString('qty');
 
 		//Load the current cart (or create it if it doesn't exist)
@@ -65,9 +65,9 @@ We are using the <b>Form_PreRender()</b> function because this is the first func
 
 We can use qCodo's functions to get items passed on the command line. For example, the command
 
-     $strProduct = QApplication::QueryString('product'); 
+     $strProduct = QApplication::QueryString('item'); 
 
-will get the <b>product</b> variable from the URL http://www.example.com/specialadd/pg?product=ABC123&qty=1. This is safer than accessing the $_GET variables directly since the data has already been sanitized to prevent against XSS Scripting hacks and other issues.
+will get the <b>item</b> variable from the URL http://www.example.com/specialadd/pg?product=ABC123&qty=1. This is safer than accessing the $_GET variables directly since the data has already been sanitized to prevent against XSS Scripting hacks and other issues. (Note: do not use the word "product" as a URL keyword as this is a reserved word and will cause unexpected behavior.)
 
 Next, we use Web Store functions to load the cart. If a cart has not already been created (meaning the person has not visited Web Store and this is a new customer), the cart will be automatically created.
 

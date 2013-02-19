@@ -20,7 +20,7 @@ Existing controllers can be extended, but in this case will be creating our own 
 
 Our example controller will add an item to cart that has been passed along a URL, then redirect the customer to the cart viewing page. We will pretend that we have sent email to customers with a "Click here to order a Widget" button. In our email, we will construct a URL to our store that looks like this:
 
-     http://www.example.com/specialadd/pg?product=ABC123&qty=1
+     http://www.example.com/specialadd/pg?item=ABC123&qty=1
 
 This sample URL uses a controller we will develop called <b>specialadd</b>, followed by other parameters we will need such as the Product Code and the Quantity.
 

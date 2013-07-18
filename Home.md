@@ -1,5 +1,6 @@
 ## LightSpeed Web Store Technical Documentation
 
+NOTE: All QUESTIONS about theme creation and/or customization should be posted to [[the Web Store Customization forum|https://lightspeedsupport.zendesk.com/forums/21943922-Web-Store-Customization-Questions]]
 
 
 ### Archived Information (Pre 3.0)

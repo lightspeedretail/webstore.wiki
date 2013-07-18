@@ -1,5 +1,9 @@
 ## LightSpeed Web Store Technical Documentation
 
+
+
+## Archived Information (Pre 3.0)
+
 ### Upgrading from Web Store 2.5.1 to 2.5.2
 * [[Upgrading the Web Store program|http://www.lightspeedretail.com/support/?p=9616]]
 * [[Upgrading the Web Store templates|https://github.com/lightspeedretail/webstore/wiki/Upgrading-Web-Store-templates-to-2.5.2]]
@@ -18,8 +22,6 @@
 ### Specific Programming Tasks Documentation
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 * [[Customizing the Search Function|Custom-Search-Function]]
-
-## Archived Information
 
 ### Specific Template Tasks Documentation for 2.1.x
 * [[Adding Facebook Like button to product detail page|https://github.com/lightspeedretail/webstore/wiki/Facebook-Like]]

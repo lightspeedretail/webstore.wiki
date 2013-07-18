@@ -7,4 +7,4 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 
 ##### Old information
-[[Developing Themes for Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Archived-Information]]
+[[Old Web Store 2 information|https://github.com/lightspeedretail/webstore/wiki/Archived-Information]]

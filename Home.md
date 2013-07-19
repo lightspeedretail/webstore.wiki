@@ -8,6 +8,8 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[I'm new, where do I start?|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]]
 * [[Corresponding Web Store functionality with a Theme|https://github.com/lightspeedretail/webstore/wiki/Corresponding-Web-Store-functionality-with-a-Theme]]
 * [[Developing Themes for Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Developing-Themes-for-Web-Store-3]]
+* [[Creating customizable options for a Theme|https://github.com/lightspeedretail/webstore/wiki/Creating-customizable-options-for-a-Theme]]
+* [[Tips for Professional Theme Developers|https://github.com/lightspeedretail/webstore/wiki/Tips-for-Professional-Theme-Developers]]
 
 ## Programming for Web Store 3
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]

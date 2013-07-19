@@ -12,6 +12,7 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[Tips for Professional Theme Developers|https://github.com/lightspeedretail/webstore/wiki/Tips-for-Professional-Theme-Developers]]
 
 ## Programming for Web Store 3
+* [[Differences between stock Yii projects and Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Differences-between-stock-Yii-projects-and-Web-Store-3]]
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 
 ##### Old information

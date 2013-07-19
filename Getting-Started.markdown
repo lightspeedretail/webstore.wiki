@@ -6,9 +6,9 @@ This guide is designed to get you going quickly on making theme changes. We will
 
 If you're the kind of person who likes to just dive in, follow these steps:
 
-1. Go into Admin Panel (if you're a designer and need external Admin Panel access, sign up as a customer on the Web Store and then have the Store Owner grand admin access to the account)
+1. Go into Admin Panel (if you're a designer and need external Admin Panel access, sign up as a customer on the Web Store and then have the Store Owner grant admin access to the account)
 1. In Admin Panel, click on Themes, then Manage My Themes
-1. For you selected theme, scroll to the bottoma and click "Copy selected theme for customization" (for example, "Brooklyn")
+1. For your selected theme, scroll to the bottom and click "Copy selected theme for customization" (for example, "Brooklyn")
 1. Admin Panel will alert you that a copy has been made (for example, as "brooklyn-copy")
 1. Access the Web Store files via FTP and look in the /themes folder for your /brooklyn-copy folder
 
@@ -21,9 +21,11 @@ At the end of your development process, return to Admin Panel->Themes->Manage My
 
 Depending on how many changes you wish to make, your custom theme can be as simple as CSS modifications, or use heavier changes in some of theme layout files.
 
-The /css folder under your theme will initially contain a copy of the core files. Several CSS files are loaded, sometimes depending on theme options currently set. (For example, choosing a different color set points to different .css files, such as light.css or dark.css)
+The /css folder under your theme will contain all your stylesheets. Several CSS files are loaded, sometimes depending on theme options currently set. (For example, choosing a different color can point to different .css file, such as light.css or dark.css)
 
-Custom.css is always a great place to put minor CSS changes that are simple overrides of other files. Custom.css is always loaded last, so an element name with a change will take priority here. Copy items from style.css and make changes as you desire in custom.css.
+Custom.css is always a great place to put minor CSS changes that are simple overrides of other files. Custom.css is always loaded last, so an element name with a change will take priority here (and this file will be carried along for template upgrades). Copy items from style.css and make changes as you desire in custom.css.
+
+If you are a designer making a theme specifically for one business, you can use custom.css for this (recommended) or modify other files they may be highly specific to your store. If you are a professional designer making a theme to sell, we recommend keeping color options in their own css files separate from the positioning normally contained in style.css. This allows you to offer customers color options through Admin Panel. (See [[Tips for Professional Theme Designers]])
 
 ### Turn on debug mode, especially for playing with CSS
 

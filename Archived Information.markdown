@@ -18,7 +18,7 @@ Please note that 2.5 was built on an old platform, and templates are not transfe
 * [[Changing Product Dropdown width in Brooklyn template|https://github.com/lightspeedretail/webstore/wiki/Changing-Dropdown-Menu-width-in-Brooklyn-Template]]
 
 #### Specific Programming Tasks Documentation
-* [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
+* [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller25]]
 * [[Customizing the Search Function|Custom-Search-Function]]
 
 #### Specific Template Tasks Documentation for 2.1.x

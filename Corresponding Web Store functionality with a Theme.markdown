@@ -1,4 +1,4 @@
-## Corresponding Web Store functionality with a Theme
+## Introduction
 
 For a beginning theme designer, it may be unclear what constitues the "pages" of Web Store. A person looking at the home page for the first time may see lots of menu tabs, product dropdowns, product pages and so forth. How do these sections actually translate into the view files themselves, and how do you locate what you want to change?
 

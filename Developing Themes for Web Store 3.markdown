@@ -22,7 +22,7 @@ For every major Controller, there is a set of corresponding View files that go w
 
 The structure of these folders makes it very easy to find and customize the portion of the program you're looking for. If you wish to change how the headers or footers look, these can be found in the site view folder since the Site controller handles the global functions.
 
-Within each folder, you will see regular files and some that begin with an underscore character, such as _login.php. Any file that begins with an _ character is a small, very specific piece of a page that's included in some other view file (through what's called a renderPartial() command). The _login only contains the login button that's used on every page. Some view files contain only javascript code, such as _google so there's nothing within them that really needs to be formatted.
+Within each folder, you will see regular files and some that begin with an underscore character, such as _login.php. Any file that begins with an _ character is a small, very specific piece of a page that's included in some other view file (through what's called a [[renderPartial() command|http://www.yiiframework.com/doc/api/1.1/CController#renderPartial-detail]]). The _login only contains the login button that's used on every page. Some view files contain only javascript code, such as _google so there's nothing within them that really needs to be formatted.
 
 ![Alt text](http://wpc.862E.edgecastcdn.net/00862E/webstore/github/listoffiles1.png)
 

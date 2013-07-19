@@ -1,9 +1,13 @@
 ## LightSpeed Web Store 3 Technical Documentation
 
-NOTE: All QUESTIONS about theme creation and/or customization should be posted to [[the Web Store Customization forum|https://lightspeedsupport.zendesk.com/categories/20099307-Web-Store-Customization]]
+NOTE: All QUESTIONS about theme creation and/or customization should be posted to [[the Web Store Customization forum|https://lightspeedsupport.zendesk.com/categories/20099307-Web-Store-Customization]]. Please do not use Github Issues here, they will not be responded to.
 
-## Web Store 3.0
-* [[Developing Themes for Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Developing-Themes-for-Web-Store-3]]
+
+## Themes for Web Store 3
+* [[I'm new, where do I start?|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]].
+* [[Developing Themes for Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Developing-Themes-for-Web-Store-3]].
+
+## Programming for Web Store 3
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 
 ##### Old information

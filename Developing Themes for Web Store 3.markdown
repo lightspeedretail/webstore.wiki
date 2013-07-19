@@ -94,14 +94,3 @@ Each theme folder should contain a file called config.xml which is read by Web S
 
 As you can see, the config.xml defines what viewset this theme belongs to, it's display name, it's version number (so automated updates can work properly), a description to display in the gallery, design credit, and the options for colors. Each color is loaded as a supplementary css file in addition to the style.css file for the template.
 
-##Getting Started
-
-FIRST:&nbsp; Note that if you are going to be doing theme development, turn on DEBUG mode while you're working because otherwise CSS changes will not be immediate shown because of caching. Edit the root file index.php and uncomment out the two lines with YII_DEBUG in them. You can leave this on until you have finished development.
-
-The default theme, Brooklyn, represents a basic example of a theme. Within the /themes/brookyn folder, the only subfolder is the css folder which contains our style.css as well as images that are used as part of that CSS. There are no view files since as the default, it simply reverts back to the viewset for all the layout structure.
-
-To begin creating your own theme, you can make a copy of the brooklyn theme folder and modify the CSS file. Every element in all of the view files has been identified with either a class id tag or a class name, which correspond to the CSS file. Note that the Brooklyn CSS file contains very few width statements (and even then mostly on tiny items) because with the grid system, hard-coding widths of elements is undesirable.
-
-It also contains instructions at the bottom for sizing down certain elements such as fonts for smaller screens, which helps aide the display on the iPad.
-
-If you find that CSS changes are not sufficient for implementing your design, begin by copying the select view files you need as described above, under your theme/views folder. Note that changing PHP code should be avoided, but the files have been formatted to be very linear and easy to navigate.

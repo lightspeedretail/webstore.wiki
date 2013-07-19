@@ -24,7 +24,7 @@ The structure of these folders makes it very easy to find and customize the port
 
 Within each folder, you will see regular files and some that begin with an underscore character, such as _login.php. Any file that begins with an _ character is a small, very specific piece of a page that's included in some other view file (through what's called a renderPartial() command). The _login only contains the login button that's used on every page. Some view files contain only javascript code, such as _google so there's nothing within them that really needs to be formatted.
 
-![Alt text](http://wpc.862E.edgecastcdn.net/00862E/webstore/github/Screen_Shot_2013-03-31_at_4.50.09_PM.png)
+![Alt text](http://wpc.862E.edgecastcdn.net/00862E/webstore/github/listoffiles1.png)
 
 ##The difference between Themes and View Layer files
 It is important to note that when you customize Web Store, you should not touch any of the View Layer files directly (located under /core/protected/views). In fact, on hosted systems, these files are marked as read-only to prevent changes from the outside. Instead, we have Themes, which override the view layers in places where we wish to customize the layout.

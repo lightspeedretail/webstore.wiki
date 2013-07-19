@@ -7,7 +7,9 @@ Web Store is built on the Yii framework (http://www.yiiiframework.com), an MVC f
 ##Layout files
 The top of the pyramid is the "layout" file. There are two layout files in a default Yii installation, "column1.php" and "column2.php". As you can probably tell by their names, these control the layout in either a single column (the entire width of the page), or in two-column format. For Web Store purposes, column1 is used whenever we wish the content to display all the way across, such as on the checkout page. Column2 is used when we display content taking up about 70% of the page, with our shopping cart and sidebars displaying along the right side in a second column.
 
-No matter if you're using column1 or column2, they each call a file main which is the primary HTML wrapper page. (Note that all view and theme files are .php files, but for convention, we won't keep repeating the extension here. You can assume a file such as "main" is named "main.php".) Main is the file that begins "&lt;!DOCTYPE html&gt;" and ends by closing our "&lt;/body&gt;" tag. Main in turn calls other files, for things like our &lt;head&gt; meta data, menus, navigation bars, etc. All of these files are located in /protected/views/layouts which you can view.
+No matter if you're using column1 or column2, they each call a file main which is the primary HTML wrapper page. (Note that all view and theme files are .php files, but for convention, we won't keep repeating the extension here. You can assume a file such as "main" is named "main.php".) Main is the file that begins "&lt;!DOCTYPE html&gt;" and ends by closing our "&lt;/body&gt;" tag. Main in turn calls other files, for things like our &lt;head&gt; meta data, menus, navigation bars, etc. All of these files are located in /views/layouts which you can view. (If you have followed our [[directions|https://github.com/lightspeedretail/webstore/wiki/Getting-Started#i-just-want-to-start-playing]] for copying a theme, these files will all be under /themes/brookyn-copy/views)
+
+(Note that our documentation will refer to brooklyn-copy as the theme in progress here because generally most people will copy that theme to work with. If you have made a copy of a different theme, you would have a different folder name.)
 
 Web Store has a default programmed in for each type of page (i.e. checkout uses column1, but custom pages, product display, customer registration, etc. all use column2). However it is possible to override this within the template files, as we will discuss later.
 Important: There is a Yii documentation page which discusses the hierarchy and view flow which you should read at http://www.yiiframework.com/wiki/249/understanding-the-view-rendering-flow/
@@ -22,27 +24,17 @@ The structure of these folders makes it very easy to find and customize the port
 
 Within each folder, you will see regular files and some that begin with an underscore character, such as _login.php. Any file that begins with an _ character is a small, very specific piece of a page that's included in some other view file (through what's called a renderPartial() command). The _login only contains the login button that's used on every page. Some view files contain only javascript code, such as _google so there's nothing within them that really needs to be formatted.
 
-<img src="/attachments/token/cky11umkzcg84pg/?name=Screen+Shot+2013-03-31+at+4.50.09+PM.PNG" alt="Screen_Shot_2013-03-31_at_4.50.09_PM.PNG" />
+![Alt text](http://wpc.862E.edgecastcdn.net/00862E/webstore/github/Screen_Shot_2013-03-31_at_4.50.09_PM.png)
 
 ##The difference between Themes and View Layer files
-It is important to note that when you customize Web Store, you should not touch any of the View Layer files directly. In fact, on hosted systems, these files are marked as read-only to prevent changes from the outside. Instead, we have Themes, which override the view layers in places where we wish to customize the layout.
+It is important to note that when you customize Web Store, you should not touch any of the View Layer files directly (located under /core/protected/views). In fact, on hosted systems, these files are marked as read-only to prevent changes from the outside. Instead, we have Themes, which override the view layers in places where we wish to customize the layout.
 
 In Web Store (and in Yii in general), Themes act as "onion layers". If the system finds a theme file for a specific function, it will use it to override the default functionality of the system. If it does not find a page, the system will simply use the default view.
-This means that it is not necessary to copy every view file to begin making customizations. Unlike the old system where you always began with a complete copy of a template set -- all 35 files -- to make it your own, Web Store 3 only requires you to copy or create files for specifically what you wish to change.
+This is why we have a two-step procedure to create a theme, an initial step which does copy all the view files to your theme, but also a cleanup at the end which removes unmodified files and leaves the theme folder with ONLY changed files.
 
-As an example, let's look at the file /protected/views/product/index.php file which is the file that handles our product detail page. If this is the only page that you'd like to modify how it looks, but are generally happy with the rest of the template, then the procedure would be as follows:
+This allows the modified files in your theme to take priority, but other view files revert back to the core view files.
 
-<ol>
-<li>Under /themes, create a new theme name for your custom project. Because we're making changes to the default Brooklyn, we'll just use brooklyn-modified to be simple.</li>
-<li>Under our new folder, we create a views folder which will act as an override to the default views folder in Web Store</li>
-<li>Inside views, we will create a folder product which again, acts as an override to the regular views/product folder. (You can see what we're doing here, we're duplicating the folder structure of what we're replacing.)</li>
-<li>Finally, we can make a copy of the index.php from the original and place it in our custom /themes/brooklyn-modified/views/product folder</li>
-<li>Make any changes to our copy we wish.</li>
-<li>In Admin Panel, change to the Brooklyn Modified theme (which is automatically discovered by Web Store).</li>
-</ol>
-
-Once this is done, you can navigate the site and view a product. The site display will continue to use the default files, but the product details page will use your modified file. Because it finds this file, it overrides the behavior here -- but all other files, because they're missing in your theme folder, revert back to the default.
-This means in practice, that creating a new theme can be as simple as creating a new CSS file with changes in colours and fonts, in a themes folder (such as /themes/brooklyn-modified/css/style.css), because the system will use your custom CSS with the default layout files. To make more customizations, just keep copying the specific files you're interested in.
+This means in practice, that creating a new theme can be as simple as creating a new CSS file with changes in colours and fonts, in a themes folder (such as /themes/brooklyn-copy/css/style.css), because the system will use your custom CSS with the default layout files. If you are wanting to override a specific file without having to copy the entire viewset again, you can always manually copy any file from /core/protected/views and place it in the equivalent folder under your /themes/brooklyn-copy/views folder.
 
 You should never end up creating a theme that replaces 100% of the files because many of the files, such as javascript code or very specific pieces, should be unnecessary or pointless to change. Also, any bug fixes that are made to the view files at any point would only be effective if you have NOT copied that particular file within your theme. For that reason, only override what's absolutely necessary and let the system continue to use the defaults in all other cases.
 

@@ -18,7 +18,7 @@ In a stock Yii project</td><td>In Web Store 3</td></tr>
 If you wish to add your own controllers, or extend one of ours, follow the directions at [[Extending a Controller]]
 </td><tr>
 
-<tr><td style="vertical-align: top"">
+<tr><td style="vertical-align: top">
 All program configuration is in /protected/config/main.php</td>
 
 <td>For installation, we ship with a file called /core/protected/config/_main.php which at installation-time is copied, the copy being /config/main.php. Since this file is created as part of install, we will never overwrite or change /config/main.php during an upgrade. You are free to modify /config/main.php, which actually you will have to do if you add custom extensions, etc.<P>
@@ -31,7 +31,7 @@ Finally, in order to make Web Store faster, our configuration table xlsws_config
 (The _xls_get_conf() function simply echos back the param, so either way will work.)
 </td></tr>
 
-<tr><td>
+<tr><td style="vertical-align: top">
 All view files are in /protected/views 	</td>
 
 <td>
@@ -40,7 +40,7 @@ In order to implement our new Viewsets concept, we don't actually have a /protec
 Picking a new viewset in Admin Panel recreates this symbolic link
 </td></tr>
 
-<tr><td>
+<tr><td style="vertical-align: top">
 Extensions are placed in /protected/extensions 	
 </td><td>
 Web Store has a second folder /custom/extensions and the main.php is designed to look in both folders. The custom folder can be referenced with the shortcut "custom" in Yii dot-notation pathing ([[http://www.yiiframework.com/doc/guide/1.1/en/basics.namespace]]) . So just like application.extensions.bootstrap is a dot-notation pointing to /core/application/extensions/bootstrap, you could also place the bootstrap in the custom folder and reference it as custom.bootstrap<P>

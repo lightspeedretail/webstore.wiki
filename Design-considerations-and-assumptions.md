@@ -31,7 +31,7 @@ Customers can enable displaying the original and sale price with the original pr
 
 As a designer, you can place the Menu in many locations, such as on the left in a multi-column setup or as a products dropdown like it appears in the Brooklyn default template.
 
-Yii uses [[CMenu|http://www.yiiframework.com/doc/api/1.1/CMenu]]CMenu for this and there is a built-in function to get the Category Tree. In its simplest form, you can output a menu of categories as:
+Yii uses [[CMenu|http://www.yiiframework.com/doc/api/1.1/CMenu]] for this and there is a built-in function to get the Category Tree. In its simplest form, you can output a menu of categories as:
 
 	$this->widget('zii.widgets.CMenu',array(
 			'id'=>'menu',

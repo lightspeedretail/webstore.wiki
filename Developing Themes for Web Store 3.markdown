@@ -60,29 +60,7 @@ Any modifications to themes should not break this functionality, and your templa
 
 Because Twitter Bootstrap is always installed, you can use anything available in the package. There is also default css loaded by Web Store that we have used for buttons in lieu of Twitter Bootstrap buttons. You are free to use either.
 
-The Brooklyn 2.5 template used a collapsable css called skeleton.css from http://www.getskeleton.com for its layout. Although the new theme was converted to Bootstrap, Web Store still ships with the skeleton.css file if you wish to use it as an alternative.
 
 ##The config.xml
-Each theme folder should contain a file called config.xml which is read by Web Store Admin Panel to display titles and options for the theme. As an example, here is the contents of the Brooklyn theme config.xml:
 
-	<config>
-	    <viewset>cities</viewset>
-	    <name>Brooklyn</name>
-	    <thumbnail>http://staging.4004.lightspeedwebstore.com/themes/brooklyn-thumbnail.png</thumbnail>
-	    <version>2.0.0</version>
-	    <description>Our default template, suitable for any type of business.</description>
-	    <credit>Designed by LightSpeed</credit>
-	    <subthemes>
-	        <subtheme>
-	            <name>Light</name>
-	            <css>light</css>
-	        </subtheme>
-	        <subtheme>
-	            <name>Dark</name>
-	            <css>dark</css>
-	        </subtheme>
-	    <subthemes>
-	</config>
-
-As you can see, the config.xml defines what viewset this theme belongs to, it's display name, it's version number (so automated updates can work properly), a description to display in the gallery, design credit, and the options for colors. Each color is loaded as a supplementary css file in addition to the style.css file for the template.
-
+Each theme folder should contain a file called config.xml which is read by Web Store Admin Panel to display titles and options for the theme. We have a complete file describing how this file is created at [[Creating customizable options for a theme|https://github.com/lightspeedretail/webstore/wiki/Creating-customizable-options-for-a-Theme]]

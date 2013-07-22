@@ -8,7 +8,7 @@ If you have not already, you should view the options under Admin Panel under Con
 
 #### The Home Page
 
-You cannot assume that your beautiful landing page (such as site/index.php) will be used by 100% of the customers. The customer can change the site to use the product grid, or any of their custom pages as the default home page. Of course a great presentation page is possible, just as long as you aren't incorporating a feature that assumes all customers will see it.
+You cannot assume that your custom landing page (such as site/index.php) will be used by 100% of the customers. The customer can change the site to use the product grid, or any of their custom pages as the default home page. Of course a great presentation page is possible, just as long as you aren't incorporating a feature that assumes all customers will see it or will enter the site through it.
 
 #### Product Grid quantities
 
@@ -25,8 +25,58 @@ The user can also set number of products per page which affects the <div> tags t
 
 #### Slashed Prices
 
-Customers can enable displaying the original and sale price with the original price slashed (via &lt;strike&gt;). 	        
-		       
-* The st 
-Products per row and per page for the grid
-* 
+Customers can enable displaying the original and sale price with the original price slashed (via &lt;strike&gt;). The regular and slashed price use the CSS classes product_cell_price and product_cell_price_slash respectively. Make sure you test with some slashed product turned on since this may make the price fields longer than you expect.
+
+#### Products menu
+
+As a designer, you can place the Menu in many locations, such as on the left in a multi-column setup or as a products dropdown like it appears in the Brooklyn default template.
+
+Yii uses [[CMenu|http://www.yiiframework.com/doc/api/1.1/CMenu]]CMenu for this and there is a built-in function to get the Category Tree. In its simplest form, you can output a menu of categories as:
+
+	$this->widget('zii.widgets.CMenu',array(
+			'id'=>'menu',
+			'items'=>Category::GetTree()
+		 ));
+		 
+The customer can also activate displaying Families (aka Brands) on the top or bottom menu (you can test Yii::app()->params['ENABLE_FAMILIES'] where 2=above, 1=below and 0=off for the Product Menu). (It is on the roadmap to provide an integrated function where this will be combined for you, so keep this in mind where you may have to modify the design slightly in the future.)
+
+#### Enable Qty entry
+
+For the products detail page (/views/products/index.php) the customer can enable a Qty entry blank, allowing the shopper to enter a qty amount freeform. When this is turned off, the Add To Cart simply ads a qty of 1 to the cart. When enabled, the Add To Cart (as well as Add To Wish List) will read the value of this field. Make sure your design handles this when enabled.
+
+#### Show Product Code, Show Brand, Show Sharing
+
+For the products detail page (/views/products/index.php) the customer can enable showing the Product Code, as well as the Family (Brand), and Sharing Tools by turning on/off options in Admin Panel. Check the page /views/products/index.php and you can see where tests for these keys are made.
+
+#### Featured Products
+
+Admin Panel contains a feature to designate a specific tag as a Featured Product tag. Products that match this tag will normally display on the product grid (when set as home page) in lieu of the normal product query.
+
+If you wish to pull featured products for your own purposes, such as on a custom site/index.php page or other purpose, you can use the following code snippet
+
+	$objProducts = Product::model()->findAllByAttributes(
+		array('featured'=>'1','web'=>'1','master_model'=>0)
+	);
+	
+This allows you to loop through the featured products (perhaps exiting after the first few since there may be many), and you can grab an image for any since they are objects from the system already.
+	
+	foreach ($objProducts as $objProduct)
+	{
+		$arrImages = $objProduct->Images;
+		if (isset($arrImages[0]))
+			echo CHtml::image(Yii::app()->baseUrl."/images/".$objProduct->Images[0]['image_large'], $objProduct->Images[0]['image_alt']);
+		else echo CHtml::image(Yii::app()->baseUrl."/images/".$objProduct->Images['image_large'], $objProduct->Images['image_alt']);
+
+	}
+	
+	
+#### Header Image
+
+Customers have the ability to upload their own header image. Our current documentation has a max size of 750x100 but this may be smaller for many customers (or slightly larger in some cases).
+
+The header image is normally used for the company name/logo and is part of the wraparound. The display code in the default version is in /site/_header.php and looks like:
+
+	<div id="headerimage">
+		<?php echo CHtml::link(CHtml::image(Yii::app()->baseUrl._xls_get_conf('HEADER_IMAGE')), Yii::app()->baseUrl."/"); ?>
+	</div>
+	

@@ -12,7 +12,7 @@ You cannot assume that your custom landing page (such as site/index.php) will be
 
 #### Product Grid quantities
 
-The customer can change how many products are displayed on the grid. These settings are used to create <div> tags for reach row and also in the view file itself such as in /search/grid.php (used for any output that uses the grid, not just search -- it's a bit of a Web Store quirk). 
+The customer can change how many products are displayed on the grid. These settings are used to create &lt;div&gt; tags for reach row and also in the view file itself such as in /search/grid.php (used for any output that uses the grid, not just search -- it's a bit of a Web Store quirk). 
 
 In this file, note we have code such as...
 
@@ -21,7 +21,7 @@ In this file, note we have code such as...
 
 …which uses the "12 wide" columns of the Twitter Bootsrap and calculates how many columns are to be used for each product cell. (This is also why the dropdown in Admin Panel offers the user the choice of 1,2,3,4 or 6 wide while skipping 5 since 5 doesn't divide into 12 evenly).        
 
-The user can also set number of products per page which affects the <div> tags that are created (to make sure rows are closed properly). In the future this may also be under the shopper's control to dynamically adjust this but we don't have a way to pass this value quite yet. 
+The user can also set number of products per page which affects the &lt;div&gt; tags that are created (to make sure rows are closed properly). In the future this may also be under the shopper's control to dynamically adjust this but we don't have a way to pass this value quite yet. 
 
 #### Slashed Prices
 

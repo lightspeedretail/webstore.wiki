@@ -56,7 +56,7 @@ The other wrapper element files can be found in /views/site since these are glob
 * _header.php
 * _navigation.php
 
-Header and footer are the visible elements on the page (which in-turn call things like the navigation bar). head.php refers to the actual HTML <head> section in the page, where CSS stylesheets are loaded and <meta> information is set. 
+Header and footer are the visible elements on the page (which in-turn call things like the navigation bar). _head.php refers to the actual HTML &lt;head&gt; section in the page, where CSS stylesheets are loaded and <meta> information is set. 
 
 Remember that files that begin with _ are nested files that are called from other files. And as always, only change the files you need to because anything not changed will be removed at the end of your development process and use the Web Store core files instead.
 

@@ -12,7 +12,7 @@ You cannot assume that your custom landing page (such as site/index.php) will be
 
 #### Product Grid quantities
 
-The customer can change how many products are displayed on the grid. These settings are used to create &lt;div&gt; tags for reach row and also in the view file itself such as in /search/grid.php (used for any output that uses the grid, not just search -- it's a bit of a Web Store quirk). 
+The customer can change how many products are displayed on the grid. These settings are used to create &lt;div&gt; tags for each row and also in the view file itself such as in /search/grid.php (used for any output that uses the grid, not just search -- it's a bit of a Web Store quirk). 
 
 In this file, note we have code such as...
 

@@ -95,6 +95,8 @@ The top elements are descriptive of the template. Please note that <strong>views
 
 Version is important as the system will track updates and any changes after release can be versioned and will update through Web Store. 
 
+Thumbnail refers to a .png sample that will exist in your theme folder. Dimensions should be exactly 200x160 px.
+
 
 	<subthemes>
 	        <subtheme>

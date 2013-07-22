@@ -69,7 +69,7 @@ However, collectively all custom pages use a single layout file (/views/custom/i
 
 The Contact Us tab is a special tab because it displays the form for submitting a question. This file is /views/custom/contact.php but it can still contain custom page content which is placed above the actual form.
 
-## Controllers
+## Controllers and their relationship to Views
 
 Each major section of the website corresponds to a controller. This controller is normally visible on the URL of the site (with two exceptions). The views folder structure matches the controller list, making it easier to find which files control what.
 
@@ -85,4 +85,4 @@ The <strong>site</strong> folder we have previously mentioned is the default vie
 
 Finally, the <strong>mail</strong> view folder contains email templates used for receipts and other emails that are sent from the system. Mail doesn't have its own controller (meaning you would never see a URL like http://example.com/mail) but instead these are used at the end of checkout or other events that require an email to be sent.
 
-
+## 

@@ -9,7 +9,7 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[Corresponding Web Store functionality with a Theme|https://github.com/lightspeedretail/webstore/wiki/Corresponding-Web-Store-functionality-with-a-Theme]]
 * [[Developing Themes for Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Developing-Themes-for-Web-Store-3]]
 * [[Creating customizable options for a Theme|https://github.com/lightspeedretail/webstore/wiki/Creating-customizable-options-for-a-Theme]]
-* [[Tips for Professional Theme Developers|https://github.com/lightspeedretail/webstore/wiki/Tips-for-Professional-Theme-Developers]]
+* [[Design Considerations and Assumptions|https://github.com/lightspeedretail/webstore/wiki/Design-Considerations-and-Assumptions]]
 
 ## Programming for Web Store 3
 * [[Differences between stock Yii projects and Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Differences-between-stock-Yii-projects-and-Web-Store-3]]

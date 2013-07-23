@@ -25,7 +25,7 @@ The /css folder under your theme will contain all your stylesheets. Several CSS 
 
 Custom.css is always a great place to put minor CSS changes that are simple overrides of other files. Custom.css is always loaded last, so an element name with a change will take priority here (and this file will be carried along for template upgrades). Copy items from style.css and make changes as you desire in custom.css.
 
-If you are a designer making a theme specifically for one business, you can use custom.css for this (recommended) or modify other files they may be highly specific to your store. If you are a professional designer making a theme to sell, we recommend keeping color options in their own css files separate from the positioning normally contained in style.css. This allows you to offer customers color options through Admin Panel. (See [[Tips for Professional Theme Designers]])
+If you are a designer making a theme specifically for one business, you can use custom.css for this (recommended) or modify other files they may be highly specific to your store. If you are a professional designer making a theme to sell, we recommend keeping color options in their own css files separate from the positioning normally contained in style.css. This allows you to offer customers color options through Admin Panel. (See [[Creating Customizable options for a Theme|https://github.com/lightspeedretail/webstore/wiki/Creating-customizable-options-for-a-Theme]])
 
 ### Turn on debug mode, especially for playing with CSS
 

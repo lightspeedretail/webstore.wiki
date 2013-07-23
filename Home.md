@@ -3,6 +3,7 @@
 NOTE: All QUESTIONS about theme creation and/or customization should be posted to [[the Web Store Customization forum|https://lightspeedsupport.zendesk.com/categories/20099307-Web-Store-Customization]]. Please do not use Github Issues here, they will not be responded to.
 
 * [[Installing Web Store 3|Installing-3]]
+* [[New Features for 3|new-features-3]]
 
 ## Themes for Web Store 3
 * (We recommend reading these in sequence)

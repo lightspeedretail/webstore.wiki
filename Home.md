@@ -10,11 +10,13 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[Developing Themes for Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Developing-Themes-for-Web-Store-3]]
 * [[Creating customizable options for a Theme|https://github.com/lightspeedretail/webstore/wiki/Creating-customizable-options-for-a-Theme]]
 * [[Design Considerations and Assumptions|https://github.com/lightspeedretail/webstore/wiki/Design-Considerations-and-Assumptions]]
+* [[Theme View File Breakdown|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown]]
 
 ## Programming for Web Store 3
 * [[Differences between stock Yii projects and Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Differences-between-stock-Yii-projects-and-Web-Store-3]]
 * [[Reading category tree, using in CMenu, CSiteMap|https://github.com/lightspeedretail/webstore/wiki/Reading-category-tree,-using-in-CMenu,-CSiteMap]]
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
+* [[Reading the Database|]]
 
 ##### Old information
 [[Old Web Store 2 information|https://github.com/lightspeedretail/webstore/wiki/Archived-Information]]

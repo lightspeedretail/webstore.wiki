@@ -1,0 +1,7 @@
+<p>To research proper way to read/write to the database through Yii staring here http://www.yiiframework.com/doc/guide/1.1/en/database.ar#creating-record in their docs. There are actually three different ways and I've used all three at different points since they serve different purposes. You should use model() functions with binding parameters, such as:<br /><br />Cart::model()-&gt;updateAll(array('sort_order'=&gt;null),'category = :cat',array(':cat'=&gt;'shipping'));<br /><br />because Yii filters out for injection attacks, etc, instead of writing SQL directly.</p>
+<p>&nbsp;</p>
+<p>The Cart is a special deal, however. If you want to add, remove or manipulate the shopping cart, the cart is actually a Component which is a middleware layer between you and the tables. You can access the cart at any time by assigning it to a variable like:</p>
+<p>&nbsp;</p>
+<p>$objCart = Yii::app()-&gt;shoppingcart;</p>
+<p>&nbsp;</p>
+<p>And that's it.. now you have the cart and you can use functions found in protected/components/ShoppingCart.php such as addProduct(), clearCart(), updateItemQuantity(), etc. This is what you should do instead of accessing the Cart:: model directly, since that may change. the ShoppingCart component is the standard object that will remain available for you.</p>

@@ -97,6 +97,12 @@ Version is important as the system will track updates and any changes after rele
 
 Thumbnail refers to a .png sample that will exist in your theme folder. Dimensions should be exactly 200x160 px.
 
+For custom designers who are doing a single one-off theme for a customer, you can also add the entry
+
+	<noupdate>true</noupdate>
+
+This will prevent the auto-update mechanism from looking for updates in our Gallery since you will have uploaded the theme separately.
+
 
 	<subthemes>
 	        <subtheme>

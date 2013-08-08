@@ -1,8 +1,8 @@
-To extend an existing controller for Web Store 3, in order to replace existing functionality with your owh, use the following directions.
-
-Please be advised that the underlying controller you are extending can be updated at any time, and may have unexpected results on your site. If you have extended controllers, you may wish to disable Auto Updating under Admin Panel->System->Configuration and then examine code changes on github (each tag is a squished commit of all the changes) to evaluate if you need to make code changes in your custom work.
+To extend an existing controller for Web Store 3, in order to replace existing functionality with your own, use the following directions.
 
 First, create your custom controller file in /custom/controllers using the naming convention XXXXXXController.php for both the filename and the classname inside. If you are extending a controller, you may wish to use the convention My plus the name you are extending, such as MySearchController.php which will be used in this example.
+
+Please be advised that the underlying controller you are extending can be updated at any time, and may have unexpected results on your site. If you have extended controllers, you may wish to disable Auto Updating under Admin Panel->System->Configuration and then examine code changes on Github as releases come out (each tag is a squished commit of all the changes) to evaluate if you need to make code changes in your custom work. This may or may not be an issue depending on exactly what you are programming.
 
 Here is the file for MySearchController.php
 

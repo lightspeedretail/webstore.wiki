@@ -29,11 +29,11 @@ Here is the file for MySearchController.php
 
  
 
-This file is saved as <strong>/custom/controllers/MySampleController.php</strong>
+This file is saved as <strong>/custom/controllers/MySearchController.php</strong>
 
 The import is necessary to reference the original SearchController.php from the core files.
 
-Next, we need to tell Yii that this controller exists, and we do this by modifying our /config/main.php file and adjusting (or enabling) the ControllerMap.
+Next, we need to tell Yii that this controller should be used instead of the default, and we do this by modifying our /config/main.php file and adjusting (or enabling) the ControllerMap.
 
 In /config/main.php locate lines 79-83 and uncomment the lines, and update them to read
 
@@ -43,15 +43,15 @@ In /config/main.php locate lines 79-83 and uncomment the lines, and update them 
 	        ),
 	    ),
 
-This lets the Yii framework substitute the search controller with your custom work, so the url www.example.com/search would use yours instead of the default
+This lets the Yii framework substitute the search controller with your custom work, so the url www.example.com/search would use yours instead of the default.
 
 To test our function, we can use URLs such as
 
-http://www.example.com/search   (this runs the actionIndex function)
+http://www.example.com/search   (this runs the actionIndex() function)
 
-http://www.example.com/search/test (this runs the actionTest function)
+http://www.example.com/search/test (this runs the actionTest() function)
 
-Note in this case that the actionIndex() from your custom function runs instead of the actionIndex() from the orignal controller. In most cases, you would copy the existing function to make your own changes instead of starting from scratch.
+Note in this case that the actionIndex() from your custom function runs instead of the actionIndex() from the original controller. In most cases, you would copy the existing function to make your own changes instead of starting from scratch.
 
 The second example is a new actionTest() function which does not exist in the original. If you are extending a controller to add your own action that adds, not replaces, something in the controller, then you're generally safe from future changes and can leave Auto Update turned on.
 

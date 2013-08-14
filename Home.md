@@ -14,14 +14,17 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[Design Considerations and Assumptions|https://github.com/lightspeedretail/webstore/wiki/Design-Considerations-and-Assumptions]]
 * [[Theme View File Breakdown|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown]]
 
+## Specific Designer Tasks with Web Store Themes
+* [[Creating a Theme Admin Panel]]
+* [[Using a Color Picker within a Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
+
 ## Programming for Web Store 3
 * [[Differences between stock Yii projects and Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Differences-between-stock-Yii-projects-and-Web-Store-3]]
 * [[Reading category tree, using in CMenu, CSiteMap|https://github.com/lightspeedretail/webstore/wiki/Reading-category-tree,-using-in-CMenu,-CSiteMap]]
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 * [[Reading the Database|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]]
 
-## Specific Tasks with Web Store Themes
-* [[Using a Color Picker within a Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
+
 
 ##### Old information
 [[Old Web Store 2 information|https://github.com/lightspeedretail/webstore/wiki/Archived-Information]]

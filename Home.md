@@ -21,7 +21,7 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[Reading the Database|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]]
 
 ## Specific Tasks with Web Store Themes
-* [[Using a Color Picker within a Theme Admin PAnel|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
+* [[Using a Color Picker within a Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
 
 ##### Old information
 [[Old Web Store 2 information|https://github.com/lightspeedretail/webstore/wiki/Archived-Information]]

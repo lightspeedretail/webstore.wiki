@@ -1,3 +1,6 @@
+<h1>NOTE this information is being replaced with a new style CForm definition as of Web Store 3.1 as of Aug 20.</h1>
+
+
 It is possible to set certain options for a Theme, including different color options and photo sizes. These options are in a file called **config.xml** which exists in the folder with your other theme files.
 
 Config.xml contains identifiers such as the name, version number and description of a theme, but also establish default value for various configuration keys.

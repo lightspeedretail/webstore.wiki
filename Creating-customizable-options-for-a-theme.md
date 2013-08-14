@@ -1,4 +1,4 @@
-<h1>NOTE this information is being replaced with a new style CForm definition in Web Store 3.1 as of Aug 20.</h1>
+<h1>NOTE config.xml is being replaced with a new style CForm definition in Web Store 3.1 as of Aug 20.</h1>
 
 
 It is possible to set certain options for a Theme, including different color options and photo sizes. These options are in a file called **config.xml** which exists in the folder with your other theme files.
@@ -151,3 +151,6 @@ Default values can be provided for configuration keys. The <strong>key_name</str
 These key values are retained if a user switches from one theme to another (but these default values will only be used only to establish the configuration the first time). As a user switches back and forth, the system will remember the user's configuration settings.
 
 Most of the keys are for default image dimensions. You can also optionally add <strong> PRODUCTS_PER_ROW</strong> and <strong>PRODUCTS_PER_PAGE</strong> to set defaults for the product grid (though you should always be mindful the customer can set these to different values and your theme design should never absolutely require certain settings).
+
+* Using Google Fonts within a theme
+

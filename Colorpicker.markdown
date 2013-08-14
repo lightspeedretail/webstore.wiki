@@ -2,7 +2,11 @@
 
 (This feature requires at least Web Store 3.1)
 
-Theme designers now have the ability to add a color picker control to a theme admin form and use this value within their theme. Here are the steps to use this new feature:
+Theme designers now have the ability to add a color picker control to a theme admin form and use this value within their theme. 
+
+<img src="http://cdn.lightspeedretail.com/webstore/github/colorpicker.png">
+
+Here are the steps to use this new feature:
 
 1. Using Admin Panel, go to Themes and create a Copy of the Brooklyn template. In our example below, we will refer to this as <strong>brooklyncopy</strong> since this is the folder name that will be created.
 1. Using FTP, access your site files and navigate to the /themes/brooklyncopy folder to view the theme files.

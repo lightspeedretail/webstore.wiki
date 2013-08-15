@@ -2,8 +2,7 @@ To research proper way to read/write to the database through Yii staring at [[ht
 
 The primary way to access the database is through the Yii ORM, which treats records as objects. You can query for a record using the <code>::model()</code> function to do this for any table. Yii provides functions for automatic parameter passing (binding), such as
 
-	Cart::model()->updateAll(array('sort_order'=>null),
-	'category = :cat',array(':cat'=>'shipping'));
+	Cart::model()->updateAll(array('sort_order'=>null),'category = :cat',array(':cat'=>'shipping'));
 
 because Yii filters out for injection attacks, etc, instead of writing SQL directly.
 	

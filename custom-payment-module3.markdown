@@ -460,7 +460,8 @@ This module gets quite complex, because there are many fields from both Checkout
 For example on Line 56, we specify the Relay URL which for Authorize.net is the URL that the success message is submitted to. Note here that we're using a URL including /cart/payment/ followed by the name of our module (authorizenetaim in this case). This means if our store is at <strong>http://store.example.com</strong> our return URL will be <strong>http://store.example.com/cart/payment/authorizenetaim</strong> and their system will submit back a form with the success details. You don't have to worry about the URL structure, you can simply copy/paste this same code to your own module. But what happens when their system accesses that special URL?
 
 In this case, Web Store automatically will process the incoming messages and pass it back to your module (because of the appended name), and instead of looking for run(), it will look for gateway_response_process() and forward anything received from the service.
-Gateway Response
+
+###Gateway Response
 
 The response function evaluates what is being returned. In fact, it also returns an array() very similar to the one we normally get from run() on Advanced Integration modules. Let's look at a sample:
 

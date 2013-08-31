@@ -240,7 +240,7 @@ Moving beyond this, your run() function can certainly pass control to other func
 
 All modules require a configuration panel. At a minimum, there are some Web Store required fields for any module that must exist, even if you do not have any of your own to add. For example, it is possible to restrict a module to a geographic area (i.e. to only allow the WorldPay module to be shown to European customers, for example), and these fields are part of the Admin Panel definition.
 
-Because Web Store is built using the [[http://yiiframework.com|Yii MVC Framework]], we take advantage of this by using a [[CForm|http://www.yiiframework.com/doc/api/1.1/CForm]] definition to control the admin panel page. This results in much less work because you don't have to write any of the logic to display, or save any of the fields. You simply have to define their names and labels, along with any restrictions you require (number only, 40 character limit, etc), and Web Store takes care of the rest.
+Because Web Store is built using the [[MVC Framework| http://yiiframework.com|Yii Framework]], we take advantage of this by using a [[CForm|http://www.yiiframework.com/doc/api/1.1/CForm]] definition to control the admin panel page. This results in much less work because you don't have to write any of the logic to display, or save any of the fields. You simply have to define their names and labels, along with any restrictions you require (number only, 40 character limit, etc), and Web Store takes care of the rest.
 
 The Admin Panel form is a second file which exists in your module directory, and it follows a very specific name. It is the name of your module, with the words AdminForm appended, and it must exist in a subdirectory called models in your module directory. (We realize the words model and module are very close, please don't get confused as you read this.) Admin Panel expects to find this model definition and will not function without it.
 
@@ -361,14 +361,16 @@ The third section is labeling, which controls how each variable is displayed in 
 Finally, we have the form definition itself, which is used to display the form. This function returns an array of the form definition, with each element is in a nested array. Simply copy/paste the definitions to add your own. Each variable name is specified, along with the type (such as text, or dropdown list), along with any additional parameters. Text can have a limit, and dropdowns have the items which appear in the dropdown. This type of form definition in Yii is called Form Builder and you can read additional information at [[http://www.yiiframework.com/doc/guide/1.1/en/form.builder]] including all the form options available to you.
 
 As with any programming, it is simpler to copy an existing file and modify it for your own uses. Look through the other modules in Web Store and find one that's closest to your end result, and begin with a copy of it.
-Simple Integration
 
-NOTE: This section is only necessary for Simple Integation modules. If your module contacts the processor via cURL and processes the response immediately, none of this section applies to you.
+##Simple Integration
+
+<strong>NOTE: This section is only necessary for Simple Integation modules. If your module contacts the processor via cURL and processes the response immediately, none of this section applies to you.</strong>
 
 A Simple Integration module is a module which passes control to a third-party processor, taking the customer away from Web Store. This is most commonly done for security reasons, so that the information is entered securely on another site, when the Web Store has not had an SSL certificate installed. PayPal is the most visible example of this type of workflow, since the customer is redirected to PayPal's site to log in, confirm the transaction, and is then returned to Web Store and shown the final receipt. (In some cases, the customer may close their browser and not return to Web Store after payment, so your module should not count on that event for any critical step.)
 
 Simple Integration modules are good for Web Store owners who do not wish to pay for or install an SSL security certificate, or have merchant processors that require full PCI compliance. However, customers may be confused by being redirected to an unfamiliar site for entering their credit card number, which may result in cart abandonment and hurt sales. These factors should be evaluated when deciding to use a Simple module.
-The Jump Form
+
+###The Jump Form
 
 Simple Integration modules work by building an HTML form, which is used to submit the information to the third party site. The Web Store payment module uses two array values for this, jump_url which is the URL the form will be submitted to, and jump_form which is the HTML definition of the form itself. Additionally, the payment module will require one additional function unique to Simple Integration modules, gateway_response_process() which handles the return processing once the payment has been completed. This has to be a separate function because the processor will generally submit information to a special Return URL, which may be a separate process than the customer checkout. An example of this is PayPal's IPN process, which independently calls your Web Store to mark a transaction as paid. This prevents a customer from "spoofing" a URL in their browser to trick Web Store into erroneously marking an order as complete which could cost the store money.
 

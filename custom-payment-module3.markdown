@@ -7,9 +7,14 @@ This guide will walk you through the process of creating a payment module for th
  
 ###Structure
 
-All payment modules contain a minimum of two files. The first file is the module logic itself. It is a class file which extends the Payment class that already exists in Web Store. This file is responsible for communicating with the payment processor and receiving a response, then passing this response back to Web Store. The class will always have access to the contents of the shopping cart, as well as all the information the user has entered on the checkout form. Any of these elements can be used in the logic of the processor.
+<img src="http://cdn.lightspeedretail.com/webstore/github/paymentfiles.png">
 
-The second file is a form definition, which is used in Admin Panel to allow the customer to configure the module. The form definition contains any variables that are required from the customer, and these variables are also available to the module. Most typically, you will have fields for the merchant account ID and password (or security keys), as well as some fields required by Web Store such as a display name and restrictions. More information is below when we discuss this piece in detail.
+
+All payment modules contain a minimum of two files. The first file is the module logic itself, shown above a "authorizedotnetaim.php". It is a class file which extends the Payment class that already exists in Web Store. This file is responsible for communicating with the payment processor and receiving a response, then passing this response back to Web Store. The class will always have access to the contents of the shopping cart, as well as all the information the user has entered on the checkout form. Any of these elements can be used in the logic of the processor.
+
+The second file is a form definition (above as models/authorizedotnetaimAdminForm.php), which is used in Admin Panel to allow the customer to configure the module. The form definition contains any variables that are required from the customer, and these variables are also available to the module. Most typically, you will have fields for the merchant account ID and password (or security keys), as well as some fields required by Web Store such as a display name and restrictions. More information is below when we discuss this piece in detail.
+
+All of Web Store's core files are in /core/protected/extensions/wspayment and you can use any of these files for reference. <strong>However, your own custom work should be placed in /custom/extensions/payment (create it if it doesn't exist) and never under /core.</strong>
 
 The directory structure of these files is very specific. Your module will need a unique name, which is usually a form of the processor name. For example, if you are building a module for BitCoin, then your name might be bitcoin. This name is used not only for your class definition, but also the directory name and the filename as well. In this case, our class file would be:
 
@@ -36,7 +41,7 @@ The directory structure of these files is very specific. Your module will need a
 
 This file would be named bitcoin.php and would be in a folder called bitcoin in the <strong>/custom/extensions/payment</strong> folder (where all custom payment modules are installed). Don't worry about the specifics just yet, we'll take this line by line below.
 
-PLEASE NOTE: The name of the class, as well as the filename, cannot contain spaces or punctuation, and WE HIGHLY RECOMMEND making your name all lower case. For a processor name such as First National, this would mean a name like <strong>firstnational</strong> would be valid, but FirstNational or first-national would not.
+<strong>PLEASE NOTE:</strong> The name of the class, as well as the filename, cannot contain spaces or punctuation, and WE HIGHLY RECOMMEND making your name all lower case. For a processor name such as First National, this would mean a name like <strong>firstnational</strong> would be valid, but FirstNational or first-national would not.
 
  
 ###Workflow

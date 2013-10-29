@@ -22,3 +22,5 @@ Every theme will have a file that makes up the AdminForm. This file contains you
 
 This file is technically called a <strong>class file</strong>, a definition of how the theme operates. Don't worry if you're not strong with PHP, we can provide assistance and we also have a tool to help generate this file for first-time theme developers. You can always start with an AdminForm that's a copy of another theme (especially the Brooklyn theme), to save time.
 
+
+(draft in progress)

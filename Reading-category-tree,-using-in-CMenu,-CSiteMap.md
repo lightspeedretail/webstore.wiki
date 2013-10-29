@@ -4,7 +4,7 @@ You can use the standard Yii function CMenu http://www.yiiframework.com/doc/api/
 
 $this->widget('zii.widgets.CMenu',array(
   'items'=>Category::GetTree()
-);
+));
 
 CMenu can be used for many functions including left-side menus since it provides the top level output in a list and default CSS classes that can be customized.
 

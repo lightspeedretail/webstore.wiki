@@ -23,6 +23,7 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[Reading category tree, using in CMenu, CSiteMap|https://github.com/lightspeedretail/webstore/wiki/Reading-category-tree,-using-in-CMenu,-CSiteMap]]
 * [[Creating a WebStore 3 payment module|https://github.com/lightspeedretail/webstore/wiki/creating-3-payment-module]]
 * [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
+* [[Creating a Custom Payment Module|https://github.com/lightspeedretail/webstore/wiki/custom-payment-module3]]
 * [[Reading the Database|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]]
 
 

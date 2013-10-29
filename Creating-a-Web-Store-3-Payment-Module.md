@@ -1,5 +1,3 @@
-##Creating a Web Store 3 Payment Module
-
 ###Introduction
 
 This guide will walk you through the process of creating a payment module for the new Web Store 3 system. Payment modules are considered "extensions", Yii-parlance for an add-in structure which the framework can find and use to perform a specific task. Most of the instructions below follow closely with developing any Yii extension, with some specifics to integrate into the payment mechanism that has been developed for Web Store.

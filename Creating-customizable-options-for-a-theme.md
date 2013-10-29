@@ -1,4 +1,4 @@
-<h1>NOTE config.xml is being replaced with a new style CForm definition in Web Store 3.1 as of Aug 20.</h1>
+<h1>NOTE config.xml is being replaced with a new style CForm definition in Web Store 3.1 in November 2013.</h1>
 
 
 It is possible to set certain options for a Theme, including different color options and photo sizes. These options are in a file called **config.xml** which exists in the folder with your other theme files.

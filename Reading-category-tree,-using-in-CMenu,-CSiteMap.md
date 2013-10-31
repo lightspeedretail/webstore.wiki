@@ -9,3 +9,14 @@ $this->widget('zii.widgets.CMenu',array(
 CMenu can be used for many functions including left-side menus since it provides the top level output in a list and default CSS classes that can be customized.
 
 CMenu can also be modified, such as providing other dropdown functionality per http://www.yiiframework.com/wiki/211/creating-a-css3-drop-down-menu-using-cmenu/
+
+###New combined menu
+
+As of Web Store 3.1, there is a new feature which is recommended for use to read the menu, which can be accessed as $this->MenuTree
+
+as in the following example
+
+ $this->widget( 'zii.widgets.CMenu', array(
+				'items' => $this->MenuTree,
+				'id'=>'menutree'
+			));

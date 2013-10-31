@@ -1,6 +1,6 @@
 ###Introduction
 
-To extend a model file, you can use the /custom/models folder and reference the original file. The example below will add a function to the Products.php model file.
+To extend a model file, you can use the /custom/models folder and reference the original file. The example below will change a function in the original Products.php model file.
 
 	<?php
 	namespace Custom;

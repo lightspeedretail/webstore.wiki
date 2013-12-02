@@ -152,4 +152,14 @@ Your theme name can be whatever you want. Many LightSpeed-created themes are cit
 	
 	
 	}
-(draft in progress)
+
+###Using theme panel information
+
+In the Sample File above, notice there are two groups of variables, <b>protected</b> and <b>public</b>. Anything listed as a protected variable is "information" about the theme (not user configurable, but hardcoded into the theme definition) and accessed with the keyword <b>info</b>. Variables marked as public  can be provided as an option to the user, and are accessed with the keyword <b>config</b>.
+
+Protected variables can be accessed in your PHP theme file as Yii::app()->theme->info-> plus your variable name (e.g. Yii::app()->theme->config->name). Public variables are accessed as Yii::app()->theme->config-> (e.g. Yii::app()->theme->config->CHILD_THEME).
+
+Note that public variables may not actually be choices provided to the user in the admin panel (that depends on if it is listed in the form definition in the getAdminForm() section), but it would be always be available via Yii::app()->theme->config.
+
+
+

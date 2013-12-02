@@ -46,8 +46,23 @@ Your theme name can be whatever you want. Many LightSpeed-created themes are cit
 		protected $credit = "Designed by LightSpeed";
 		protected $parent; //Used when a theme is a copy of another theme to control inheritance
 		protected $bootstrap = "bootstrap3";
+		protected $viewset = "cities";
+		protected $cssfiles = "base,style";
 	
-	
+		/*
+		* IMAGE SIZES
+		*/
+		protected $DETAIL_IMAGE_HEIGHT = 256; //Image size used on product detail page
+		protected $DETAIL_IMAGE_WIDTH = 256;
+		protected $LISTING_IMAGE_HEIGHT = 190; //Image size used on grid view
+		protected $LISTING_IMAGE_WIDTH = 190;
+		protected $MINI_IMAGE_HEIGHT = 30; //Image size used in shopping cart
+		protected $MINI_IMAGE_WIDTH = 30;
+		protected $PREVIEW_IMAGE_HEIGHT = 30;
+		protected $PREVIEW_IMAGE_WIDTH = 30;
+		protected $SLIDER_IMAGE_HEIGHT = 90; //Image used on a slider appearing on a custom page
+		protected $SLIDER_IMAGE_WIDTH = 90;
+
 		/*
 		 * Define any keys here that should be available for the theme
 		 * These can be accessed via Yii::app()->theme->config->keyname
@@ -65,19 +80,6 @@ Your theme name can be whatever you want. Many LightSpeed-created themes are cit
 		 *
 		 */
 		public $CHILD_THEME = "light"; //Required, to be backwards compatible with CHILD_THEME key
-	
-		public $CATEGORY_IMAGE_HEIGHT = 180;
-		public $CATEGORY_IMAGE_WIDTH = 180;
-		public $DETAIL_IMAGE_HEIGHT = 256;
-		public $DETAIL_IMAGE_WIDTH = 256;
-		public $LISTING_IMAGE_HEIGHT = 190;
-		public $LISTING_IMAGE_WIDTH = 180;
-		public $MINI_IMAGE_HEIGHT = 30;
-		public $MINI_IMAGE_WIDTH = 30;
-		public $PREVIEW_IMAGE_HEIGHT = 30;
-		public $PREVIEW_IMAGE_WIDTH = 30;
-		public $SLIDER_IMAGE_HEIGHT = 90;
-		public $SLIDER_IMAGE_WIDTH = 90;
 		public $PRODUCTS_PER_PAGE = 12;
 	
 		public $disableGridRowDivs = true;

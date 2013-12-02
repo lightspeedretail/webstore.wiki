@@ -15,7 +15,7 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 * [[Theme View File Breakdown|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown]]
 
 ## Specific Designer Tasks with Web Store Themes
-* [[Creating a Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
+* [[Creating a Web Store 3.1 Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
 * [[Using a Color Picker within a Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
 
 ## Programming for Web Store 3

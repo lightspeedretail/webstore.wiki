@@ -1,4 +1,4 @@
-Theme Designers can incorporate Google Fonts as part of their design easily by including the font names within the AdminForm definition file.
+Theme Designers can incorporate Google Fonts as part of their design easily by including the font names within the AdminForm definition file. (This feature requires minimum Web Store 3.1)
 
 For example, in our sample theme called Seattle, we open /themes/seattle/models/seattleAdminForm.php file and see
 

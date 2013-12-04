@@ -16,6 +16,7 @@ NOTE: All QUESTIONS about theme creation and/or customization should be posted t
 
 ## Specific Designer Tasks with Web Store Themes
 * [[Creating a Web Store 3.1 Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
+* [[Using Google Fonts in a Theme|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]]
 * [[Using a Color Picker within a Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
 
 ## Programming for Web Store 3

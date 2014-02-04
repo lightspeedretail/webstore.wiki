@@ -87,12 +87,13 @@ Next, we map the controller in /config/main.php
 	        ),
 	    ),
 
-This lets the Yii framework find the controller sample and the correct file it references.
+This lets the Yii framework find the custom controller and overrides the /search URL to point to it.
 
 To test our function, we can use URLs such as
 
  
 http://www.example.com/search/custom   (this runs the actionCustom function)
+
 http://www.example.com/search   (this runs the actionIndex function in the ORIGINAL file)
 
 
@@ -111,6 +112,7 @@ If you wish to override one of the actions, such as actionBrowse(), you would si
 would completely override the Browse function /search/browse
 
 However:
+
 	public function actionBrowse()
 	{
 		Yii::log("Running a custom browse", 'error', 'application.'.__CLASS__.".".__FUNCTION__);

@@ -53,7 +53,7 @@ http://www.example.com/sample/test (this runs the actionTest function)
 The instructions are largely the same except that you must extend an existing controller and include the original in your controller file
 
 
-First, create your custom controller file in /custom/controllers using the naming convention XXXXXXController.php for both the filename and the classname inside. Here is the file for SampleController.php
+First, create your custom controller file in /custom/controllers using the naming convention XXXXXXController.php for both the filename and the classname inside. Here is the file for MySearchController.php which we will extend the default SearchController
 
  
 

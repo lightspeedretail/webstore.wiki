@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Design-considerations-and-assumptions]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]]
 ##Viewsets
 
 In order to make current and future customization easier and more orderly, Web Store uses the concept of viewsets. Simply put, a Viewset refers to the complete collection (set) of master view layer files upon which themes are based. There are two viewsets currently available, **cities** and **cities2**.
@@ -16,4 +16,4 @@ Any modifications to themes should not break this functionality, and your templa
 Because Bootstrap is always installed, you can use anything available in the package. There is also default css loaded by Web Store that we have used for buttons in lieu of Bootstrap buttons. You are free to use either.
 
 
-### [[Prev|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Design-considerations-and-assumptions]]
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]]

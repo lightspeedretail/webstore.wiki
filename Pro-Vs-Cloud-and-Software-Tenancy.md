@@ -1,4 +1,4 @@
-[[Next|https://github.com/lightspeedretail/copper/wiki/Getting-Started]] |
+[[Next|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]] |
 
 LightSpeed offers two different point of sale solutions, both of which are now configured to work with Web Store. 
 - LightSpeed Pro (which will be referred to as **Pro** moving forward) is on-premise software i.e. it must be installed on a specific machine(s) and device(s). 
@@ -22,4 +22,4 @@ If your theme uses functionality that requires custom controllers (and/or models
 
 If your theme can combine default functionality with additional javascript and css files (if neccessary) to achieve its look and 'feel' then your theme can be used in any environment. We recommend that you build your theme to meet this standard.
 
-### [[Next|https://github.com/lightspeedretail/copper/wiki/Getting-Started]] |
+### [[Next|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]] |

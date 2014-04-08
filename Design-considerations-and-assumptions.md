@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/Viewsets-and-Bootstrap]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Creating-a-Theme-Admin-Panel]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Viewsets-and-Bootstrap]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
 
 When designing a new theme, it is important to keep in mind what elements are available to you as a designer from the Web Store system. Also, many settings are provided to the end user which may affect your theme display. To prevent making erroneous assumptions, this document will outline features that can be changed so you can plan accordingly.
 
@@ -90,4 +90,4 @@ The header image is normally used for the company name/logo and is part of the w
 </div>
 ```
 
-### [[Previous|https://github.com/lightspeedretail/copper/wiki/Viewsets-and-Bootstrap]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Creating-a-Theme-Admin-Panel]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Viewsets-and-Bootstrap]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]

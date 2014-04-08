@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/Concerning-viewsets]] |
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Concerning-viewsets]] |
 
 ## PHP Settings
 
@@ -8,4 +8,4 @@
   ```
 
 <br/>
-### [[Prev|https://github.com/lightspeedretail/copper/wiki/Concerning-viewsets]] |
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Concerning-viewsets]] |

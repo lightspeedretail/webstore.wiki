@@ -3,27 +3,27 @@ This Wiki will detail how Themes are created for the new Web Store. Themes are v
 
 ##Getting Started
 - [[Pro Vs Cloud and Software Tenancy|]]
-- [[The First Step (copy an existing theme)|https://github.com/lightspeedretail/copper/wiki/Getting-Started]]
-- [[View Layer File Structure|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]]
-- [[View Layer Full File Breakdown|https://github.com/lightspeedretail/copper/wiki/Theme-View-file-breakdown]]
+- [[The First Step (copy an existing theme)|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]]
+- [[View Layer File Structure|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]]
+- [[View Layer Full File Breakdown|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown]]
 - [[Viewsets and Bootstrap|]]
 
 ##The Admin Panel
-- [[User defined configurations|https://github.com/lightspeedretail/copper/wiki/Design-considerations-and-assumptions]]
-- [[Your theme's configuration page|https://github.com/lightspeedretail/copper/wiki/Creating-a-Theme-Admin-Panel]]
+- [[User defined configurations|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]]
+- [[Your theme's configuration page|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
 
 ##The Public Site
 This is specific stuff you need to know that will affect your designs. Content, buttons, links, and other things that must be available and visible to the online shopper broken down in a logical way.
 
 <ul>
-<li>[[Navigation|https://github.com/lightspeedretail/copper/wiki/Navigation]]</li>
-<li>[[Product Grid|https://github.com/lightspeedretail/copper/wiki/Product-Grid]]</li>
-<li>[[Product Detail Page|https://github.com/lightspeedretail/copper/wiki/Product-Detail-Page]]</li>
-<li>[[Cart|https://github.com/lightspeedretail/copper/wiki/Cart]]</li>
-<li>[[Checkout|https://github.com/lightspeedretail/copper/wiki/Checkout]]</li>
-<li>[[Customer Profile Pages|https://github.com/lightspeedretail/copper/wiki/Customer-Profile]]</li>
-<li>[[Wishlists|https://github.com/lightspeedretail/copper/wiki/Wishlists]]</li>
-<li>[[Custom Pages|https://github.com/lightspeedretail/copper/wiki/Custom-Pages]]</li>
+<li>[[Navigation|https://github.com/lightspeedretail/webstore/wiki/Navigation]]</li>
+<li>[[Product Grid|https://github.com/lightspeedretail/webstore/wiki/Product-Grid]]</li>
+<li>[[Product Detail Page|https://github.com/lightspeedretail/webstore/wiki/Product-Detail-Page]]</li>
+<li>[[Cart|https://github.com/lightspeedretail/webstore/wiki/Cart]]</li>
+<li>[[Checkout|https://github.com/lightspeedretail/webstore/wiki/Checkout]]</li>
+<li>[[Customer Profile Pages|https://github.com/lightspeedretail/webstore/wiki/Customer-Profile]]</li>
+<li>[[Wishlists|https://github.com/lightspeedretail/webstore/wiki/Wishlists]]</li>
+<li>[[Custom Pages|https://github.com/lightspeedretail/webstore/wiki/Custom-Pages]]</li>
 </ul>
 
 ##Best practices

@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/Checkout]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Wishlists]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Checkout]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Wishlists]]
 
 The Customer's profile encompasses a bunch of different views.
 - Index
@@ -45,4 +45,4 @@ Create and edit actions display fillable forms made up primarily of _&lt;input&g
 
 <br/>
 
-### [[Prev|https://github.com/lightspeedretail/copper/wiki/Checkout]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Wishlists]]
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Checkout]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Wishlists]]

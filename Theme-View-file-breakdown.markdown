@@ -1,18 +1,9 @@
-<h1>Introduction</h1>
-<p>This article will break down the purpose of each file in the View layer, which can be used as a guide on what files need to be modified for theme development.</p>
-<p>There are a total of 55 file which make up the view layer of Web Store 3. This includes layout files which control the major pieces of how a theme looks, individual files for the different sections of Web Store, and some minor files which serve as includes for other files. A few even only contain javascript code and no actual formatting.</p>
-<p><strong>It bears repeating that in the course of developing a theme, it is not necessary to replace or modify every theme file since the system is set up to revert to the default file when necessary.</strong> Also, theme files listed should never be directly modified under the views folder, but instead copied and modified in your themes folder.</p>
-<h1>Twitter Bootstrap</h1>
-<p>Twitter Bootstrap is used in layout, which should make formatting much easier since a lot of this is taken care of for you. Bootstrap divides the screen into 12 columns, and the width of elements is determined by the use of <strong>class</strong> statements in DIV tags that tell how many columns to use. (for example: &lt;div class="span5"&gt;&lt;/div&gt; would use 5 of the 12 columns.)</p>
-<p>The Responsive mode is already active in Web Store, meaning that the width of each of the individual columns varies depending on screen size, including collapsing on the iPhone. Layout should be thought of in terms of these columns, never hardcoded widths of any element. Writing width=500px is a very bad thing in Web Store.</p>
-<p>It is a requirement of all themes submitted to LightSpeed for our gallery to be responsive and not break this functionality. Your theme must display properly on a desktop, iPad (landscape and portrait) and iPhone. Desktop and iPad should be presentation perfect. With iPhone, each column becomes the width of the screen, leaving the layout in a long single column. While not as perfect as a desktop, the presentation should remain usable.</p>
-<h1>Div id's</h1>
-<p>All elements in the files have name, or use class elements. Some DIVs have id names, when the element only appears once. Many of the divs use class names since they reoccur within looks (such as the product cell on the grid, for example). If you can make a CSS with new formatting while retaining the same id's and class names, this will make development and ongoing maintenance easier.</p>
-<h1>CSS files</h1>
-<p>Every theme will call base.css automatically which is provided by the framework to establish system defaults for fonts and some element formatting like buttons. Your theme CSS is free to override anything. The theme itself generally calls at least three CSS files:&nbsp; style.css, which is the bulk of the theme formatting (but not coloring), and then an additional css file that contains color information. The reason for separation is that you can offer multiple color schemes by having different CSS files, and the user can choose them in Web Store's admin panel. Our default Brooklyn theme does this with a <strong>light</strong> and <strong>dark</strong> theme which call light.css or dark.css respectively. You can create as may of these color css files as you wish to create options for the user.</p>
-<p>Finally, we try to include a file custom.css which is shipped blank in the theme folder. This way an end-user can further tweak something without modifying a shipping file, which makes upgrading the theme easier as updates are pushed out. File conflicts break automatic updating, so encouraging the user to modify a blank file is better than messing with the style.css.</p>
+[[Prev|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Viewsets-and-Bootstrap]]
+
+<p>This article will break down the purpose of each file in the View layer, which can be used to help determine which files need to be modified for theme development. We will go into greater detail with respect to the actual content that is required on specific pages in a later section.</p>
+<p>There are a total of 63 files which make up the view layer of Web Store 3.1. This includes layout files which control the major pieces of how a theme looks, individual files for the different sections of Web Store, and some minor files which serve as includes for other files. A few even only contain javascript code and no actual formatting.</p>
 <h2>/layouts</h2>
-<p>The /layouts folder contains the top level files that are used no matter what section or item is being displayed by web store. Files in this folder include the header, footer, column layouts, Meta tags for the HTML header and some special files for credit card processing (which should not be modified).</p>
+<p>The /layouts folder contains the top level files that are used no matter what section or item is being displayed by web store. Files in this folder include the header, footer, column layouts, meta tags for the HTML header and some special files for credit card processing (which should not be modified).</p>
 <table border="0">
 <tbody>
 <tr>
@@ -37,15 +28,15 @@
 </tr>
 <tr>
 <td valign="top">jumper.php</td>
-<td valign="top">Code only, used by payment processors that redirect to another site. Do not modify or override.</td>
+<td valign="top">Code only, used by payment processors that redirect to another site. <strong>Do not modify or override.</strong></td>
 </tr>
 <tr>
 <td valign="top">plain.php</td>
-<td valign="top">Blank display page, no HTML headers or anything, used in special cases. Do not modify or override.</td>
+<td valign="top">Blank display page, no HTML headers or anything, used in special cases. <strong>Do not modify or override.</strong></td>
 </tr>
 </tbody>
 </table>
-<p>As you can see from this, you only have four files to review. You can also create additional layout files (alternatives to column1 and column2).</p>
+<p>As you can see from this, you only have four files to review. You can also create additional layout files (alternatives to column1 and column2). More on this section [[here|https://github.com/lightspeedretail/copper/wiki/Introduction-to-the-Main-Layout]].</p>
 <h2>/cart</h2>
 <p>The /cart folder contains view files that deal with cart display, cart editing and checkout. All files that begin with an underscore _ character are partial files which are included in other files.</p>
 <table border="0">
@@ -56,15 +47,16 @@
 </tr>
 <tr>
 <td valign="top">index.php</td>
-<td valign="top">Cart editing (i.e. change qty, remove items from cart)</td>
+<td valign="top">Cart editing (i.e. change qty, remove items from cart, etc.)</td>
 </tr>
 <tr>
 <td valign="top">checkout.php</td>
-<td valign="top">The checkout file. This is the largest file in all of Web Store. This is primarily a form file, so it outputs the form fields from the CheckoutForm class. The buttons (such as Apply Promo Code, Calculate Shipping and Submit) contain javascript code so any customizations should be careful to not modify this or it may break functionality. The form layout uses standard Yii commands. Some divs are created hidden and are shown based on functionality (such as the credit card form), shown only when a person chooses certain payment modules.</td>
+<td valign="top">The checkout file. This is the largest file in all of Web Store. This is primarily a form file, so it outputs the form fields from the CheckoutForm class. The buttons (such as Apply Promo Code, Calculate Shipping and Submit) contain javascript code so any customizations should be careful to not modify this or it may break functionality. The form layout uses standard Yii commands. Some divs are created hidden and are shown based on functionality (such as the credit card form), shown only when a person chooses certain payment modules.<p><strong>NOTE: Plans are in place to refactor the checkout process from a single form to a multiple progressive form/page experience.</strong></span>
+</td>
 </tr>
 <tr>
 <td valign="top">jumper.php</td>
-<td valign="top">Outputs form only. Do not modify or override.</td>
+<td valign="top">Outputs form only. <strong>Do not modify or override.</strong></td>
 </tr>
 <tr>
 <td valign="top">receipt.php</td>
@@ -76,7 +68,7 @@
 </tr>
 <tr>
 <td valign="top">_cartjs.php</td>
-<td valign="top">Javascript code only, do not modify or override.</td>
+<td valign="top">Javascript code only, <strong>do not modify or override.</strong></td>
 </tr>
 <tr>
 <td valign="top">_cartaxes.php</td>
@@ -88,7 +80,7 @@
 </tr>
 <tr>
 <td valign="top">_googleconversion.php</td>
-<td valign="top">Code only for Google conversion tracking, do not modify or override</td>
+<td valign="top">Code only for Google conversion tracking, <strong>do not modify or override.</strong></td>
 </tr>
 <tr>
 <td valign="top">_paymentform.php</td>
@@ -211,8 +203,58 @@
 <td><strong>Purpose</strong></td>
 </tr>
 <tr>
-<td valign="top">index.php</td>
-<td valign="top">This is, ironically, a little used page, only displayed if the user sets Web Store to display it to a new visitor instead of the normal product grid. This file should be included in your theme but not modified since it's only there for specific customer customizations.</td>
+<td valign="top">_flashmessages.php</td>
+<td valign="top">Include file for page footer, displays store name, address, hours by default</td>
+</tr>
+<tr>
+<tr>
+<td valign="top">_footer.php</td>
+<td valign="top">Include file for page footer, displays store name, address, hours by default</td>
+</tr>
+<tr>
+<td valign="top">_google.php</td>
+<td valign="top">Code only for google analytics, <strong>do not modify or override</strong></td>
+</tr>
+<tr>
+<td valign="top">_head.php</td>
+<td valign="top">HTML head data, i.e. title, meta tags, etc. Rarely needs modifying since it should call CSS files from your theme automatically.</td>
+</tr>
+<tr>
+<td valign="top">_header.php</td>
+<td valign="top">Header of site. In the brooklyn theme it includes the store banner, login button and language menus (if enabled) that appear on top of each page during navigation.</td>
+</tr>
+<tr>
+<td valign="top">_navigation.php</td>
+<td valign="top">Calls menu widget for product menu, tabs for additional menuing across top</td>
+</tr>
+<tr>
+<tr>
+<td valign="top">_search.php</td>
+<td valign="top">search</td>
+</tr>
+<tr>
+<td valign="top">_sharing_footer.php</td>
+<td valign="top">Code only, for social sharing code that needs to be at bottom of page. <strong>Do not modify or override</strong></td>
+</tr>
+<tr>
+<td valign="top">_sharing_header.php</td>
+<td valign="top">Code only, for social sharing code that needs to be at top of page. <strong>Do not modify or override.</strong></td>
+</tr>
+<tr>
+<td valign="top">_sharing_tools.php</td>
+<td valign="top">Code only, sharing buttons for social networks.</td>
+</tr>
+<tr>
+<td valign="top">_sidecart.php</td>
+<td valign="top">Side shopping cart display, used by column2.php layout file to display shopping cart alongside normal page content.</td>
+</tr>
+<tr>
+<td valign="top">_topcart.php</td>
+<td valign="top">Displays brief information about the cart, meant to be displayed at the top of the page</td>
+</tr>
+<tr>
+<td valign="top">_wishlists.php</td>
+<td valign="top">Hidden by default list that offers the option to search for a wishlist and if a user is logged in, to view the list of wishlists or create a new wishlist</td>
 </tr>
 <tr>
 <td valign="top">category.php</td>
@@ -223,57 +265,28 @@
 <td valign="top">Error 404 page, works in conjunction with /layout file of same name</td>
 </tr>
 <tr>
+<td valign="top">index.php</td>
+<td valign="top">This is, ironically, a little used page, only displayed if the user sets Web Store to display it to a new visitor instead of the normal product grid. This file should be included in your theme but not modified since it's only there for specific customer customizations.</td>
+</tr>
+<tr>
+<td valign="top">login.php</td>
+<td valign="top">Before v3.1, login was performed in a pop-up modal window. Now, login is its own page which allows for it to be better secured.</td>
+<tr>
 <td valign="top">map.php</td>
 <td valign="top">Sitemap, largely widget code to display directory of all pages.</td>
 </tr>
 <tr>
-<td valign="top">_footer.php</td>
-<td valign="top">Include file for page footer, displays store name, address, hours by default</td>
-</tr>
+<td valign="top">offline.php</td>
+<td valign="top">The page that is displayed to customers when the store owner sets the status of the site to Offline in the Admin Panel</td>
 <tr>
-<td valign="top">_google.php</td>
-<td valign="top">Code only for google analytics, do not modify or override</td>
-</tr>
 <tr>
-<td valign="top">_head.php</td>
-<td valign="top">HTML head data, i.e. title, meta tags, etc. Rarely needs modifying since should call CSS files from your theme automatically.</td>
-</tr>
+<td valign="top">redirect.php</td>
+<td valign="top">Hosted stores who do not have their own SSL certificates require redirect to secure versions of certain pages (ex. login, checkout). <strong>Do not modify or override.</strong></td>
 <tr>
-<td valign="top">_header.php</td>
-<td valign="top">Header of site, including store banner, login button and language menus (if enabled) that appear on top of each page during navigation.</td>
-</tr>
-<tr>
-<td valign="top">_login.php</td>
-<td valign="top">Popup dialog box for logging in user, form for username and password</td>
-</tr>
-<tr>
-<td valign="top">_menu.php</td>
-<td valign="top">Calls menu widget for top menu navigation (candidate for deletion, possibly not used)</td>
-</tr>
-<tr>
-<td valign="top">_navigation.php</td>
-<td valign="top">Calls menu widget for product menu, tabs for additional menuing across top</td>
-</tr>
-<tr>
-<td valign="top">_sharing_footer.php</td>
-<td valign="top">Code only, for social sharing code that needs to be at bottom of page. Do not modify or override</td>
-</tr>
-<tr>
-<td valign="top">_sharing_header.php</td>
-<td valign="top">Code only, for social sharing code that needs to be at top of page. Do not modify or override.</td>
-</tr>
-<tr>
-<td valign="top">_sharing_tools.php</td>
-<td valign="top">Code only, sharing buttons for social networks.</td>
-</tr>
-<tr>
-<td valign="top">_sidecart.php</td>
-<td valign="top">Side shopping cart display, used by column2.php layout file to display shopping cart alongside normal page content.</td>
-</tr>
 </tbody>
 </table>
 <h2>/sro</h2>
-<p>The /sro folder contains view files for SROs (Service Repair Orders). Not all webstores use this feature but those who do repairs for electronic equipment will allow customers to review repairs and status online.</p>
+<p>The /sro folder contains view files for SROs (Service Repair Orders). Not all webstores use this feature but those who do repairs for electronic equipment will allow customers to review repairs and their status online.</p>
 <table style="width: 501px; height: 82px;" border="0">
 <tbody>
 <tr>
@@ -332,3 +345,5 @@
 </tr>
 </tbody>
 </table>
+
+### [[Prev|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Viewsets-and-Bootstrap]]

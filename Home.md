@@ -1,32 +1,33 @@
-## LightSpeed Web Store 3 Technical Documentation
-
-NOTE: All QUESTIONS about theme creation and/or customization should be posted to [[the Web Store Customization forum|https://lightspeedsupport.zendesk.com/categories/20099307-Web-Store-Customization]]. Please do not use Github Issues here, they will not be responded to.
-
-* [[Installing Web Store 3|Installing-3]]
-* [[New Features for 3|new-features-3]]
-
-## Themes for Web Store 3
-* (We recommend reading these in sequence)
-* [[I'm new, where do I start?|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]]
-* [[Corresponding Web Store functionality with a Theme|https://github.com/lightspeedretail/webstore/wiki/Corresponding-Web-Store-functionality-with-a-Theme]]
-* [[Developing Themes for Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Developing-Themes-for-Web-Store-3]]
-* [[Creating customizable options for a Theme|https://github.com/lightspeedretail/webstore/wiki/Creating-customizable-options-for-a-Theme]]
-* [[Design Considerations and Assumptions|https://github.com/lightspeedretail/webstore/wiki/Design-Considerations-and-Assumptions]]
-* [[Theme View File Breakdown|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown]]
-
-## Specific Designer Tasks with Web Store Themes
-* [[Creating a Web Store 3.1 Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
-* [[Using Google Fonts in a Theme|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]]
-* [[Using a Color Picker within a Theme Admin Panel|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
-
-## Programming for Web Store 3
-* [[Differences between stock Yii projects and Web Store 3|https://github.com/lightspeedretail/webstore/wiki/Differences-between-stock-Yii-projects-and-Web-Store-3]]
-* [[Reading category tree, using in CMenu, CSiteMap|https://github.com/lightspeedretail/webstore/wiki/Reading-category-tree,-using-in-CMenu,-CSiteMap]]
-* [[Creating a Custom Controller|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
-* [[Creating a Custom Payment Module|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Web-Store-3-Payment-Module]]
-* [[Reading the Database|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]]
+This Wiki will detail how Themes are created for the new Web Store. Themes are variations in color, styling and limited object placement that affect the display of Web Store products and information. (Prior versions of Web Store used the term "templates", but we have switched to using "Themes" both because it is the preferred terminology of the Yii framework that Web Store is built upon, and to differentiate from the old system since the files work differently.)
 
 
+##Getting Started
+- [[Pro Vs Cloud and Software Tenancy|]]
+- [[The First Step (copy an existing theme)|https://github.com/lightspeedretail/copper/wiki/Getting-Started]]
+- [[View Layer File Structure|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]]
+- [[View Layer Full File Breakdown|https://github.com/lightspeedretail/copper/wiki/Theme-View-file-breakdown]]
+- [[Viewsets and Bootstrap|]]
 
-##### Old information
-[[Old Web Store 2 information|https://github.com/lightspeedretail/webstore/wiki/Archived-Information]]
+##The Admin Panel
+- [[User defined configurations|https://github.com/lightspeedretail/copper/wiki/Design-considerations-and-assumptions]]
+- [[Your theme's configuration page|https://github.com/lightspeedretail/copper/wiki/Creating-a-Theme-Admin-Panel]]
+
+##The Public Site
+This is specific stuff you need to know that will affect your designs. Content, buttons, links, and other things that must be available and visible to the online shopper broken down in a logical way.
+
+<ul>
+<li>[[Navigation|https://github.com/lightspeedretail/copper/wiki/Navigation]]</li>
+<li>[[Product Grid|https://github.com/lightspeedretail/copper/wiki/Product-Grid]]</li>
+<li>[[Product Detail Page|https://github.com/lightspeedretail/copper/wiki/Product-Detail-Page]]</li>
+<li>[[Cart|https://github.com/lightspeedretail/copper/wiki/Cart]]</li>
+<li>[[Checkout|https://github.com/lightspeedretail/copper/wiki/Checkout]]</li>
+<li>[[Customer Profile Pages|https://github.com/lightspeedretail/copper/wiki/Customer-Profile]]</li>
+<li>[[Wishlists|https://github.com/lightspeedretail/copper/wiki/Wishlists]]</li>
+<li>[[Custom Pages|https://github.com/lightspeedretail/copper/wiki/Custom-Pages]]</li>
+</ul>
+
+##Best practices
+- [[The difference between Themes and View Layer files|]].
+- [[Concerning viewsets|]]
+- [[Other General Recommendations|]]
+

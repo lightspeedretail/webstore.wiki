@@ -1,4 +1,4 @@
-[[Previous|https://github.com/lightspeedretail/copper/wiki/Getting-Started]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Theme-View-file-breakdown]]
+[[Previous|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown]]
 
 Web Store is built on the [Yii framework](http://www.yiiframework.com), an MVC framework for PHP. In MVC parlance, a Controller can be thought of as a major section of Web Store. For example, we have a Product controller which is responsible for all the product detail pages. We have a Custom Page controller which is responsible for all custom pages. The Cart controller is responsible for both cart display and editing, and the entire checkout process. There's even a Site controller which handles functions that are global no matter where you are in Web Store, such as the menuing, login button, headers and footers.
 
@@ -22,4 +22,4 @@ Within each folder, you will see regular files and some that begin with an under
 
 We recommend that you follow a similar naming structure for any other files you create.
 
-### [[Previous|https://github.com/lightspeedretail/copper/wiki/Understanding-the-File-Structure]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Theme-View-file-breakdown]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Understanding-the-File-Structure]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown]]

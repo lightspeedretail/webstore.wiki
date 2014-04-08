@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/Customer-Profile]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Custom-Pages]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Customer-Profile]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Custom-Pages]]
 
 ### /wishlist/index.php
 When viewing the list of wishlists, the name, description and number of items in the wishlist are all visible.
@@ -15,8 +15,8 @@ Viewing an individual wishlist should show all items in the wishlist and have a 
 
 Note that included in this view is the Share url that users can copy and paste into an email they manually create to share with others. They also have the option of simply clicking on the Share button which will automatically append the link in the body of the email.
 
-[[More information on files in this folder|https://github.com/lightspeedretail/copper/wiki/Theme-View-file-breakdown#wiki-wishlist]]
+[[More information on files in this folder|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown#wiki-wishlist]]
 
 <br/>
 
-### [[Prev|https://github.com/lightspeedretail/copper/wiki/Customer-Profile]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Custom-Pages]]
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Customer-Profile]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Custom-Pages]]

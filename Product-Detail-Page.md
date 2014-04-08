@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/Product-Grid]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Cart]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Product-Grid]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Cart]]
 
 ### /product/index.php
 
@@ -39,9 +39,9 @@ Your theme must be able to handle display of all of these elements on all device
 - Short Description
 - Quantity Entry 
 
-Hence, in your testing the display must be able to show the elements that have been activated and adjust to suit depending on the viewing device being used. See [[User Defined Configurations|https://github.com/lightspeedretail/copper/wiki/Design-considerations-and-assumptions]] for information concerning settings in the Admin Panel.
+Hence, in your testing the display must be able to show the elements that have been activated and adjust to suit depending on the viewing device being used. See [[User Defined Configurations|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] for information concerning settings in the Admin Panel.
 
 
 
-### [[Previous|https://github.com/lightspeedretail/copper/wiki/Product-Grid]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Cart]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Product-Grid]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Cart]]
 

@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Viewsets-and-Bootstrap]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Viewsets-and-Bootstrap]]
 
 <p>This article will break down the purpose of each file in the View layer, which can be used to help determine which files need to be modified for theme development. We will go into greater detail with respect to the actual content that is required on specific pages in a later section.</p>
 <p>There are a total of 63 files which make up the view layer of Web Store 3.1. This includes layout files which control the major pieces of how a theme looks, individual files for the different sections of Web Store, and some minor files which serve as includes for other files. A few even only contain javascript code and no actual formatting.</p>
@@ -36,7 +36,7 @@
 </tr>
 </tbody>
 </table>
-<p>As you can see from this, you only have four files to review. You can also create additional layout files (alternatives to column1 and column2). More on this section [[here|https://github.com/lightspeedretail/copper/wiki/Introduction-to-the-Main-Layout]].</p>
+<p>As you can see from this, you only have four files to review. You can also create additional layout files (alternatives to column1 and column2). More on this section [[here|https://github.com/lightspeedretail/webstore/wiki/Introduction-to-the-Main-Layout]].</p>
 <h2>/cart</h2>
 <p>The /cart folder contains view files that deal with cart display, cart editing and checkout. All files that begin with an underscore _ character are partial files which are included in other files.</p>
 <table border="0">
@@ -346,4 +346,4 @@
 </tbody>
 </table>
 
-### [[Prev|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Viewsets-and-Bootstrap]]
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Viewsets-and-Bootstrap]]

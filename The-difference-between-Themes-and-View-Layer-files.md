@@ -1,4 +1,4 @@
-[[Previous|https://github.com/lightspeedretail/copper/wiki/Custom-Pages]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Concerning-viewsets]]
+[[Previous|https://github.com/lightspeedretail/webstore/wiki/Custom-Pages]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Concerning-viewsets]]
 
 It is important to note that when you customize Web Store, you should not touch any of the View Layer files directly (located under /core/protected/views). In fact, on hosted systems, these files are marked as read-only to prevent changes from the outside. Instead, we have Themes, which override the view layers in places where we wish to customize the layout.
 
@@ -16,4 +16,4 @@ You should never end up creating a theme that replaces 100% of the files because
 It is also possible to override the layout files in the same way. Just as you duplicate the folder structure for the view files themselves, you can create /themes/brooklyn-modified/views/layouts and place a file such as main.php to override that particular file. As with the other view files, you should only override what is absolutely necessary to do your customizations.
 
 <br/>
-### [[Previous|https://github.com/lightspeedretail/copper/wiki/Custom-Pages]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Concerning-viewsets]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Custom-Pages]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Concerning-viewsets]]

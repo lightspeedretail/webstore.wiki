@@ -25,5 +25,5 @@ This should disable caching.
 
 If you are still not seeing CSS changes, two additional steps you can perform are to clear the sub-folders under /assets (don't delete the /assets folder itself), and to clear your browser cache and restart your browser.
 
-### [[Previous|https://github.com/lightspeedretail/copper/wiki/Pro-Vs-Cloud-and-Software-Tenancy]] | [[Next|https://github.com/lightspeedretail/copper/wiki/View-Layer-Files]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Pro-Vs-Cloud-and-Software-Tenancy]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]]
 

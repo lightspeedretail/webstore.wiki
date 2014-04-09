@@ -85,8 +85,7 @@ Customers have the ability to upload their own header image. Our current documen
 The header image is normally used for the company name/logo and is part of the wraparound. The display code in the default version is in /site/_header.php and looks like:
 ```php
 <div id="headerimage">
-	<?php echo CHtml::link(CHtml::image(Yii::app()->baseUrl._xls_get_conf('HEADER_IMAGE')),
-                                        Yii::app()->baseUrl."/"); ?>
+	<?php echo CHtml::link(CHtml::image($this->pageHeaderImage),$this->createUrl("site/index")); ?>
 </div>
 ```
 

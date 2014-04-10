@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/Product-Detail-Page]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Checkout]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Product-Detail-Page]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Checkout]]
 
 ###/cart/index.php
 
@@ -21,6 +21,6 @@
 
 - **_cartitems** is rendered on the checkout page as well.
 
-> You will notice there is no button to take the user to the Checkout page. This is because in the brooklyn theme that this screenshot was taken from, the Checkout button is in the second column display (see [[layouts|https://github.com/lightspeedretail/copper/wiki/Theme-View-file-breakdown#wiki-layouts]]). Depending on how you choose to layout your site, you may want to include a checkout button here.
+> You will notice there is no button to take the user to the Checkout page. This is because in the brooklyn theme that this screenshot was taken from, the Checkout button is in the second column display (see [[layouts|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown#wiki-layouts]]). Depending on how you choose to layout your site, you may want to include a checkout button here.
 
-### [[Previous|https://github.com/lightspeedretail/copper/wiki/Product-Detail-Page]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Checkout]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Product-Detail-Page]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Checkout]]

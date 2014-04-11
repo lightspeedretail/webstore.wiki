@@ -57,4 +57,4 @@ Open the file <strong>/themes/brooklyncopy/views/site/_head.php</strong>
 	
 Save the file. This should now be fully operational. Change to a color within the theme admin panel, Save, and then refresh the public home page to see the color change.
 
-## [[Next|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]] | [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
+### [[Next|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]] | [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]

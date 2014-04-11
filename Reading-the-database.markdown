@@ -1,8 +1,8 @@
 [[Prev|https://github.com/lightspeedretail/webstore/wiki/Other-General-Recommendations]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 
-To research proper way to read/write to the database through Yii staring at [[http://www.yiiframework.com/doc/guide/1.1/en/database.ar#creating-record]] in their docs. There are actually three different ways and they each serve different purposes. 
+To research the proper way to read/write to the database through Yii, you can start with [[Creating Records|http://www.yiiframework.com/doc/guide/1.1/en/database.ar#creating-record]] in their docs. There are actually three different ways and they each serve different purposes. 
 
-The primary way to access the database is through the Yii ORM, which treats records as objects. You can query for a record using the <code>::model()</code> function to do this for any table. Yii provides functions for automatic parameter passing (binding), such as
+The primary way to access the database is through the Yii ORM (Object-Relational Mapping), which treats records as objects. You can query for a record using the <code>::model()</code> function to do this for any table. Yii provides functions for automatic parameter passing (binding), such as
 ```php
 Cart::model()->updateAll(array('sort_order'=>null),'category = :cat',array(':cat'=>'shipping'));
 ```

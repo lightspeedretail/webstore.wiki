@@ -184,4 +184,4 @@ Yii::app()->theme->config->CHILD_THEME
 
 Note that public variables may not actually be choices provided to the user in the admin panel (that depends on if it is listed in the form definition in the getAdminForm() section), but it would be always be available via Yii::app()->theme->config.
 
-### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]]
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]]

@@ -26,7 +26,7 @@ This file is saved as <strong>/custom/controllers/SampleController.php</strong>
 
 Next, we need to tell Yii that this controller exists, and we do this by modifying our /config/main.php file and adjusting (or enabling) the ControllerMap.
 
-In /config/main.php locate lines 79-83 and uncomment the lines, and update them to read
+In /config/main.php locate the first line listed below (around line 72), uncomment the 'group' of lines, and then update them to read the following,
 ```php
 'controllerMap'=>array(
     'sample'=>array(

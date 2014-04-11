@@ -1,3 +1,5 @@
+[[Next|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]] | [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
+
 ## Adding a Color picker to a Theme admin form
 
 (This feature requires at least Web Store 3.1)
@@ -54,3 +56,5 @@ Open the file <strong>/themes/brooklyncopy/views/site/_head.php</strong>
 	</code>
 	
 Save the file. This should now be fully operational. Change to a color within the theme admin panel, Save, and then refresh the public home page to see the color change.
+
+## [[Next|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]] | [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]

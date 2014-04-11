@@ -37,7 +37,6 @@ This is specific stuff you need to know that will affect your designs. Content, 
 ##Advanced Customizations
 - [[Reading the database|]]
 - [[Creating a custom controller|]]
-- [[Creating a custom Payment or Shipping module|https://github.com/lightspeedretail/webstore/wiki/Custom-Payment-or-Shipping-module]]
 - [[Extending a Model|https://github.com/lightspeedretail/webstore/wiki/Customizing-%28extending%29-a-Web-Store-model-file]]
 
 

@@ -38,7 +38,7 @@ These are then available in your CSS. You don’t have to add any manual code to
 
 To use the fonts in your CSS, simply use the name as you would any system font.
 ```css
-body { font-family:Tangerine; }
+body { font-family: Tangerine; }
 ```
 
 ### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]]

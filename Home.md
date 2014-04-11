@@ -11,7 +11,7 @@ This Wiki will detail how Themes are created for the new Web Store. Themes are v
 ##The Admin Panel
 - [[User defined configurations|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]]
 - [[Your theme's configuration page|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
-- [[Adding a Colorpicker|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
+- [[Adding a Colorpicker|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]]
 - [[Using Google Fonts|]]
 
 

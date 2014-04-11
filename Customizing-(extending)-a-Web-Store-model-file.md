@@ -1,4 +1,4 @@
-###Introduction
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]] | 
 
 To extend a model file, you can use the /custom/models folder and reference the original file. The example below will change a function in the original Products.php model file.
 
@@ -29,3 +29,5 @@ To extend a model file, you can use the /custom/models folder and reference the 
 In the above example, we have overridden the getTitle() function (called from a view file for products when displaying $model->Title), and added additional functionality.
 
 All changes to model files should be done in this way to avoid modifying anything under /core.
+
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]] |

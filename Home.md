@@ -11,6 +11,10 @@ This Wiki will detail how Themes are created for the new Web Store. Themes are v
 ##The Admin Panel
 - [[User defined configurations|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]]
 - [[Your theme's configuration page|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
+- [[Adding customizable options|https://github.com/lightspeedretail/webstore/wiki/Creating-customizable-options-for-a-theme]]
+- [[Adding a Colorpicker|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
+- [[Using Google Fonts|]]
+
 
 ##The Public Site
 This is specific stuff you need to know that will affect your designs. Content, buttons, links, and other things that must be available and visible to the online shopper broken down in a logical way.
@@ -30,4 +34,11 @@ This is specific stuff you need to know that will affect your designs. Content, 
 - [[The difference between Themes and View Layer files|]].
 - [[Concerning viewsets|]]
 - [[Other General Recommendations|]]
+
+##Advanced Customizations
+- [[Reading the database|]]
+- [[Creating a custom controller|]]
+- [[Creating a custom Payment or Shipping module|https://github.com/lightspeedretail/webstore/wiki/Custom-Payment-or-Shipping-module]]
+- [[Extending a Model|https://github.com/lightspeedretail/webstore/wiki/Customizing-%28extending%29-a-Web-Store-model-file]]
+
 

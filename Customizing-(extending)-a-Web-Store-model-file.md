@@ -9,7 +9,7 @@ use Yii;
 	
 require_once(dirname(__FILE__).DIRECTORY_SEPARATOR.'../../core/protected/models/Product.php');
 	
-class Product extends \Product
+class MyProduct extends Product
 {
 
     /**

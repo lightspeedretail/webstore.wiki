@@ -12,6 +12,7 @@ class seattleAdminForm extends ThemeForm
 	 *
 	 * for example: echo Yii::app()->theme->info->version
 	 */
+
 	protected $name = "Seattle";
 	protected $thumbnail = "seattle.png";
 	protected $version = 3;

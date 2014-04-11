@@ -1,3 +1,5 @@
+[[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]] | [[Prev|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
+
 Theme Designers can incorporate Google Fonts as part of their design easily by including the font names within the AdminForm definition file. (This feature requires minimum Web Store 3.1)
 
 For example, if we have a theme called Seattle, we open /themes/seattle/models/seattleAdminForm.php file and see
@@ -38,3 +40,5 @@ To use the fonts in your CSS, simply use the name as you would any system font.
 ```css
 body {font-family:Tangerine;}
 ```
+
+### [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]] | [[Prev|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]

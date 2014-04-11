@@ -28,7 +28,8 @@ class Product extends \Product
     }
 
 }
-	
+```
+
 In the above example, we have overridden the <code>getTitle()</code> function (called from a view file for products when displaying <code>$model->Title</code>), and added additional functionality.
 
 All changes to model files should be done in this way to avoid modifying anything under /core.

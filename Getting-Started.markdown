@@ -1,6 +1,6 @@
-### Let's go!
-
 [[Prev|https://github.com/lightspeedretail/webstore/wiki/Pro-Vs-Cloud-and-Software-Tenancy]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Corresponding-Web-Store-functionality-with-a-Theme]]
+
+### Let's go!
 
 First you need to copy an existing theme. Doing this will give you all the files you need to start your customizations.
 

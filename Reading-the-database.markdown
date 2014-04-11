@@ -1,13 +1,17 @@
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Other-General-Recommendations]] | [[Next|]]
+
 To research proper way to read/write to the database through Yii staring at [[http://www.yiiframework.com/doc/guide/1.1/en/database.ar#creating-record]] in their docs. There are actually three different ways and they each serve different purposes. 
 
 The primary way to access the database is through the Yii ORM, which treats records as objects. You can query for a record using the <code>::model()</code> function to do this for any table. Yii provides functions for automatic parameter passing (binding), such as
-
-	Cart::model()->updateAll(array('sort_order'=>null),'category = :cat',array(':cat'=>'shipping'));
-
+```php
+Cart::model()->updateAll(array('sort_order'=>null),'category = :cat',array(':cat'=>'shipping'));
+```
 because Yii filters out for injection attacks, etc, instead of writing SQL directly.
 	
 The Cart is a special case, however. If you want to add, remove or manipulate the shopping cart, the cart is actually a Component which is a middleware layer between you and the tables. You can access the cart at any time by assigning it to a variable like:
-
-	$objCart = Yii::app()->shoppingcart;
-
+```php
+$objCart = Yii::app()->shoppingcart;
+```
 And that's it.. now you have the cart and you can use functions found in protected/components/ShoppingCart.php such as <code>addProduct()</code>, <code>clearCart()</code>, <code>updateItemQuantity()</code>, etc. This is what you should do instead of accessing the <code>Cart:: model()</code> directly, since that may change. the ShoppingCart component is the standard object that will remain available for you.
+
+###[[Prev|https://github.com/lightspeedretail/webstore/wiki/Other-General-Recommendations]] | [[Next|]]

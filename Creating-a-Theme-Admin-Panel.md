@@ -1,4 +1,4 @@
-[[Previous|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]]
 
 As of Web Store 3.1, individual themes can have their own admin panel page. This allows theme designers to offer choices within Admin Panel that can affect layout, coloring, or other features. This guide will walk you through the process of creating a theme panel.
 

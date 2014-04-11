@@ -1,7 +1,5 @@
 [[Next|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]] | [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]
 
-## Adding a Color picker to a Theme admin form
-
 (This feature requires at least Web Store 3.1)
 
 Theme designers now have the ability to add a color picker control to a theme admin form and use this value within their theme. 

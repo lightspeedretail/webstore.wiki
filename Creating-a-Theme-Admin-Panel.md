@@ -1,4 +1,4 @@
-[[Previous|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]]
+[[Previous|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]
 
 As of Web Store 3.1, individual themes can have their own admin panel page. This allows theme designers to offer choices within Admin Panel that can affect layout, coloring, or other features. This guide will walk you through the process of creating a theme panel.
 
@@ -184,4 +184,4 @@ Yii::app()->theme->config->CHILD_THEME
 
 Note that public variables may not actually be choices provided to the user in the admin panel (that depends on if it is listed in the form definition in the getAdminForm() section), but it would be always be available via Yii::app()->theme->config.
 
-### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Design-considerations-and-assumptions]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]]

@@ -35,9 +35,9 @@ Either of these methods will work
 	
 1. Add the actual field to the <strong>getAdminForm()</strong> function, add a section in the <strong>elements</strong> section that reads:
 ```php
-'backgroundColor'=>array(<br>
-		&nbsp;&nbsp;&nbsp;&nbsp;'type'=>'ext.SMiniColors.SActiveColorPicker',<br>
-		&nbsp;&nbsp;), 
+'backgroundColor' => array(
+         'type' => 'ext.SMiniColors.SActiveColorPicker',
+), 
 ```
 
 This extension has been added as of 3.1.
@@ -50,12 +50,11 @@ To use this value in the Theme, edit the file, we can modify the _head file to a
 Open the file <strong>/themes/brooklyncopy/views/site/_head.php</strong>
 
 1. Below the other CSS lines, but above <code>&lt;/head&gt;</code> insert the lines
-
-	<code>&lt;style type="text/css"&gt;<br>
-	&nbsp;&nbsp;&nbsp;&nbsp;body {background-color:<?= Yii::app()->theme->config->backgroundColor;?>;}<br>
-	&lt;/style&gt;
-	</code>
-	
+```html
+<style type="text/css">
+    body { background-color:<?= Yii::app()->theme->config->backgroundColor; ?>; }
+</style>
+```	
 Save the file. This should now be fully operational. Change to a color within the theme admin panel, Save, and then refresh the public home page to see the color change.
 
 ### [[Next|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]] | [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]]

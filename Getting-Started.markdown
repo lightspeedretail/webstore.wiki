@@ -1,5 +1,7 @@
 ### Let's go!
 
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Pro-Vs-Cloud-and-Software-Tenancy]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Corresponding-Web-Store-functionality-with-a-Theme]]
+
 First you need to copy an existing theme. Doing this will give you all the files you need to start your customizations.
 
 Follow these steps:
@@ -25,5 +27,5 @@ This should disable caching.
 
 If you are still not seeing CSS changes, two additional steps you can perform are to clear the sub-folders under /assets (don't delete the /assets folder itself), and to clear your browser cache and restart your browser.
 
-### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Pro-Vs-Cloud-and-Software-Tenancy]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]]
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Pro-Vs-Cloud-and-Software-Tenancy]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Corresponding-Web-Store-functionality-with-a-Theme]]
 

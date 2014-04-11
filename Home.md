@@ -4,6 +4,7 @@ This Wiki will detail how Themes are created for the new Web Store. Themes are v
 ##Getting Started
 - [[Pro Vs Cloud and Software Tenancy|]]
 - [[The First Step (copy an existing theme)|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]]
+- [[Corresponding functionality with a theme|https://github.com/lightspeedretail/webstore/wiki/Corresponding-Web-Store-functionality-with-a-Theme]]
 - [[View Layer File Structure|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]]
 - [[View Layer Full File Breakdown|https://github.com/lightspeedretail/webstore/wiki/Theme-View-file-breakdown]]
 - [[Viewsets and Bootstrap|]]

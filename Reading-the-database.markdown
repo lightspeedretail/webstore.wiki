@@ -8,10 +8,10 @@ Cart::model()->updateAll(array('sort_order'=>null),'category = :cat',array(':cat
 ```
 because Yii filters out for injection attacks, etc, instead of writing SQL directly.
 	
-The Cart is a special case, however. If you want to add, remove or manipulate the shopping cart, the cart is actually a Component which is a middleware layer between you and the tables. You can access the cart at any time by assigning it to a variable like:
+The Cart is a special case, however. It is actually a Component, that is a middleware layer between you and the tables. If you want to add to, remove or manipulate the shopping cart, you must access it by assigning it to a variable like this:
 ```php
 $objCart = Yii::app()->shoppingcart;
 ```
-And that's it.. now you have the cart and you can use functions found in protected/components/ShoppingCart.php such as <code>addProduct()</code>, <code>clearCart()</code>, <code>updateItemQuantity()</code>, etc. This is what you should do instead of accessing the <code>Cart:: model()</code> directly, since that may change. the ShoppingCart component is the standard object that will remain available for you.
+And that's it. Now you have the cart and you can use functions found in protected/components/ShoppingCart.php such as <code>addProduct()</code>, <code>clearCart()</code>, <code>updateItemQuantity()</code>, etc. This is what you should do instead of accessing the <code>Cart:: model()</code> directly, since that may change. the ShoppingCart component is the standard object that will remain available for you.
 
 ###[[Prev|https://github.com/lightspeedretail/webstore/wiki/Other-General-Recommendations]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]

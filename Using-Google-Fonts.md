@@ -41,4 +41,4 @@ To use the fonts in your CSS, simply use the name as you would any system font.
 body { font-family: Tangerine; }
 ```
 
-### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]]

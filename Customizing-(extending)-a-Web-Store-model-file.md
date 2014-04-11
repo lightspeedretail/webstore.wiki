@@ -22,9 +22,9 @@ class Product extends \Product
     public function getTitle()
     {
         if(_xls_get_conf('LANG_MENU',0))
-	    return _xls_parse_language($this->title);
-	else
-	    return $this->title;
+            return _xls_parse_language($this->title);
+        else
+            return $this->title;
     }
 
 }

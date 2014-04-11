@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/webstore/wiki/Other-General-Recommendations]] | [[Next|]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Other-General-Recommendations]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]
 
 To research proper way to read/write to the database through Yii staring at [[http://www.yiiframework.com/doc/guide/1.1/en/database.ar#creating-record]] in their docs. There are actually three different ways and they each serve different purposes. 
 
@@ -14,4 +14,4 @@ $objCart = Yii::app()->shoppingcart;
 ```
 And that's it.. now you have the cart and you can use functions found in protected/components/ShoppingCart.php such as <code>addProduct()</code>, <code>clearCart()</code>, <code>updateItemQuantity()</code>, etc. This is what you should do instead of accessing the <code>Cart:: model()</code> directly, since that may change. the ShoppingCart component is the standard object that will remain available for you.
 
-###[[Prev|https://github.com/lightspeedretail/webstore/wiki/Other-General-Recommendations]] | [[Next|]]
+###[[Prev|https://github.com/lightspeedretail/webstore/wiki/Other-General-Recommendations]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]]

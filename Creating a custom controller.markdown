@@ -5,22 +5,21 @@ To create a standalone custom controller for Web Store 3, use the following dire
 
 First, create your custom controller file in /custom/controllers using the naming convention XXXXXXController.php for both the filename and the classname inside. Here is the file for SampleController.php
 ```php
-	<?php
+<?php
+
+class SampleController extends Controller
+{
+    public function actionIndex()
+    {
+        echo "this is the default index function";
+    }
 	
-	class SampleController extends Controller
-	{
-	    public function actionIndex()
-	    {
-	        echo "this is the default index function";
-	    }
+    public function actionTest()
+    {
+        echo "This is the test function";
+    }
 	
-	    public function actionTest()
-	    {
-	
-	        echo "This is the test function";
-	    }
-	
-	}
+}
 ``` 
 
 This file is saved as <strong>/custom/controllers/SampleController.php</strong>

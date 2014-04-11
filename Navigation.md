@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Product-Grid]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Product-Grid]]
 
 ### /site/_navigation.php
 
@@ -21,4 +21,4 @@ The first is the category menu object. This is what you would use to create your
 
 The second is the one that finds all the tabs selected to be displayed at the top. The widget offers the ability to include CSS class and id declarations that allow for easy styling through stylesheets.
 
-### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Product-Grid]]
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Product-Grid]]

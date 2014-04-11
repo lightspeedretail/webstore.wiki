@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]] 
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]] 
 
 Theme Designers can incorporate Google Fonts as part of their design easily by including the font names within the AdminForm definition file. (This feature requires minimum Web Store 3.1)
 
@@ -41,4 +41,4 @@ To use the fonts in your CSS, simply use the name as you would any system font.
 body {font-family:Tangerine;}
 ```
 
-### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]]
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Navigation]]

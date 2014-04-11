@@ -4,7 +4,7 @@ For example, in our sample theme called Seattle, we open /themes/seattle/models/
 ```php
 class seattleAdminForm extends ThemeForm
 {
-/*
+	 /*
 	 * Information keys that are used for display in Admin Panel
 	 * and other functionality.
 	 *

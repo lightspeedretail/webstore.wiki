@@ -51,29 +51,24 @@ The instructions are largely the same except that you must extend an existing co
 First, create your custom controller file in /custom/controllers using the naming convention XXXXXXController.php for both the filename and the classname inside. Here is the file for MySearchController.php which we will extend the default SearchController
 
 ```php
-	<?php
+<?php
 
-	Yii::import("application.controllers.SearchController");
+Yii::import("application.controllers.SearchController");
 
-	class MySearchController extends SearchController
-	{
-		public function actionCustom()
-		{
+class MySearchController extends SearchController
+{
+    public function actionCustom()
+    {
+        echo "this is a custom controller";
 
-			echo "this is a custom controller";
-
-
-		}
-	}
+    }
+}
 ```	     
 Note that we must import the original (case sensitive) and then extend it through a new name, in this case MySearchController
 
 Next, we map the controller in /config/main.php
 
- 
- 
-
- In /config/main.php locate lines 79-83 and uncomment the lines, and update them to read
+In /config/main.php locate lines 79-83 and uncomment the lines, and update them to read
 ```php
 'controllerMap'=>array(
     'search'=>array(
@@ -95,24 +90,22 @@ In this way, any previous functions are untouched.
 
 If you wish to override one of the actions, such as actionBrowse(), you would simply define that function in your controller and it would take precedence over the original. (If you need to reference the original, you can use parent:: within your function, useful for adding functionality without really overriding what Web Store already does. For Example:
 ```php
-		public function actionBrowse()
-		{
+public function actionBrowse()
+{
+    //custom functionality here
 
-			//custom functionality here
-
-
-		}
+}
 ```
 would completely override the Browse function /search/browse
 
 However:
 ```php
-	public function actionBrowse()
-	{
-		Yii::log("Running a custom browse", 'error', 'application.'.__CLASS__.".".__FUNCTION__);
-		parent::actionBrowse();
-		
-	}
+public function actionBrowse()
+{
+    Yii::log("Running a custom browse", 'error', 'application.'.__CLASS__.".".__FUNCTION__);
+    parent::actionBrowse();
+
+}
 ```
 would run the actual Web Store function after performing a custom action. (This is important so that future updates on a particular controller aren't lost if you're only interested in supplementing the function.)
 

@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/webstore/wiki/Concerning-viewsets]] |
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Concerning-viewsets]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]]
 
 ## PHP Settings
 
@@ -8,4 +8,4 @@
   ```
 
 <br/>
-### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Concerning-viewsets]] |
+### [[Prev|https://github.com/lightspeedretail/webstore/wiki/Concerning-viewsets]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]]

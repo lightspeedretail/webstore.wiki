@@ -42,6 +42,26 @@ http://www.example.com/sample      (this runs the actionIndex function)
 
 http://www.example.com/sample/test (this runs the actionTest function)
 
+### Views with custom controllers
+
+View files normally are loaded from the corresponding controller name. For example, if you have SampleController then Yii expects the view files to exist in /themes/(yourtheme)/views/sample
+
+If you already have a custom theme you are creating, this is the simplest way to do this. You can use the command
+
+```$this->render('index');
+```
+
+Which will expect index.php to exist as /themes/(yourtheme)/views/sample/index.php
+
+However, you may have situations where you wish to keep your custom view files separate in the /custom folder, for example you are using a stock theme on our hosting system which is not accessible and you dont' wish to make a copy just for a custom view file. In this case, you can create your view file elsewhere and reference it with a modified render() command.
+
+For example if you create /custom/views/sample and place index.php in this folder, then your SampleController can use
+
+```$this->render("custom.views.sample.index");
+```
+
+This is simply using Yii's feature to use a view layer file in a folder other than the one normally belonging to the controller name.
+
  
 ## Extending/Overriding an existing controller
 

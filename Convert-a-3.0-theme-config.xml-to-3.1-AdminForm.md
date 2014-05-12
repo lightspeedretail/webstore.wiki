@@ -6,7 +6,7 @@ In order for a 3.0 theme to take advantage of some of the new 3.1 features that 
 * [Make a copy of an existing Admin Form](https://github.com/lightspeedretail/webstore/wiki/Convert-a-3.0-theme-config.xml-to-3.1-AdminForm#make-a-copy-of-an-existing-admin-form)
 * [Use config.xml to rename and modify relevant variables](https://github.com/lightspeedretail/webstore/wiki/Convert-a-3.0-theme-config.xml-to-3.1-AdminForm#rename-and-modify-relevant-variables)
 * [Make changes to **_head.php** to ensure css files are rendered correctly](https://github.com/lightspeedretail/webstore/wiki/Convert-a-3.0-theme-config.xml-to-3.1-AdminForm#make-changes-to-_headphp)
-* [Add any other necessary variables in AdminForm](#)
+* [Add any other necessary variables in AdminForm](https://github.com/lightspeedretail/webstore/wiki/Convert-a-3.0-theme-config.xml-to-3.1-AdminForm#include-any-other-necessary-variables-in-adminform)
 
 ## Make a copy of an existing Admin Form
 

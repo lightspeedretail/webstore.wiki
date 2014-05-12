@@ -3,9 +3,9 @@ In order for a 3.0 theme to take advantage of some of the new 3.1 features that 
 >**Before you go any further you should read this [Admin Form article](https://github.com/lightspeedretail/webstore/wiki/Creating-a-Theme-Admin-Panel) to quickly familiarize yourself with the file you will be creating.**
 
 ## Recommended workflow
-* [Make a copy of an existing Admin Form](https://github.com/lightspeedretail/webstore/wiki/How-to-make-an-Admin-Form-for-a-pre-Web-Store-3.1-Theme#make-a-copy-of-an-existing-admin-form)
-* [Use config.xml to rename and modify relevant variables](https://github.com/lightspeedretail/webstore/wiki/How-to-make-an-Admin-Form-for-a-pre-Web-Store-3.1-Theme#rename-and-modify-relevant-variables)
-* [Make changes to **_head.php** to ensure css files are rendered correctly](https://github.com/lightspeedretail/webstore/wiki/How-to-make-a-Web-Store-3.0-Theme-compatible-with-Web-Store-3.1#make-changes-to-_headphp)
+* [Make a copy of an existing Admin Form](https://github.com/lightspeedretail/webstore/wiki/Convert-a-3.0-theme-config.xml-to-3.1-AdminForm#make-a-copy-of-an-existing-admin-form)
+* [Use config.xml to rename and modify relevant variables](https://github.com/lightspeedretail/webstore/wiki/Convert-a-3.0-theme-config.xml-to-3.1-AdminForm#rename-and-modify-relevant-variables)
+* [Make changes to **_head.php** to ensure css files are rendered correctly](https://github.com/lightspeedretail/webstore/wiki/Convert-a-3.0-theme-config.xml-to-3.1-AdminForm#make-changes-to-_headphp)
 * [Add any other necessary variables in AdminForm](#)
 
 ## Make a copy of an existing Admin Form

@@ -155,7 +155,7 @@ Identify your base css files and then modify the **$cssfiles** variable to refle
     protected $GoogleFonts = "Dosis:700,500,400|Ropa+Sans";
 ```
 
-This is meant to offer an elementary way to load Google fonts. Leaving this as it is will not affect your theme in anyway. You can edit it to reflect the Google fonts that your theme uses or you can remove it if you wish. For more information, take a look at our [Google Fonts article](https://github.com/lightspeedretail/webstorewiki/Using-Google-Fonts).
+This is meant to offer an elementary way to load Google fonts. Leaving this as it is will not affect your theme in anyway. You can edit it to reflect the Google fonts that your theme uses or you can remove it if you wish. For more information, take a look at our [Google Fonts article](https://github.com/lightspeedretail/webstore/wiki/Using-Google-Fonts).
 
 Now we adjust the image dimension values to match our config.xml values. Note that the key_name as defined in config.xml is the same as the variable name.
 

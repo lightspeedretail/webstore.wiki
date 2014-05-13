@@ -10,7 +10,7 @@ Below is a sample admin panel we have made.
 
 Simply put, a panel is simply a list of choices you provide the shop owner to make changes to the theme. Choices can be designed as On/Off switches, dropdowns with a number of choices, a radio button list, or a free form entry blank. The panel is simply an HTML form, so any controls you are used to using within a typical web page can be placed here.
 
-Choices can also be made using other information from Web Store. For example, our new Image Gallery can be used to select a photo from the user's own library. [[A Color Picker Control|https://github.com/lightspeedretail/webstore/wiki/Colorpicker]], can allow a user to choose an RGB value which we will see in the next article.
+Choices can also be made using other information from Web Store. For example, our new Image Gallery can be used to select a photo from the user's own library. [[A Color Picker Control|https://github.com/lightspeedretail/webstore/wiki/Adding-a-Color-picker-to-a-Theme-admin-form]], can allow a user to choose an RGB value which we will see in the next article.
 
 For any value that the user has chosen, you can use these defined values in the logic of your form. This can include basic if/then logic, or passing a value as part of a URL. We will detail examples of these further in this guide.
  

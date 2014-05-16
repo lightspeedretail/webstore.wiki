@@ -254,7 +254,7 @@ Lastly, the **getAdminForm()** function populates our AdminForm with our attribu
 
 ![](http://s25.postimg.org/5ays3i8hr/headlocation.png)
 
-If do not have this file then you do not have to modify anything as your theme will be reading from the updated file in the core. However, if you do have this file in your theme, check it for the following code, and REMOVE this code from the file.
+If you do not have this file then you do not have to modify anything as your theme will be reading from the updated file in the core. However, if you do have this file in your theme, check it for the following code, and REMOVE this code from the file.
 
 ```php
 <?php Yii::app()->getClientScript()->registerCssFile(Yii::app()->baseUrl.'/css/base.css'); ?>

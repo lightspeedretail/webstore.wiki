@@ -34,7 +34,7 @@ In the above example, we have overridden the <code>getTitle()</code> function (c
 
 All changes to model files should be done in this way to avoid modifying anything under /core.
 
-That being said, this example results in white-screen-of-death with web store 3.0.7.
+That being said, this example results in white-screen-of-death with web store 3.0.7 and still does in version 3.1.6.
 
 If you get WSOD then copy the entire product.php file verbatim to the custom/models folder and make changes as requried.  Hopefully xSilva corrects this bug sooner than later.
 

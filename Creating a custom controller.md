@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customizing-%28extending%29-a-Web-Store-model-file]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customizing-a-Web-Store-model-file-by-overriding-it]]
 
 These directions will cover both creating a new controller, or overriding an existing controller.
 To create a standalone custom controller for Web Store 3, use the following directions.
@@ -131,4 +131,4 @@ public function actionBrowse()
 ```
 would run the actual Web Store function after performing a custom action. (This is important so that future updates on a particular controller aren't lost if you're only interested in supplementing the function.)
 
-###[[Prev|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customizing-%28extending%29-a-Web-Store-model-file]]
+###[[Prev|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customizing-a-Web-Store-model-file-by-overriding-it]]

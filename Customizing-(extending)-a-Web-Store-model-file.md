@@ -1,0 +1,1 @@
+Moved to https://github.com/lightspeedretail/webstore/wiki/Customizing-a-Web-Store-model-file-by-overriding-it

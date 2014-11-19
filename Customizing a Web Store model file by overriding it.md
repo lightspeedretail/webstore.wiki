@@ -1,6 +1,6 @@
 [[Prev|https://github.com/lightspeedretail/webstore/wiki/Creating-a-custom-controller]] | 
 
-To override a Web Store model file you can place a modified copy of the model file from core/protected/models in the custom/models directory.
+To override a Web Store model file you can place a modified copy of the model file from `core/protected/models` in the `custom/models` directory.
 
 Bear in mind that this solution is fragile to changes in the Web Store codebase. If you take this approach to customization, it is recommend that you retest your changes with each Web Store upgrade.
 

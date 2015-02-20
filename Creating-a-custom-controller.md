@@ -1,7 +1,9 @@
 [[Prev|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customizing-a-Web-Store-model-file-by-overriding-it]]
 
 These directions cover 1) creating a new controller and 2) overriding an existing controller.
-To create a standalone custom controller for Web Store, use the following directions.
+
+
+### Creating a new controller
 
 First, create your custom controller file in `custom/controllers` using the naming convention SampleController.php for both the filename and the classname inside. Here is the file for SampleController.php:
 

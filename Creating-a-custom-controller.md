@@ -132,9 +132,13 @@ However:
 ```php
 public function actionBrowse()
 {
-    Yii::log("Running a custom browse", 'error', 'application.'.__CLASS__.".".__FUNCTION__);
-    parent::actionBrowse();
+    Yii::log(
+        'Running a custom browse',
+        'error',
+        'application.'.__CLASS__.".".__FUNCTION__
+    );
 
+    parent::actionBrowse();
 }
 ```
 would run the actual Web Store function after performing a custom action. (This is important so that future updates on a particular controller aren't lost if you're only interested in supplementing the function.)

@@ -2,8 +2,7 @@
 
 These directions cover 1) creating a new controller and 2) overriding an existing controller.
 
-
-### Creating a new controller
+## Creating a new controller
 
 First, create your custom controller file in `custom/controllers` using the naming convention SampleController.php for both the filename and the classname inside. Here is the file for SampleController.php:
 

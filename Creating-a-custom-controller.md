@@ -2,7 +2,7 @@
 
 These directions cover 1) creating a new controller and 2) overriding an existing controller.
 
-To start using custom configuration, copy `custom/config/_main.php` to `custom/config/main.php`. The new configuration file `custom/config/main.php` can be used to add or adjust Web Store configuration, including the [[controller mapping|http://www.yiiframework.com/doc/api/1.1/CWebApplication#controllerMap-detail]].
+To start using custom configuration, copy `custom/config/_main.php` to `custom/config/main.php`. The new configuration file `custom/config/main.php` can be used to add or adjust Web Store configuration, including the [[controller mapping|http://www.yiiframework.com/doc/api/1.1/CWebApplication#controllerMap-detail]] (details below).
 
 ## Creating a new controller
 

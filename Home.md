@@ -1,5 +1,6 @@
-This Wiki will detail how Themes are created for the new Web Store. Themes are variations in color, styling and limited object placement that affect the display of Web Store products and information. (Prior versions of Web Store used the term "templates", but we have switched to using "Themes" both because it is the preferred terminology of the Yii framework that Web Store is built upon, and to differentiate from the old system since the files work differently.)
+This Wiki describes how to create themes for Web Store 3.x.
 
+Themes allow a store owner to choose the look and feel of their Web Store by changing the styles and page layouts.
 
 ##Getting Started
 - [[Pro Vs Cloud and Software Tenancy|]]

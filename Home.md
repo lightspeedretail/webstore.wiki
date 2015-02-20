@@ -3,7 +3,7 @@ This Wiki describes how to create themes for Web Store 3.x.
 Themes allow a store owner to choose the look and feel of their Web Store by changing the styles and page layouts.
 
 ##Getting Started
-- [[Pro Vs Cloud and Software Tenancy|]]
+- [[Lightspeed OnSite Vs LightSpeed Retail and Software Tenancy|]]
 - [[The First Step (copy an existing theme)|https://github.com/lightspeedretail/webstore/wiki/Getting-Started]]
 - [[Corresponding functionality with a theme|https://github.com/lightspeedretail/webstore/wiki/Corresponding-Web-Store-functionality-with-a-Theme]]
 - [[View Layer File Structure|https://github.com/lightspeedretail/webstore/wiki/View-Layer-Files]]

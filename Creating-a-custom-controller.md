@@ -2,6 +2,8 @@
 
 These directions cover 1) creating a new controller and 2) overriding an existing controller.
 
+To start with custom configuration, copy `custom/config/_main.php` to `custom/config/main.php`. The new configuration file `custom/config/main.php` can be used to add or adjust Web Store configuration, including the [[controller mapping|http://www.yiiframework.com/doc/api/1.1/CWebApplication#controllerMap-detail]].
+
 ## Creating a new controller
 
 First, create your custom controller file in `custom/controllers` using the naming convention SampleController.php for both the filename and the classname inside. Here is the file for SampleController.php:
@@ -25,7 +27,7 @@ class SampleController extends Controller
 
 This file is saved as `custom/controllers/SampleController.php`.
 
-Next, we need to tell Yii that this controller exists, and we do creating a custom configuration and setting the controllerMap property. Copy `custom/config/_main.php` to `custom/config/main.php` file and adjust or enable controllerMap. Find the section:
+Next, we need to tell Yii that this controller exists, and we do creating a custom configuration and setting the controllerMap property. Find the the following section in `custom/config/main.php`.
 ```php
 'controllerMap' => array(
 	'product' => array(

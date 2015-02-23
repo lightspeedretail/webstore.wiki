@@ -78,12 +78,9 @@ $this->render('custom.views.example.index');
 This is simply using Yii's feature to use a view layer file in a folder other than the one normally belonging to the controller name.
 
  
-## Extending/Overriding an existing controller
+## Overriding an existing controller
 
-The instructions are largely the same except that you must extend an existing controller and include the original in your controller file
-
-
-First, create your custom controller file in /custom/controllers using the naming convention MyController.php for both the filename and the classname inside. Here is the file for MySearchController.php which we will extend the default SearchController
+Create your custom controller file in `custom/controllers` using the naming convention MyController.php for both the filename and the classname inside. For example, here is the file for MySearchController.php which extends the default SearchController.
 
 ```php
 <?php
@@ -98,35 +95,44 @@ class MySearchController extends SearchController
 
     }
 }
-```	     
-Note that we must import the original (case sensitive) and then extend it through a new name, in this case MySearchController
+```
 
-Next, we map the controller in `custom/config/main.php`
+Note how we import the original (case sensitive) and then extend it through a new name, in this case MySearchController
 
-In /config/main.php locate lines 79-83 and uncomment the lines, and update them to read
+Next, we tell Yii to use our new controller by modifying `custom/config/main.php`
+
+In `custom/config/main.php` find the following section:
 ```php
-'controllerMap'=>array(
-    'search'=>array(
-        'class'=>'custom.controllers.MySearchController',
-    ),
+'controllerMap' => array(
+	'product' => array(
+		'class' => 'custom.controllers.MyProductController',
+	),
 ),
 ```
-This lets the Yii framework find the custom controller and overrides the /search URL to point to it.
 
-To test our function, we can use URLs such as
+And modify it so that `search` routes use MySearchController:
+```php
+'controllerMap' => array(
+	'search' => array(
+		'class' => 'custom.controllers.MySearchController',
+	),
+),
+```
 
+This tells the Yii framework to use our new custom controller for all `search` URLs.
+
+To test our function, we can use URLs such as:
  
 http://www.example.com/search/custom   (this runs the actionCustom function)  
 http://www.example.com/search   (this runs the actionIndex function in the ORIGINAL file)
 
-In this way, any previous functions are untouched.
+In this way, any existing routes in SearchController are untouched.
 
-If you wish to override one of the actions, such as actionBrowse(), you would simply define that function in your controller and it would take precedence over the original. (If you need to reference the original, you can use parent:: within your function, useful for adding functionality without really overriding what Web Store already does. For Example:
+If you wish to override one of the actions, such as actionBrowse(), you would simply define that function in your controller and it would take precedence over the original. If you need to reference the original, you can use `parent::` within your function. For Example:
 ```php
 public function actionBrowse()
 {
-    //custom functionality here
-
+    // Custom functionality here.
 }
 ```
 would completely override the Browse function /search/browse
@@ -144,6 +150,6 @@ public function actionBrowse()
     parent::actionBrowse();
 }
 ```
-would run the actual Web Store function after performing a custom action. (This is important so that future updates on a particular controller aren't lost if you're only interested in supplementing the function.)
+would run the original Web Store function after performing a custom action.
 
 ###[[Prev|https://github.com/lightspeedretail/webstore/wiki/Reading-the-database]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customizing-a-Web-Store-model-file-by-overriding-it]]

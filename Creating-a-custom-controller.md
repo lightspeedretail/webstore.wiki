@@ -27,7 +27,7 @@ class ExampleController extends Controller
 
 This file is saved as `custom/controllers/ExampleController.php`.
 
-Next, we need to tell Yii that this controller exists, and we do creating a custom configuration and setting the controllerMap property. Find the the following section in `custom/config/main.php`.
+Next, we need to tell Yii to use this controller. We do this by setting the controllerMap property in `custom/config/main.php`. Find the the following section:
 ```php
 'controllerMap' => array(
 	'product' => array(

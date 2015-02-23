@@ -6,12 +6,12 @@ The mail-layout file is located in your copied theme directory. Typically any th
 ```
 /themes/{name of the copied theme}copy
 ```
-so for a copy of brooklyn2014 you would go under
+So for a copy of brooklyn2014 you would go under:
 ```
 /themes/brooklyn2014
 ```
 
-then navigate to 
+Then navigate to:
 ```
 /views/layouts/mail-layout.php
 ```

@@ -1,6 +1,6 @@
 As part of Web Store 3.2.3 a small change was made to the email template markup code. This change fixes the header image aspect ratio bug that was introduced with the release of 3.2.2.
 
-Any theme that was copied between the release of 3.2.2 and 3.2.3 will need to be updated manually.
+Only themes that were copied between the release of 3.2.2 and 3.2.3 will need to be updated manually.
 
 The mail-layout file is located in your copied theme directory. Typically any theme that was copied can be found under the following path:
 ```

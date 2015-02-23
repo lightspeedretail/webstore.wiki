@@ -6,16 +6,16 @@ The mail-layout file is located in your copied theme directory. Typically any th
 ```
 /themes/{name of the copied theme}copy
 ```
-So for a copy of brooklyn2014 you would go under:
+1. So for a copy of brooklyn2014 you would go under:
 ```
 /themes/brooklyn2014
 ```
 
-Then navigate to:
+2. Then navigate to:
 ```
 /views/layouts/mail-layout.php
 ```
-Find references to(around line 47 to line 63):
+3. Find references to(around line 47 to line 63):
 ```
 <td align="left" height="54" bgcolor="#eeeeee" style="padding-top: 20px;padding-bottom: 20px;">
 	<?= CHtml::link(
@@ -34,7 +34,7 @@ Find references to(around line 47 to line 63):
 </td>
 ```
 
-And replace with:
+4. And replace with:
 ```
 <td align="left" bgcolor="#eeeeee" style="padding-top: 20px;padding-bottom: 20px;">
 	<?= CHtml::link(

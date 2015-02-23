@@ -45,7 +45,7 @@ And modify it to use ExampleController:
 ),
 ```
 
-This tells the Yii framework to use `custom/controllers/ExampleController` for routes matching `example`.
+This tells the Yii framework to use `custom/controllers/ExampleController.php` for routes matching `example`.
 
 To test our function, we can use URLs such as
 

@@ -6,12 +6,12 @@ To start using custom configuration, copy `custom/config/_main.php` to `custom/c
 
 ## Creating a new controller
 
-First, create your custom controller file in `custom/controllers` using the naming convention SampleController.php for both the filename and the classname inside. Here is the file for SampleController.php:
+Create a custom controller file in `custom/controllers` using the naming convention ExampleController.php for both the filename and the class name inside the file. Here is the file for ExampleController.php:
 
 ```php
 <?php
 
-class SampleController extends Controller
+class ExampleController extends Controller
 {
     public function actionIndex()
     {
@@ -25,7 +25,7 @@ class SampleController extends Controller
 }
 ``` 
 
-This file is saved as `custom/controllers/SampleController.php`.
+This file is saved as `custom/controllers/ExampleController.php`.
 
 Next, we need to tell Yii that this controller exists, and we do creating a custom configuration and setting the controllerMap property. Find the the following section in `custom/config/main.php`.
 ```php
@@ -36,25 +36,25 @@ Next, we need to tell Yii that this controller exists, and we do creating a cust
 ),
 ```
 
-And modify it to use SampleController:
+And modify it to use ExampleController:
 ```php
 'controllerMap' => array(
-	'sample' => array(
-		'class' => 'custom.controllers.SampleController',
+	'example' => array(
+		'class' => 'custom.controllers.ExampleController',
 	),
 ),
 ```
 
-This lets the Yii framework find the controller sample and the correct file it references.
+This lets the Yii framework find the controller example and the correct file it references.
 
 To test our function, we can use URLs such as
 
-http://www.example.com/sample      (this runs the actionIndex function)  
-http://www.example.com/sample/test (this runs the actionTest function)  
+http://www.example.com/example      (this runs the actionIndex function)  
+http://www.example.com/example/test (this runs the actionTest function)  
 
 ### Views with custom controllers
 
-View files normally are loaded from the corresponding controller name. For example, if you have SampleController then Yii expects the view files to exist in /themes/(yourtheme)/views/sample
+View files normally are loaded from the corresponding controller name. For example, if you have ExampleController then Yii expects the view files to exist in `themes/(yourtheme)/views/example`
 
 If you already have a custom theme you are creating, this is the simplest way to do this. You can use the command
 
@@ -62,14 +62,14 @@ If you already have a custom theme you are creating, this is the simplest way to
 $this->render('index');
 ```
 
-Which will expect `index.php` to exist as `themes/(yourtheme)/views/sample/index.php`.
+Which will expect `index.php` to exist as `themes/(yourtheme)/views/example/index.php`.
 
 However, you may have situations where you wish to keep your custom view files separate in the `custom` folder, for example you are using a stock theme on our hosting system which is not accessible and you don't wish to make a copy just for a custom view file. In this case, you can create your view file elsewhere and reference it with a modified render() command.
 
-For example if you create a directory `custom/views/sample` and place `index.php` in this folder, then your SampleController can use
+For example if you create a directory `custom/views/example` and place `index.php` in this folder, then your ExampleController can use
 
 ```php
-$this->render('custom.views.sample.index');
+$this->render('custom.views.example.index');
 ```
 
 This is simply using Yii's feature to use a view layer file in a folder other than the one normally belonging to the controller name.

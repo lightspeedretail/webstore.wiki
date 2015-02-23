@@ -3,7 +3,7 @@ Any theme that was copied between the release of 3.2.2 and 3.2.3 will need to be
 
 The mail-layout file is located in your copied theme directory. Typically any theme that was copied can be found under the following path:
 ```
- /themes/{name of the copied theme}copy
+/themes/{name of the copied theme}copy
 ```
 so for a copy of brooklyn2014 you would go under
 ```

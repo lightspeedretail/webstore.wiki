@@ -45,7 +45,7 @@ And modify it to use ExampleController:
 ),
 ```
 
-This lets the Yii framework find the controller example and the correct file it references.
+This tells the Yii framework to use `custom/controllers/ExampleController` for routes matching `example`.
 
 To test our function, we can use URLs such as
 

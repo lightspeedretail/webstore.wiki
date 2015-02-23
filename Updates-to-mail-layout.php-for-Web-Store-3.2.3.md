@@ -7,14 +7,14 @@ The mail-layout file is located in your copied theme directory. Typically any th
 /themes/{name of the copied theme}copy
 ```
 1. So for a copy of brooklyn2014 you would go under:
-```
-/themes/brooklyn2014
-```
+    ```
+    /themes/brooklyn2014
+    ```
 
 2. Then navigate to:
-```
-/views/layouts/mail-layout.php
-```
+    ```
+    /views/layouts/mail-layout.php
+    ```
 3. Find references to(around line 47 to line 63):
 ```
 <td align="left" height="54" bgcolor="#eeeeee" style="padding-top: 20px;padding-bottom: 20px;">

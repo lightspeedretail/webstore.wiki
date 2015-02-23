@@ -19,17 +19,17 @@ The mail-layout file is located in your copied theme directory. Typically any th
     ```
     <td align="left" height="54" bgcolor="#eeeeee" style="padding-top: 20px;padding-bottom: 20px;">
 	    <?= CHtml::link(
-		    CHtml::image(
-			    $this->pageAbsoluteHeaderImage,
-			    Yii::t('email','{storename}',
-			    array('{storename}' => _xls_get_conf('STORE_NAME'))
-		    ),
-		    array(
-			'width' => '300',
-			'height' => '54',
-			'style' => 'display:block;'
-		    )
-	        ), $this->createUrl("site/index"));
+			CHtml::image(
+				$this->pageAbsoluteHeaderImage,
+				Yii::t('email','{storename}',
+				array('{storename}' => _xls_get_conf('STORE_NAME'))
+			),
+			array(
+				'width' => '300',
+				'height' => '54',
+				'style' => 'display:block;'
+			)
+		), $this->createUrl("site/index"));
 	    ?>
     </td>
     ```
@@ -38,15 +38,15 @@ The mail-layout file is located in your copied theme directory. Typically any th
     ```
     <td align="left" bgcolor="#eeeeee" style="padding-top: 20px;padding-bottom: 20px;">
 	    <?= CHtml::link(
-		    CHtml::image(
-			    $this->pageAbsoluteHeaderImage,
-			    Yii::t('email','{storename}',
-			    array('{storename}' => _xls_get_conf('STORE_NAME'))
-		    ),
-		    array(
-			'style' => 'display:block;'
-		    )
-	        ), $this->createUrl("site/index"));
+			CHtml::image(
+				$this->pageAbsoluteHeaderImage,
+				Yii::t('email','{storename}',
+				array('{storename}' => _xls_get_conf('STORE_NAME'))
+			),
+			array(
+				'style' => 'display:block;'
+			)
+		), $this->createUrl("site/index"));
 	    ?>
     </td>
     ```

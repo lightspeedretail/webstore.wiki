@@ -15,7 +15,7 @@ Then navigate to:
 ```
 /views/layouts/mail-layout.php
 ```
-
+```
 <td align="left" height="54" bgcolor="#eeeeee" style="padding-top: 20px;padding-bottom: 20px;">
        <?= CHtml::link(
 		CHtml::image(

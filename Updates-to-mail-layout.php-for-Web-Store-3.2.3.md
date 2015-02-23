@@ -1,14 +1,20 @@
-As part of Web Store 3.2.3 we made some changes to the email template codes. Those changes target aspect ratio of header image/logo. Any theme that was copied between the release of 3.2.2 and 3.2.3 will need to be updated manually.
+As part of Web Store 3.2.3 a small change was made to the email template markup code. This change fixes the header image(logo) aspect ratio bug that was introduced with the release of 3.2.2.
+Any theme that was copied between the release of 3.2.2 and 3.2.3 will need to be updated manually.
 
-
-
-
-The following changes are required to update mail-layout.php:
-
-The mail-layout file is located in your copied theme directory. Typically any theme that was copied can be found under the following path /themes/{name of the copied theme}copy so for a copy of brooklyn2014 you would go under /themes/brooklyn2014
-
-Navigate to /views/layouts/mail-layout.php
+The mail-layout file is located in your copied theme directory. Typically any theme that was copied can be found under the following path:
 ```
+ /themes/{name of the copied theme}copy
+```
+so for a copy of brooklyn2014 you would go under
+```
+/themes/brooklyn2014
+```
+
+then navigate to 
+```
+/views/layouts/mail-layout.php
+```
+
 <td align="left" height="54" bgcolor="#eeeeee" style="padding-top: 20px;padding-bottom: 20px;">
        <?= CHtml::link(
 		CHtml::image(

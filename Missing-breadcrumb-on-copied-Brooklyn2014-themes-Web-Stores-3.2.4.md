@@ -1,11 +1,11 @@
-Some Web stores that use the Brooklyn 2014 theme might have a missing breadcrumb icons
+Some Web stores that use a Brooklyn 2014 theme copy might have missing breadcrumb icons.
 
 ![](https://cloud.githubusercontent.com/assets/5251724/6422787/887a6192-beaa-11e4-8a3b-6b4b0b6df18c.jpg)
 
-If your breadcrumb icon is missing on your product page you will need to manually update the images paths.
+If your breadcrumb icon is missing on your product page you will need to manually update the images path.
 
 ### Update breadcrumb image path 
-If you made a copy of the brooklyn2014 theme for customization follow the following step to update your column1.php and column2.php.'
+If you made a copy of the brooklyn2014 theme for customization follow the following step to update your column1.php and column2.php.
 
 In `themes/brooklyn2014copy/views/layouts/` replace:
 

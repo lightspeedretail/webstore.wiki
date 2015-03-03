@@ -6,7 +6,7 @@ Some Web stores that use the Brooklyn 2014 theme might have a missing breadcrumb
 
 If your breadcrumb icon is missing on you product page, or your lock icon isn't appearing on your cart and checkout pages you will need to manually update the images paths.
 
-### Update breadcrumb image path.     
+### Update breadcrumb image path 
 If you made a copy of the brooklyn2014 theme for customization. Follow the following step to update your column1.php and column2.php.'
 
 In themes/brooklyn2014copy/views/layouts/ replace:

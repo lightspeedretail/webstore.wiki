@@ -16,8 +16,6 @@ In themes/brooklyn2014copy/views/layouts/ replace:
     ```
          'homeLink'=>CHtml::link(CHtml::image(Yii::app()->theme->baseUrl . '/css/images/breadcrumbs_home.png'), array('/site/index')),
     ```
-**Self-hosted customers only** - Follow the following previous step to update views-cities3/layouts/column1.php and views-cities3/layouts/column2.php, 
-
 
 2. Update lock image path.
 **Non self-hosted** will get their lock image path updated automatically.

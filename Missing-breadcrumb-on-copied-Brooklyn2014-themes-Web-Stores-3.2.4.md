@@ -16,18 +16,3 @@ In themes/brooklyn2014copy/views/layouts/ replace:
     ```
          'homeLink'=>CHtml::link(CHtml::image(Yii::app()->theme->baseUrl . '/css/images/breadcrumbs_home.png'), array('/site/index')),
     ```
-
-2. Update lock image path.
-**Non self-hosted** will get their lock image path updated automatically.
-**Self-hosted customers only** - In views-cities3/checkout/index.php and views-cities3/layouts/checkout-confirmation.php and views-cities3/layouts/checkout.php replace:
-    ```
-        CHtml::image('/images/lock.png', 'lock image ', array('height'=> 14)
-     ```       
-   with:
-    ```
-        CHtml::image(
-                      Yii::app()->params['umber_assets'] . '/images/lock.png',
-                      'lock image ',
-                       array('height'=> 14)
-    ```
-_Note that the lock icon is only meant to appear on stores that have an ssl certificate._

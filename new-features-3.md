@@ -3,7 +3,7 @@
 <p>This document is a quick list of the new features in Web Store 3. A more formal explanation document will be developed by our training and documentation team, but for our partners, we wanted to give you a quick overview.</p>
 <ul>
 <li>New framework, all code has been migrated to Yii (yiiframework.com). Qcodo is dead. At long last.</li>
-<li>PHP 5.4 or 5.3 supported. (5.2 is not)</li>
+<li>PHP 5.5(recommended) or 5.4 supported. (5.3 is not)</li>
 <li>New Admin Panel. The options are predominantly the same as the old admin panel, but the layout now uses the new framework as well.</li>
 <li>New installer, including requiring email server config during install process. Installer will upgrade databases all the way back to 2.0.8 (though a new blank database is required, data is simply copied).</li>
 <li>Facebook Login - create an account in Web Store just by logging in with your Facebook account. Requires setting up your web store as a Facebook App at https://developers.facebook.com/apps/</li>

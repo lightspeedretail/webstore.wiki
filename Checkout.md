@@ -8,4 +8,4 @@ Due to this fact and the importance of checkout on the whole, **it is highly rec
 
 <br/>
 
-### [[Previous|https://github.com/lightspeedretail/copper/wiki/Cart]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customer-Profile]]
+### [[Previous|https://github.com/lightspeedretail/webstore/wiki/Cart]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customer-Profile]]

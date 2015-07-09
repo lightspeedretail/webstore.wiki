@@ -1,4 +1,4 @@
-[[Prev|https://github.com/lightspeedretail/copper/wiki/Cart]] | [[Next|https://github.com/lightspeedretail/copper/wiki/Customer-Profile]]
+[[Prev|https://github.com/lightspeedretail/webstore/wiki/Cart]] | [[Next|https://github.com/lightspeedretail/webstore/wiki/Customer-Profile]]
 
 ### /cart/checkout.php
 
